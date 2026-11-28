@@ -7,9 +7,24 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 28 Nov 2026 10:25:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:57:15 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/destacadas.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says</title>
+      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html</link>
+      <description>An Israeli strike killed two doctors who were working members of Doctors Without Borders in Gaza City on Friday night, drawing widespread condemnation, including from the UN's World Health Organization. Israeli military claims the pair were Hamas "terrorists". Publicado también por: The Washington Post - World, France 24 - English, The Hindu - International, ABC News Australia. Fuente: The New York Times - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c7788260aeef74c0</guid>
+      <pubDate>Sat, 28 Nov 2026 17:58:42 +0000</pubDate>
+      <category>conflictos</category>
+      <category>Medio Oriente</category>
+      <category>América del Norte</category>
+      <category>Europa</category>
+      <dc:creator>Lynsey Chutel</dc:creator>
+      <source url="https://rss.nytimes.com/services/xml/rss/nyt/World.xml">The New York Times - World</source>
+      <media:content url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg" medium="image" />
+      <enclosure url="https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Iran denies role in drone attack that killed Italians in Kuwait</title>
       <link>https://www.scmp.com/news/world/middle-east/article/3375970/iran-denies-launching-drone-attack-killed-italians-kuwait</link>
@@ -219,19 +234,6 @@
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Israeli air strike kills Hamas internal security chief in Gaza</title>
-      <link>https://www.bbc.co.uk/news/articles/c6rrg7ggq190o</link>
-      <description>Israeli air strikes in Gaza on Tuesday killed seven people including Hamas’ director of internal security, Palestinian officials in the territory said, despite a ceasefire in place since last year. Israel’s military said it had “struck a senior terrorist” from Hamas. Gaza’s interior ministry, which operates under Hamas authority, said an air strike in Gaza City killed Brigadier General Naeem Abu Nahal, director general of the Internal Security Service. The ministry said Israel had “assassinated”... Publicado también por: Al Jazeera English, South China Morning Post. Fuente: BBC News - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:aa0e29f5d9295480</guid>
-      <pubDate>Tue, 24 Nov 2026 15:35:53 +0000</pubDate>
-      <category>conflictos</category>
-      <category>Medio Oriente</category>
-      <category>Asia</category>
-      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9451/live/7a525660-e7fb-11f1-99b6-a35a62fa4264.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9451/live/7a525660-e7fb-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture</title>
       <link>https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump</link>
       <description>North Korea didn't say where the nuclear materials production factories that Kim Jong Un visited this week are located; U.S President Trump reiterated his eagerness to restore diplomacy with Mr. Kim as he visited China last week for the APEC summit Publicado también por: Euronews, The Hindu - International. Fuente: NPR - World.</description>
@@ -245,6 +247,21 @@
       <source url="https://feeds.npr.org/1004/rss.xml">NPR - World</source>
       <media:content url="https://th-i.thgim.com/public/incoming/z2dsgx/article71745197.ece/alternates/LANDSCAPE_1200/2026-11-26T011630Z_1118755875_RC2BVOAH3DNL_RTRMADP_3_NORTHKOREA-NUCLEAR.JPG" medium="image" />
       <enclosure url="https://th-i.thgim.com/public/incoming/z2dsgx/article71745197.ece/alternates/LANDSCAPE_1200/2026-11-26T011630Z_1118755875_RC2BVOAH3DNL_RTRMADP_3_NORTHKOREA-NUCLEAR.JPG" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Un ataque israelí mata a dos empleados de Médicos Sin Fronteras en Gaza</title>
+      <link>https://www.abc.es/internacional/ataque-israeli-mata-dos-empleados-medicos-fronteras-20261128122736-nt.html</link>
+      <description>La oenegé Médicos Sin Fronteras (MSF) expresó este sábado su indignación después de que un ataque israelí matara la víspera a dos miembros de su personal en una clínica de Ciudad de Gaza, a quienes Israel acusó de ser «terroristas» de Hamás.La Organización Mundial de la Salud (OMS) también condenó este ataque en el territorio palestino devastado por dos años de guerra, donde Israel y Hamás se acusan mutuamente de violar el alto el fuego acordado en octubre de 2025.«Estamos consternados e indignados por el asesinato de dos de nuestros compañeros, ambos guardias de seguridad, en un ataque… Publicado también por: El País - Internacional, El Mundo - Internacional. Fuente: ABC España - Internacional.</description>
+      <guid isPermaLink="false">cron-rss-noticias:a2a45fc84bd88875</guid>
+      <pubDate>Sat, 28 Nov 2026 15:47:20 +0000</pubDate>
+      <category>conflictos</category>
+      <category>salud</category>
+      <category>Medio Oriente</category>
+      <category>Europa</category>
+      <dc:creator>AFP</dc:creator>
+      <source url="https://www.abc.es/rss/2.0/internacional/">ABC España - Internacional</source>
+      <media:content url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/28/1520928887-kw6F-U40594987207N5B-1200x840@diario_abc.jpg" medium="image" />
+      <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/28/1520928887-kw6F-U40594987207N5B-1200x840@diario_abc.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Hackers breach U.S. Air Force flagship Cloud One computing platform</title>
@@ -282,19 +299,6 @@
       <source url="https://feeds.bbci.co.uk/news/business/rss.xml">BBC News - Business</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd78/live/4cbffd10-e91d-11f1-9108-c5b270b0703d.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd78/live/4cbffd10-e91d-11f1-9108-c5b270b0703d.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Jensen Huang’s Nvidia return: Who are the big winners and losers?</title>
-      <link>https://www.aljazeera.com/features/2026/11/24/jensen-huangs-nvidia-return-whore-the-big-winners-and-losers?traffic_source=rss</link>
-      <description>As Jensen Huang returns to Nvidia, questions remained around the board's reversal, Trump's involvement and the tech giant's future. Publicado también por: CNBC - World, The New York Times - World. Fuente: Al Jazeera English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e3edee17cd2a134c</guid>
-      <pubDate>Tue, 24 Nov 2026 13:39:22 +0000</pubDate>
-      <category>mundo</category>
-      <category>América del Norte</category>
-      <category>Medio Oriente</category>
-      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
-      <media:content url="https://static01.nyt.com/images/2026/11/24/multimedia/24int-theworld-nl-top-fkgc/24int-theworld-nl-top-fkgc-mediumSquareAt3X.jpg" medium="image" />
-      <enclosure url="https://static01.nyt.com/images/2026/11/24/multimedia/24int-theworld-nl-top-fkgc/24int-theworld-nl-top-fkgc-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Canada's top court upholds Quebec's religious symbols ban for public sector workers</title>
@@ -466,6 +470,21 @@
       <source url="https://www.euronews.com/rss?level=theme&amp;name=news">Euronews</source>
     </item>
     <item>
+      <title>Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown</link>
+      <description>As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare. Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet… Publicado también por: The Guardian - Environment. Fuente: The Guardian - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:8a37d3a3caf75b4f</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:44 +0000</pubDate>
+      <category>ambiente</category>
+      <category>sociedad</category>
+      <category>América Latina</category>
+      <category>América del Norte</category>
+      <dc:creator>Nina Lakhani in Coparrosa, Guayabo and Guatemala City</dc:creator>
+      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
+      <media:content url="https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cdc42eb6d96ac3ca7855ceacd788690d" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cdc42eb6d96ac3ca7855ceacd788690d" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Police Link Release of Substance at Don Toliver Concert to Robbery Attempts</title>
       <link>https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html</link>
       <description>The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night. Publicado también por: ABC News Australia. Fuente: The New York Times - World.</description>
@@ -494,6 +513,19 @@
       <enclosure url="https://s.france24.com/media/display/a6177584-e90c-11f1-a111-95e072ff0a91/w:1024/p:16x9/AP26329695108284.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says</title>
+      <link>https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike</link>
+      <description>MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF said Israel had directly struck the clinic, despite the fact that its location was known to the Israeli military and that it was well marked with MSF logos. The organisation denounced the attack and said that with the deaths of the two security guards on Saturday, Israel had killed 17 of its staff members during the war in Gaza. Continue… Publicado también por: BBC News - World. Fuente: The Guardian - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3eb7a6583d026eca</guid>
+      <pubDate>Sat, 28 Nov 2026 12:14:49 +0000</pubDate>
+      <category>conflictos</category>
+      <category>Medio Oriente</category>
+      <dc:creator>William Christou</dc:creator>
+      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
+      <media:content url="https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=951a3dcd4239d93beadf5c30d7e021fc" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=951a3dcd4239d93beadf5c30d7e021fc" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Seven students killed and nearly 100 injured in explosion in Afghanistan, official says</title>
       <link>https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o</link>
       <description>A spokesman for Afhganistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby. Fuente: BBC News - World.</description>
@@ -516,6 +548,32 @@
       <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d4b/live/5e57daf0-e91f-11f1-9108-c5b270b0703d.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d4b/live/5e57daf0-e91f-11f1-9108-c5b270b0703d.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot</title>
+      <link>https://www.thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece</link>
+      <description>Israeli Prime Minister Benjamin Netanyahu said he would be willing to relinquish his role in a unity government led first by Gadi Eisenkot. Publicado también por: CNBC - World. Fuente: The Hindu - International.</description>
+      <guid isPermaLink="false">cron-rss-noticias:567d3bd8bf5fadfc</guid>
+      <pubDate>Sat, 28 Nov 2026 18:01:55 +0000</pubDate>
+      <category>politica</category>
+      <category>Medio Oriente</category>
+      <category>Asia</category>
+      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
+      <media:content url="https://th-i.thgim.com/public/incoming/qbbuiu/article71755609.ece/alternates/LANDSCAPE_1200/2026-11-25T165209Z_706498775_RC24VOAQAWSW_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-CORRUPTION.JPG" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/qbbuiu/article71755609.ece/alternates/LANDSCAPE_1200/2026-11-25T165209Z_706498775_RC24VOAQAWSW_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-CORRUPTION.JPG" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Taipei mayor re-elected in tight race</title>
+      <link>https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece</link>
+      <description>Chiang Wan-an, 47, is a rising star in the Kuomintang party (KMT), which favours closer relations with China, and is seen as a potential future presidential candidate Publicado también por: France 24 - English. Fuente: The Hindu - International.</description>
+      <guid isPermaLink="false">cron-rss-noticias:bba2ee00f8433c0f</guid>
+      <pubDate>Sat, 28 Nov 2026 17:09:06 +0000</pubDate>
+      <category>politica</category>
+      <category>Asia</category>
+      <category>Europa</category>
+      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
+      <media:content url="https://th-i.thgim.com/public/incoming/ml59y1/article71755541.ece/alternates/LANDSCAPE_1200/2026-11-28T131416Z_592444910_RC20XOAQ2JSL_RTRMADP_3_TAIWAN-ELECTION.JPG" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/ml59y1/article71755541.ece/alternates/LANDSCAPE_1200/2026-11-28T131416Z_592444910_RC20XOAQ2JSL_RTRMADP_3_TAIWAN-ELECTION.JPG" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Peru, Ecuador hit by El Nino-linked floods</title>
@@ -809,33 +867,17 @@
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Israeli strikes in Gaza kill seven including senior security official</title>
-      <link>https://www.thehindu.com/news/international/hamas-security-official-killed-in-israel-strikes-in-gaza/article71738279.ece</link>
-      <description>Israeli air strikes on the devastated Gaza Strip killed Brigadier General Naeem Abu Nahel, director-general of the Palestinian territory's Internal Security Service on Tuesday, the ministry said. Another six people, including two police officers and a 17-year-old teenager, were killed in Israeli strikes across the enclave. Publicado también por: France 24 - English. Fuente: The Hindu - International.</description>
-      <guid isPermaLink="false">cron-rss-noticias:170ef2eabe32e677</guid>
-      <pubDate>Tue, 24 Nov 2026 16:57:13 +0000</pubDate>
+      <title>"Ni EE.UU. llegó tan lejos": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos</title>
+      <link>https://www.bbc.com/mundo/articles/cmpqrv8e8n32o</link>
+      <description>Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una "alerta internacional" por supuestos "vínculos con actos terroristas". Albanese, que viajaba para recibir un doctorado honoris causa de la Universidad de Costa Rica, calificó la decisión de "insulto" a Naciones Unidas. Publicado también por: France 24 - Español. Fuente: BBC News Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:97d53f3bd6b0e54f</guid>
+      <pubDate>Fri, 27 Nov 2026 18:39:51 +0000</pubDate>
       <category>mundo</category>
-      <category>Medio Oriente</category>
-      <category>Asia</category>
+      <category>América Latina</category>
       <category>Europa</category>
-      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
-      <media:content url="https://s.france24.com/media/display/627512ce-e802-11f1-ad6d-1991d4929b54/w:1024/p:16x9/000-D7J44LE.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/627512ce-e802-11f1-ad6d-1991d4929b54/w:1024/p:16x9/000-D7J44LE.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Senegal reinstated as 2025 Africa Cup of Nations winners</title>
-      <link>https://www.france24.com/en/video/20261124-senegal-reinstated-as-2025-africa-cup-of-nations-winners</link>
-      <description>Senegal ​were reinstated as 2025 Africa Cup of Nations winners ​on Tuesday after the Court of Arbitration for Sport upheld their appeal against being stripped of the title. Senegal contested the ​Confederation ‌of African Football's decision to declare ⁠Morocco champions, despite Senegal beating the hosts 1-0 after extra time in ‌January's final in Rabat. Morocco announced that it would “pursue all necessary legal procedures” in response to the decision. Publicado también por: Al Jazeera English. Fuente: France 24 - English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:ea398cd0713ffc39</guid>
-      <pubDate>Tue, 24 Nov 2026 16:16:03 +0000</pubDate>
-      <category>deportes</category>
-      <category>África</category>
-      <category>Europa</category>
-      <category>Medio Oriente</category>
-      <dc:creator>FRANCE24</dc:creator>
-      <source url="https://www.france24.com/en/rss">France 24 - English</source>
-      <media:content url="https://s.france24.com/media/display/cca0443c-e81d-11f1-8930-c131ae9bfe9c/w:1024/p:16x9/MINI-AFCON.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/cca0443c-e81d-11f1-8930-c131ae9bfe9c/w:1024/p:16x9/MINI-AFCON.jpg" type="image/jpeg" length="0" />
+      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7cf3/live/854361b0-ea8d-11f1-a739-457c2295eaba.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7cf3/live/854361b0-ea8d-11f1-a739-457c2295eaba.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Uganda to withdraw troops from eastern DR Congo town amid diplomatic spat</title>
@@ -998,12 +1040,13 @@
     <item>
       <title>Victorian election 2026 live: voters head to the polls as Coalition seeks to topple Labor – latest news</title>
       <link>https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb</link>
-      <description>Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the parties’ key promises and policies See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Keysborough Gardens primary school poll closed The Victorian Electoral Commussion has said the voting booth at Keysborough Gardens primary school has been closed for the day due to flooding. There’s a reason that… Fuente: The Guardian - World.</description>
+      <description>Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election Victorian election 2026 guide: what you need to know Confused about who to vote for? Check the parties’ key promises and policies See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Keysborough Gardens primary school poll closed The Victorian Electoral Commussion has said the voting booth at Keysborough Gardens primary school has been closed for the day due to flooding. There’s a reason that… Publicado también por: ABC News Australia. Fuente: The Guardian - World.</description>
       <guid isPermaLink="false">cron-rss-noticias:d5b0d890f097243b</guid>
       <pubDate>Sat, 28 Nov 2026 01:44:33 +0000</pubDate>
       <category>ambiente</category>
       <category>politica</category>
       <category>Global</category>
+      <category>Oceanía</category>
       <dc:creator>Josh Taylor</dc:creator>
       <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
       <media:content url="https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=033aba6c79bd77cdb16e282fc8422b86" medium="image" />
@@ -1291,57 +1334,28 @@
       <enclosure url="https://i.guim.co.uk/img/media/75b036e7469fe11674f0efbb53133c32a0526e73/250_0_2500_2000/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4993d77611c6a12cc90f86b2c2c65f30" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>2 Men Arrested on Suspicion of Breaking Into Prince William and Kate’s Country Home</title>
-      <link>https://www.nytimes.com/2026/11/24/world/europe/prince-william-kate-home-break-in-anmer-hall-uk.html</link>
-      <description>The men were arrested near Anmer Hall, the couple’s country retreat in Norfolk, on Monday night. Fuente: The New York Times - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:41996cf09148d33d</guid>
-      <pubDate>Tue, 24 Nov 2026 16:31:07 +0000</pubDate>
+      <title>Ocho militares murieron en un accidente de helicóptero en Perú: uno de ellos era el piloto que había trasladado al papa León XIV</title>
+      <link>https://www.lanacion.com.ar/el-mundo/ocho-militares-murieron-en-un-accidente-de-helicoptero-en-peru-uno-de-ellos-era-el-piloto-que-habia-nid28112026/</link>
+      <description>Hay un solo sobreviviente; la aeronave realizaba una misión en un valle de la Amazonia local donde existen laboratorios para elaborar cocaína Publicado también por: Clarín - Mundo. Fuente: La Nación - El Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:829f68f6cb49b185</guid>
+      <pubDate>Sat, 28 Nov 2026 18:43:13 +0000</pubDate>
       <category>mundo</category>
-      <category>América del Norte</category>
-      <dc:creator>Stephen Castle</dc:creator>
-      <source url="https://rss.nytimes.com/services/xml/rss/nyt/World.xml">The New York Times - World</source>
-      <media:content url="https://static01.nyt.com/images/2026/11/24/world/24int-UK-ROYALS-BREAK-IN-bbbb/24int-UK-ROYALS-BREAK-IN-bbbb-mediumSquareAt3X.jpg" medium="image" />
-      <enclosure url="https://static01.nyt.com/images/2026/11/24/world/24int-UK-ROYALS-BREAK-IN-bbbb/24int-UK-ROYALS-BREAK-IN-bbbb-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+      <category>América Latina</category>
+      <source url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/">La Nación - El Mundo</source>
+      <media:content url="https://resizer.glanacion.com/resizer/v2/XN2JRCLZ6NCDDNDANJVJQ4NLTE.png?auth=2b27cb6c1c744ee8da4fa582ec159e433cff7bef45928b9a21f19910ff7aba3b&amp;smart=true&amp;width=705&amp;height=431" medium="image" />
+      <enclosure url="https://resizer.glanacion.com/resizer/v2/XN2JRCLZ6NCDDNDANJVJQ4NLTE.png?auth=2b27cb6c1c744ee8da4fa582ec159e433cff7bef45928b9a21f19910ff7aba3b&amp;smart=true&amp;width=705&amp;height=431" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Homo erectus lived in the rainforest alongside Denisovans</title>
-      <link>https://arstechnica.com/science/2026/11/homo-erectus-lived-in-the-rainforest-alongside-denisovans/</link>
-      <description>You can learn a surprising amount from a few loose teeth. Fuente: Ars Technica.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e06b69d7fe20dc87</guid>
-      <pubDate>Tue, 24 Nov 2026 16:01:19 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Kiona N. Smith</dc:creator>
-      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/forest-eyes-1152x648.jpg" medium="image" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/forest-eyes-1152x648.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals</title>
-      <link>https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data</link>
-      <description>Exclusive: Records list 349 deaths in three years in Mali and also shed light on Russia’s military activity elsewhere in Africa When the attack on Kidal began before dawn on 25 April this year, the Russian fighters were caught off guard. Within the first hour, checkpoints on the outskirts of the remote desert city nestled among the rocky hills of northern Mali had fallen to the insurgents, who pushed towards the police station where fierce fighting erupted. “Everything was happening at once. Explosions were going off all around us, people were shouting,” recalled a former member of Russia’s… Fuente: The Guardian - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:49ecd9df95022a3a</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:50 +0000</pubDate>
+      <title>Dozens killed in Myanmar military strikes on wedding venue and school</title>
+      <link>https://www.bbc.co.uk/news/articles/cm752q30q5leo</link>
+      <description>Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days. Fuente: BBC News - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:845367fd5f6e5933</guid>
+      <pubDate>Sat, 28 Nov 2026 16:53:20 +0000</pubDate>
       <category>conflictos</category>
-      <category>Europa</category>
-      <category>África</category>
-      <dc:creator>Pjotr Sauer, Michael Goodier, Harriet Agerholm and Philip McMahon</dc:creator>
-      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
-      <media:content url="https://i.guim.co.uk/img/media/10e1ca6b5f3fb26e97a3db600a8ac46bde25afdf/1_0_4998_4000/master/4998.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=847839bf6f4eb8b97ad9053e00a60478" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/10e1ca6b5f3fb26e97a3db600a8ac46bde25afdf/1_0_4998_4000/master/4998.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=847839bf6f4eb8b97ad9053e00a60478" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Leaked data suggests 500,000 Russian soldiers killed since start of Ukraine invasion</title>
-      <link>https://www.france24.com/en/video/20261124-leaked-data-suggests-500-000-russian-soldiers-killed-since-start-of-ukraine-invasion</link>
-      <description>More than 500,000 Russian soldiers have been killed in the war with Ukraine, according to an estimate by a number of media organisations. The figures are based on a huge dataset that was hacked from Russia’s state statistics agency Rosstat by Belarusian activist group Cyber Partisans and a Ukrainian hacker group, Silent Crow. Two independent Russian news outlets Meduza and Mediazona say the death toll may rise to more than 700,000 once missing soldiers are included. Fuente: France 24 - English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:4c4c513fb80761f5</guid>
-      <pubDate>Tue, 24 Nov 2026 15:53:03 +0000</pubDate>
-      <category>conflictos</category>
-      <category>Europa</category>
-      <dc:creator>FRANCE24</dc:creator>
-      <source url="https://www.france24.com/en/rss">France 24 - English</source>
-      <media:content url="https://s.france24.com/media/display/c10d4f8e-e81d-11f1-82e4-81da3ab2acbb/w:1024/p:16x9/EN-20261124-160120-160737-CS.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/c10d4f8e-e81d-11f1-82e4-81da3ab2acbb/w:1024/p:16x9/EN-20261124-160120-160737-CS.jpg" type="image/jpeg" length="0" />
+      <category>Asia</category>
+      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Two staff killed in Israeli strike on Gaza medical clinic, MSF says</title>
@@ -1558,19 +1572,29 @@
       <enclosure url="https://th-i.thgim.com/public/incoming/5byumo/article71740904.ece/alternates/LANDSCAPE_1200/2026-11-24T221933Z_687132274_RC279IA88NC8_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Colombia: At least 25 injured in bombing as armed violence resurges</title>
-      <link>http://www.africanews.com/2026/11/24/colombia-at-least-25-injured-in-bombing-as-armed-violence-resurges/</link>
-      <description>At least 25 people were injured in a bombing in Villavicencio, damaging government buildings, businesses and vehicles. Meanwhile, hundreds of residents marched with candles in Cúcuta following a separate attack, amid a resurgence of armed violence in Colombia. Publicado también por: Euronews. Fuente: Africanews.</description>
-      <guid isPermaLink="false">cron-rss-noticias:901089d6ea3013e0</guid>
-      <pubDate>Tue, 24 Nov 2026 15:55:06 +0000</pubDate>
+      <title>Dozens reported killed in series of Myanmar air attacks</title>
+      <link>https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss</link>
+      <description>A wedding party, school, monastery, market and camp for displaced people were bombed. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:b2c837181ba46840</guid>
+      <pubDate>Sat, 28 Nov 2026 17:29:28 +0000</pubDate>
       <category>mundo</category>
-      <category>América Latina</category>
-      <category>África</category>
+      <category>Asia</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
+    <item>
+      <title>Putin unveils new nuclear submarine</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss</link>
+      <description>Nuclear-powered submarines are a key part of Russia's nuclear deterrent because their ability to operate covertly underwater ensures a retaliatory strike capability in the event of an attack Publicado también por: The Hindu - International. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:2f850368a57c6454</guid>
+      <pubDate>Sat, 28 Nov 2026 13:32:51 +0000</pubDate>
+      <category>mundo</category>
       <category>Europa</category>
-      <dc:creator>editorial@africanews.com (Alexis Caraco)</dc:creator>
-      <source url="https://www.africanews.com/feed/rss">Africanews</source>
-      <media:content url="http://images.euronews.com/articles/stories/10/00/64/89/640x360_cmsv2_47f8f215-a391-5f8b-ad04-2fa5745f9a47-10006489.jpg?1795533249" medium="image" />
-      <enclosure url="http://images.euronews.com/articles/stories/10/00/64/89/640x360_cmsv2_47f8f215-a391-5f8b-ad04-2fa5745f9a47-10006489.jpg?1795533249" type="image/jpeg" length="0" />
+      <category>Medio Oriente</category>
+      <category>Asia</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+      <media:content url="https://th-i.thgim.com/public/incoming/cjpm1t/article71753564.ece/alternates/LANDSCAPE_1200/Russia_Putin_51393.jpg" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/cjpm1t/article71753564.ece/alternates/LANDSCAPE_1200/Russia_Putin_51393.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Yemen government forces hit Houthi positions as UN warns of hunger crisis</title>
@@ -1595,30 +1619,6 @@
       <source url="https://www.abc.net.au/news/feed/51120/rss.xml">ABC News Australia</source>
       <media:content url="https://live-production.wcms.abc-cdn.net.au/f5f8ff4473ded8512d106d912670cf09?impolicy=wcms_crop_resize&amp;cropH=900&amp;cropW=1600&amp;xPos=0&amp;yPos=150&amp;width=862&amp;height=485" medium="image" />
       <enclosure url="https://live-production.wcms.abc-cdn.net.au/f5f8ff4473ded8512d106d912670cf09?impolicy=wcms_crop_resize&amp;cropH=900&amp;cropW=1600&amp;xPos=0&amp;yPos=150&amp;width=862&amp;height=485" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Stunted sprouts: heatwaves and drought take toll on festive vegetable</title>
-      <link>https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable</link>
-      <description>The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica They are a key ingredient in many Christmas dinners, but brussels sprouts appearing on diners’ plates this festive season are likely to be smaller than usual, after the hot, dry summer took its toll on the water-loving crop. Sprouts are generally planted outdoors between March and early June, meaning they were already in the ground when the UK faced a series of heatwaves and drought conditions across Wales and most of England. Continue reading... Publicado también por: The Guardian - Environment. Fuente: The Guardian - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:9d2b961f66b30da0</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:34 +0000</pubDate>
-      <category>ambiente</category>
-      <category>Europa</category>
-      <dc:creator>Joanna Partridge</dc:creator>
-      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
-      <media:content url="https://i.guim.co.uk/img/media/60e5c88dc6e8b92522341cef05d9996c4212e6a8/0_309_2142_1714/master/2142.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6154beea9d0f8bcb2042e6bf4edaace7" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/60e5c88dc6e8b92522341cef05d9996c4212e6a8/0_309_2142_1714/master/2142.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6154beea9d0f8bcb2042e6bf4edaace7" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Iran war live: Italy says drone in deadly Kuwait attack was made in Iran</title>
-      <link>https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss</link>
-      <description>Deputy chief of Iran's armed forces says military in a state of absolute readiness to respond to any 'misstep by enemy'. Fuente: Al Jazeera English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:a9472e497817824f</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>conflictos</category>
-      <category>Europa</category>
-      <category>Medio Oriente</category>
-      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
     </item>
   </channel>
 </rss>
