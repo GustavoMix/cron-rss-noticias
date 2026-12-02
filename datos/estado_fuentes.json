@@ -1,18 +1,19 @@
 {
-  "generado_en": "2026-12-01T10:55:13+00:00",
+  "generado_en": "2026-12-02T09:00:54+00:00",
   "resumen": {
     "fuentes": 141,
     "por_estado": {
       "no_ejecutada": 80,
-      "ok": 46,
-      "error": 15
+      "ok": 45,
+      "error": 15,
+      "sin_novedades": 1
     },
     "bloqueadas": 0,
     "con_error": 15,
     "descartes_en_proceso": {
       "sin_titulo_o_url": 4,
-      "muy_vieja": 192,
-      "agrupadas_como_duplicado": 51
+      "muy_vieja": 166,
+      "agrupadas_como_duplicado": 33
     }
   },
   "fuentes": [
@@ -1549,7 +1550,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 465,
+      "duracion_ms": 148,
       "error": null
     },
     {
@@ -1565,7 +1566,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 129,
+      "duracion_ms": 164,
       "error": null
     },
     {
@@ -1581,7 +1582,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 77,
+      "duracion_ms": 133,
       "error": null
     },
     {
@@ -1597,7 +1598,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 130,
+      "duracion_ms": 190,
       "error": null
     },
     {
@@ -1613,7 +1614,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 52,
+      "duracion_ms": 218,
       "error": null
     },
     {
@@ -1629,7 +1630,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 100,
+      "duracion_ms": 23,
       "error": null
     },
     {
@@ -1645,7 +1646,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 342,
+      "duracion_ms": 147,
       "error": null
     },
     {
@@ -1661,7 +1662,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 111,
+      "duracion_ms": 243,
       "error": null
     },
     {
@@ -1676,8 +1677,8 @@
       "peso": 5,
       "activa": true,
       "estado": "ok",
-      "items": 22,
-      "duracion_ms": 249,
+      "items": 29,
+      "duracion_ms": 142,
       "error": null
     },
     {
@@ -1693,7 +1694,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 174,
+      "duracion_ms": 102,
       "error": null
     },
     {
@@ -1709,7 +1710,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 266,
+      "duracion_ms": 355,
       "error": null
     },
     {
@@ -1724,8 +1725,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 13,
-      "duracion_ms": 74,
+      "items": 12,
+      "duracion_ms": 216,
       "error": null
     },
     {
@@ -1741,7 +1742,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 281,
+      "duracion_ms": 180,
       "error": null
     },
     {
@@ -1756,8 +1757,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 24,
-      "duracion_ms": 162,
+      "items": 23,
+      "duracion_ms": 592,
       "error": null
     },
     {
@@ -1773,7 +1774,7 @@
       "activa": true,
       "estado": "ok",
       "items": 4,
-      "duracion_ms": 602,
+      "duracion_ms": 461,
       "error": null
     },
     {
@@ -1787,9 +1788,9 @@
       "idioma": "en",
       "peso": 3,
       "activa": true,
-      "estado": "ok",
-      "items": 40,
-      "duracion_ms": 46,
+      "estado": "sin_novedades",
+      "items": 0,
+      "duracion_ms": 95,
       "error": null
     },
     {
@@ -1805,7 +1806,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 150,
+      "duracion_ms": 120,
       "error": null
     },
     {
@@ -1821,7 +1822,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 197,
+      "duracion_ms": 177,
       "error": null
     },
     {
@@ -1837,7 +1838,7 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 97,
+      "duracion_ms": 121,
       "error": null
     },
     {
@@ -1853,7 +1854,7 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 134,
+      "duracion_ms": 222,
       "error": null
     },
     {
@@ -1869,7 +1870,7 @@
       "activa": true,
       "estado": "ok",
       "items": 26,
-      "duracion_ms": 92,
+      "duracion_ms": 200,
       "error": null
     },
     {
@@ -1885,7 +1886,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 307,
+      "duracion_ms": 301,
       "error": null
     },
     {
@@ -1901,7 +1902,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 40,
+      "duracion_ms": 213,
       "error": null
     },
     {
@@ -1917,7 +1918,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 264,
+      "duracion_ms": 1231,
       "error": null
     },
     {
@@ -1933,7 +1934,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 188,
+      "duracion_ms": 234,
       "error": null
     },
     {
@@ -1949,7 +1950,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 709,
+      "duracion_ms": 603,
       "error": null
     },
     {
@@ -1965,7 +1966,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 863,
+      "duracion_ms": 211,
       "error": null
     },
     {
@@ -1981,7 +1982,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 50,
+      "duracion_ms": 115,
       "error": null
     },
     {
@@ -1997,7 +1998,7 @@
       "activa": true,
       "estado": "ok",
       "items": 32,
-      "duracion_ms": 169,
+      "duracion_ms": 154,
       "error": null
     },
     {
@@ -2013,7 +2014,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 121,
+      "duracion_ms": 425,
       "error": null
     },
     {
@@ -2029,7 +2030,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 110,
+      "duracion_ms": 76,
       "error": null
     },
     {
@@ -2045,7 +2046,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 183,
+      "duracion_ms": 168,
       "error": null
     },
     {
@@ -2061,7 +2062,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 148,
+      "duracion_ms": 185,
       "error": null
     },
     {
@@ -2077,7 +2078,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 233,
+      "duracion_ms": 275,
       "error": null
     },
     {
@@ -2093,7 +2094,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 396,
+      "duracion_ms": 429,
       "error": null
     },
     {
@@ -2109,7 +2110,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 361,
+      "duracion_ms": 290,
       "error": null
     },
     {
@@ -2125,7 +2126,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 520,
+      "duracion_ms": 534,
       "error": null
     },
     {
@@ -2140,8 +2141,8 @@
       "peso": 3,
       "activa": true,
       "estado": "ok",
-      "items": 7,
-      "duracion_ms": 275,
+      "items": 6,
+      "duracion_ms": 91,
       "error": null
     },
     {
@@ -2157,7 +2158,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 62,
+      "duracion_ms": 137,
       "error": null
     },
     {
@@ -2173,7 +2174,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 453,
+      "duracion_ms": 423,
       "error": null
     },
     {
@@ -2189,7 +2190,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 75,
+      "duracion_ms": 136,
       "error": null
     },
     {
@@ -2205,7 +2206,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 98,
+      "duracion_ms": 242,
       "error": null
     },
     {
@@ -2221,7 +2222,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 176,
+      "duracion_ms": 194,
       "error": null
     },
     {
@@ -2236,8 +2237,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 10,
-      "duracion_ms": 10275,
+      "items": 13,
+      "duracion_ms": 10239,
       "error": null
     },
     {
@@ -2253,7 +2254,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 130,
+      "duracion_ms": 237,
       "error": null
     },
     {
@@ -2269,7 +2270,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 85,
+      "duracion_ms": 235,
       "error": null
     }
   ]
