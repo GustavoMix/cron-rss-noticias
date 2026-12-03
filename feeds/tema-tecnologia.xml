@@ -7,9 +7,797 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:34:30 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-tecnologia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mi ChatGPT ahora edita los vídeos en CapCut. El problema: los edita solo cuando quiere</title>
+      <link>https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere</link>
+      <description>Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta bastante más que el escrito, por eso me atrae la idea de hacer lo primero con lo segundo. ¿Por qué no subirle los cortes a ChatGPT y decirle cómo quiero el resultado? CapCut ha abierto la puerta justo a esto. El plugin . Tener soltura para escribir, y saber cómo hacerlo para expresar en texto las ideas, es la habilidad que no esperaba necesitar en el mundo de la IA avanzada. Es… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:488db673670dd842</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:23 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Iván Linares</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>This geothermal startup is betting lasers can slash drilling costs 95%</title>
+      <link>https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/</link>
+      <description>Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3278f6e348a3e77d</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Tim De Chant</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Tech companies issue urgent call for advanced security over AI threat</title>
+      <link>https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no</link>
+      <description>OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards. Publicado también por: BBC News - Business. Fuente: BBC News - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:4b23c0298c77bbd9</guid>
+      <pubDate>Thu, 03 Dec 2026 10:52:23 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA</title>
+      <link>https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia</link>
+      <description>Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desatado un debate sobre si la IA ya es una amenaza para la criptografía que protege internet. Lo que dijo. Prince escribía en X a última hora del miércoles 2 de diciembre que la gente no debería ignorar ni subestimar la situación, que Cloudflare había recibido una sesión informativa sobre algo importante y que aún no podía compartir todos los detalles. El consejo práctico que dio… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:1b9679741c64c6d7</guid>
+      <pubDate>Thu, 03 Dec 2026 10:49:28 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Antonio Vallejo</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege</title>
+      <link>https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege</link>
+      <description>La NSA ha pedido una transición "inmediata" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quién los ha hecho, en qué consisten ni qué algoritmos afectan. Pero la alerta está en rojo y a todo volumen. Esta noticia se está leyendo como un problema de espionaje, de alguien que en algún momento va a ser capaz de leer lo que mandamos online. Pero la lectura mejor argumentada hasta ahora señala a otra cosa: las firmas digitales. Y en las firmas, Internet apenas ha empezado a… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c69dc19ff703ae24</guid>
+      <pubDate>Thu, 03 Dec 2026 10:39:53 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Javier Lacort</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>AI's business revolution: Why companies need to rethink the way they work</title>
+      <link>https://www.france24.com/en/tv-shows/business/20261203-ai-s-business-revolution-why-companies-need-to-rethink-the-way-they-work</link>
+      <description>Artificial intelligence is rapidly transforming the corporate world, but simply adopting new tools may no longer be enough. As businesses look to harness AI to boost productivity and stay competitive, some are beginning to rethink how they operate from the ground up. Speaking to FRANCE 24, Mathieu Caillat, AXA Group's Chief Technology and AI Officer, discusses the challenges facing companies, Europe's position in the global AI race and the need to ensure innovation goes hand in hand with responsible regulation. Fuente: France 24 - English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:f533dc6c2c1a9318</guid>
+      <pubDate>Thu, 03 Dec 2026 10:39:48 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>Charles PELLEGRIN</dc:creator>
+      <source url="https://www.france24.com/en/rss">France 24 - English</source>
+      <media:content url="https://s.france24.com/media/display/bee89fe4-ef00-11f1-834c-3d6b480227b1/w:1024/p:16x9/capture-74e81431.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/bee89fe4-ef00-11f1-834c-3d6b480227b1/w:1024/p:16x9/capture-74e81431.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Un secreto de 90 años: bajo el césped de un cementerio de Nueva York viven unos 5,5 millones de abejas y nadie se había dado cuenta</title>
+      <link>https://www.xataka.com/ecologia-y-naturaleza/secreto-90-anos-cesped-cementerio-nueva-york-viven-unos-5-5-millones-abejas-nadie-se-habia-dado-cuenta</link>
+      <description>En 2008 , alguien en un laboratorio de la Universidad de Cornell decidió que era una buena idea ponerse a contar abejas. Y lo hicieron: durante seis años, cada primavera , la gente del laboratorio del entomólogo Bryan Danforth se plantaba delante de los manzanos del estado de Nueva York y capturaba todos los bichos que podían. La lógica decía que, entre todos esos insectos, la abeja de la miel arrasaría, pero había sorpresas . Al menos, en el manzanal de la propia universidad. Entre 2008 y 2015, la especie que más veces cayó en las redes fue una abeja silvestre de la que casi nadie había oído… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3c514bd86d4f79cd</guid>
+      <pubDate>Thu, 03 Dec 2026 10:35:05 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <dc:creator>Javier Jiménez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Amazon just broke its own record for the largest launch contract in history</title>
+      <link>https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/</link>
+      <description>Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c888256c95bfde40</guid>
+      <pubDate>Thu, 03 Dec 2026 10:31:08 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Stephen Clark</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Si no compraste la Nintendo Switch 2 en el Black Friday, todavía puedes hacerlo al mismo precio</title>
+      <link>https://www.xataka.com/seleccion/no-compraste-nintendo-switch-2-black-friday-todavia-puedes-hacerlo-al-precio</link>
+      <description>Ahora que ha finalizado el Black Friday y nos encontramos en la época previa a la Navidad, viene bien aprovechar las ofertas disponibles para ir comprando los regalos. La Nintendo Switch 2 bajó bastante de precio en estas últimas semanas, y lo bueno es que Amazon sigue manteniendo su precio de 439,99 euros . Nintendo Switch 2 Hoy en Amazon — 439,99 € Fnac — 469,99 € MediaMarkt — 499,00 € PcComponentes — 499,00 € El Corte Inglés — 499,90 € Xtralife — 499,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un regalazo para Navidad con un catálogo de juegos enorme La Nintendo… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:18831602542d150f</guid>
+      <pubDate>Thu, 03 Dec 2026 10:30:22 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Alberto García</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <description>An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c9fcd126e01c6f04</guid>
+      <pubDate>Thu, 03 Dec 2026 10:28:30 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>conflictos</category>
+      <category>Global</category>
+      <dc:creator>Jess Weatherbed</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella</title>
+      <link>https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella</link>
+      <description>Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. De ello dependen gestos tan cotidianos como pagar con tarjeta, consultar los resultados de una analítica médica o enviar un mensaje por WhatsApp. Esos candados digitales siguen funcionando hoy y no hay ninguna prueba de que nuestros datos corran un peligro repentino ahora mismo, así que lo primero es: calma. Sin embargo, en los últimos días han coincidido tres noticias que… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:557f478dc636fb3b</guid>
+      <pubDate>Thu, 03 Dec 2026 10:24:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>César Muela</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Así es la Meraki Espresso: una cafetera doméstica con molinillo Timemore y doble báscula</title>
+      <link>https://www.xataka.com/seleccion/asi-meraki-espresso-cafetera-domestica-molinillo-timemore-doble-bascula</link>
+      <description>Si estás buscando dar el salto al espresso de especialidad , seguro que te has encontrado ante una duda: elegir una cafetera superautomática cómoda pero limitada en el resultado, o montar una estación por piezas con molinillo independiente, básculas externas y máquina semiautomática. Meraki plantea una vía intermedia con la llegada de su cafetera espresso todo en un, un modelo pensado para centralizar todo el flujo barista en un único chasis sin renunciar a componentes propios de gama profesional. Con un precio oficial de 1.999 euros (que baja a 1.699 euros en campaña promocional junto a un… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:ef665c48daba1c62</guid>
+      <pubDate>Thu, 03 Dec 2026 10:16:20 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Fran León</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Convierte tu móvil, tablet o Nintendo Switch en consola portátil con este mando GameSir rebajado</title>
+      <link>https://www.xataka.com/seleccion/convierte-tu-movil-tablet-nintendo-switch-consola-portatil-este-mando-gamesir-rebajado</link>
+      <description>Quienes juegan habitualmente desde el móvil (ya sea a títulos nativos como ' Call of Duty Mobile ', ' Genshin Impact ' o servicios en la nube como Xbox Cloud Gaming y GeForce NOW, suelen toparse con el mismo límite en la mayoría de mandos telescópicos: se quedan pequeños en cuanto intentas encajar un teléfono con funda gruesa, una tablet compacta o una Nintendo Switch. El GameSir G8 Plus es uno de los mandos para móviles que sí sirven para los dispositivos más grandes (concretamente hasta de 21,5 cm). Ahora, puedes comprarlo rebajado en AliExpress, ya que está disponible por 55,69 euros… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:da6ffa2b5980f293</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:25 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Fran León</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub</title>
+      <link>https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub</link>
+      <description>HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC subsidiary Hang Seng Bank for the past five years, will take up the new post on January 20, HSBC said in a statement on Thursday. David Liao, co-CEO of Asia and the Middle East for HSBC, said the... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:a2f07614be0a46a2</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:08 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Enoch Yiu</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/86efe641-a4d4-40b2-a2c0-07436a8accdc_fefcb50e.jpg?itok=d19czY_c&amp;v=1796288872" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/86efe641-a4d4-40b2-a2c0-07436a8accdc_fefcb50e.jpg?itok=d19czY_c&amp;v=1796288872" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Borja de Nicolás, Movistar: "Vamos a empezar a pasar de 1 a 2 Gbps a nuestros clientes"</title>
+      <link>https://www.xataka.com/entrevistas/borja-nicolas-movistar-vamos-a-empezar-a-pasar-1-a-2-gbps-a-nuestros-clientes</link>
+      <description>Pocas veces se tiene la oportunidad de hablar largo y tendido con una figura como Borja de Nicolás, un hombre que, además de ser lector asiduo de Xataka, lleva más de 25 años en Telefónica desempeñando cargos de dirección en áreas tan relevantes como estrategia, atención al cliente o finanzas. En 2020, impulsó el lanzamiento de miMovistar como Director de Marketing de Productos, y en 2022, pasó a liderar la marca O2 hasta que fue designado Director General del segmento B2C. Actualmente, es Director de Marketing y Ventas B2C de Telefónica España . Con él he podido charlar de la estrategia de… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:09ef8cec4f2604da</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>Laura Sacristán</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>La NSA pide migrar "inmediatamente" a una criptografía poscuántica. Apple, OpenAI, Anthropic y otras tecnológicas están de acuerdo</title>
+      <link>https://www.xataka.com/seguridad/nsa-pide-migrar-inmediatamente-a-criptografia-poscuantica-apple-openai-anthropic-otras-tecnologicas-estan-acuerdo</link>
+      <description>Establecer un estándar de cifrado no es algo que se consiga de la noche a la mañana. Sin embargo, la IA está imponiendo su ritmo frenético y, ahora, ha puesto el foco en la criptografía y está haciendo tambalear los cimientos sobre los que se asienta todo el cifrado de internet: desde el que protege tus mensajes a tu banca online. A raíz de los últimos descubrimientos en materia de criptografía publicados por Anthropic y OpenAI , la Agencia Nacional de Seguridad de EEUU y su división de ciberseguridad han pedido a las grandes compañías acelerar la migración hacia cifrados postcuánticos con la… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6c3737e6b6503d78</guid>
+      <pubDate>Thu, 03 Dec 2026 09:20:12 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Rubén Andrés</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years</title>
+      <link>https://www.scmp.com/business/money/wealth/article/3376673/riches-revived-ai-links-power-sharpest-hong-kong-billionaire-wealth-surge-7-years</link>
+      <description>The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s artificial intelligence supply chain and the return of global fund managers, according to a UBS report. Hong Kong counted 82 US dollar billionaires this year, a net increase of six individuals, or 8 per cent, from 2025, according to the latest UBS Billionaire Ambitions Report. The Swiss bank surveyed 111 ultra-rich individuals with net assets of at... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c2a07940d5de1178</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:10 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Themis Qi</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/0f94821a-24fb-41fb-a3a7-1f9e2ec23cd4_5f3124a9.jpg?itok=RFdql_Lp&amp;v=1796274109" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/0f94821a-24fb-41fb-a3a7-1f9e2ec23cd4_5f3124a9.jpg?itok=RFdql_Lp&amp;v=1796274109" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Descubren 80 personas hacinadas en un inmueble en Cartagena. El problema es que los inquilinos hablan de más de 200</title>
+      <link>https://www.xataka.com/magnet/descubren-80-personas-hacinadas-inmueble-cartagena-problema-que-inquilinos-hablan-200</link>
+      <description>El número 5 de la calle San Martín de Porres, en el Ensanche de Cartagena, era un antiguo gimnasio . Desde hace años funcionaba como edificio de habitaciones, literalmente junto a los juzgados . El pasado martes entraron técnicos de Urbanismo, Servicios Sociales y agentes de la Policía Local , con autorización judicial. Lo que encontraron: 41 habitáculos levantados al dividir el interior. Y solo tres baños. Entre cubos y mochilas, el Ayuntamiento identificó a unas 80 personas. Los inquilinos aseguran que vivían entre 200 y 300. Con la cifra oficial tocarían unas 27 personas por baño. Con la… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c1412df0bb523aba</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Isra Fdez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Las gangas del día hoy (jueves 3 de diciembre) con descuentazos de Lidl, Amazon y más</title>
+      <link>https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-3-diciembre-descuentazos-lidl-amazon</link>
+      <description>Las gangas más potentes que encontramos hoy, 3 de diciembre: Freidora de aire Cosori Dual Blaze Twinfry 299,00 € -40% 179,00 € PcComponentes whatsapp facebook twitter 10 litros con revestimiento cerámico libre de PFAS, 6 en 1 TV Philips OLED 55OLED801/12 55" 1.799,00 € -50% 899,00 € PcComponentes whatsapp facebook twitter 4K UltraHD 120Hz Smart TV Titan OS HDR10 Ambilight Atornillador Parkside 23,99 € -50% 11,99 € Lidl whatsapp facebook twitter Atornillador de impacto a batería de 20V Más ofertas que recomendamos Aspiradora sin cable tipo Dyson por 189,99 euros 94,99 euros en Amazon (con un… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:4809d0b5dca844dd</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:24 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Carlos Castillo</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>‘China risk’ won’t halt Southeast Asia’s data centre boom</title>
+      <link>https://www.scmp.com/opinion/asia-opinion/article/3376672/china-risk-wont-halt-southeast-asias-data-centre-boom</link>
+      <description>Nowhere is the geopolitical fallout from the Nvidia spying scandal more apparent than in Southeast Asia’s booming data centre market. On November 16, the US Commerce Department announced new rules aimed at closing one of the biggest loopholes in America’s export control regime. The workaround had allowed Chinese hyperscalers and artificial intelligence (AI) labs to access advanced memory chips remotely by renting computing power from data centres and cloud providers overseas. In a sign of the... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:0b65621d2970a206</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:08 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Nicholas Spiro</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/ca5e5867-8cff-4d9f-9bd8-d23520a971a9_ceaa9c00.jpg?itok=fYd94869&amp;v=1796273722" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/ca5e5867-8cff-4d9f-9bd8-d23520a971a9_ceaa9c00.jpg?itok=fYd94869&amp;v=1796273722" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>AI’s hunger for memory chips is making smartphones even pricier in 2027</title>
+      <link>https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027</link>
+      <description>Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012, according to research firm IDC. Global shipments were projected to drop 12.6 per cent year on year to 953 million units in 2027, according to a report published on Wednesday. The forecast marks a sharp downgrade from IDC’s earlier estimate of a 2.9 per cent decline. The contraction... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6baa5299919f4692</guid>
+      <pubDate>Thu, 03 Dec 2026 07:30:08 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Iris Deng</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/2bb1cabb-6d46-433b-a910-45e0cc4247f8_b27fb5da.jpg?itok=1XRHUNjc&amp;v=1796280281" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/2bb1cabb-6d46-433b-a910-45e0cc4247f8_b27fb5da.jpg?itok=1XRHUNjc&amp;v=1796280281" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Audi ha reducido la producción en su nueva fábrica china. Todo apunta a pérdidas de unos 500 millones de euros</title>
+      <link>https://www.xataka.com/movilidad/audi-ha-reducido-produccion-su-nueva-fabrica-china-todo-apunta-a-perdidas-unos-500-millones-euros</link>
+      <description>Una de las grandes dificultades a las que se enfrenta la industria del automóvil es que las decisiones que toma hoy condicionan su actividad durante muchos años. Entre el momento en el que un fabricante proyecta una nueva fábrica y aquel en el que los primeros coches salen de su línea de montaje, las preferencias de los consumidores y la oferta de sus competidores pueden haber cambiado sustancialmente. En China, donde los fabricantes europeos compiten con una industria local cada vez más sofisticada , Audi está descubriendo lo difícil que resulta ajustar esas previsiones. En Changchun, en el… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:5e6a1a7eb6209389</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:21 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <category>Asia</category>
+      <dc:creator>Javier Marquez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Tiger Global in talks to back India’s BharatPe at a steep valuation cut</title>
+      <link>https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/</link>
+      <description>BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:ad15b4f984d359e3</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Jagmeet Singh</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs</title>
+      <link>https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs</link>
+      <description>Chinese memory chip giant ChangXin Memory Technologies (CXMT) is expanding beyond its core business with a planned 900 million yuan (US$135 million) investment in a domestic custom chip designer of edge AI chips, capitalising on surging demand for home-grown artificial intelligence semiconductors amid tightening US export restrictions. A wholly owned investment arm of CXMT would acquire a 20 per cent stake in the custom chip subsidiary of Shanghai-listed ASR Microelectronics, according to an... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:fff8e192d9250839</guid>
+      <pubDate>Thu, 03 Dec 2026 04:48:06 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Howard Liu</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/b8ad820e-1e23-4490-8438-9b91865fd167_cd370057.jpg?itok=7V8VGOmA&amp;v=1796273284" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/b8ad820e-1e23-4490-8438-9b91865fd167_cd370057.jpg?itok=7V8VGOmA&amp;v=1796273284" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography/</link>
+      <description>Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 361 # Comments: 329 Fuente: Hacker News - Portada.</description>
+      <guid isPermaLink="false">cron-rss-noticias:cf5ad4479aaaa02d</guid>
+      <pubDate>Thu, 03 Dec 2026 03:58:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>conflictos</category>
+      <category>Global</category>
+      <dc:creator>thomasm6m6</dc:creator>
+      <source url="https://hnrss.org/frontpage">Hacker News - Portada</source>
+    </item>
+    <item>
+      <title>Nvidia’s head lawyer just made Jensen Huang look even worse</title>
+      <link>https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview</link>
+      <description>Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:33ab96f67fab85e2</guid>
+      <pubDate>Thu, 03 Dec 2026 02:27:25 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Lauren Feiner</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+      <description>Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c208c1d16db12a78</guid>
+      <pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Julie Bort</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</title>
+      <link>https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/</link>
+      <description>AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:79592d7e2cebcc1a</guid>
+      <pubDate>Thu, 03 Dec 2026 01:44:59 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <dc:creator>Julie Bort</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Here's what we know about China's recent test of a space weapon</title>
+      <link>https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/</link>
+      <description>The test unfolded several hundred miles above Earth in late October. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6dd46e3d07a6fc66</guid>
+      <pubDate>Thu, 03 Dec 2026 00:54:35 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Stephen Clark</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>GameStop is auctioning off the ‘Game Informer Vault’</title>
+      <link>https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction</link>
+      <description>GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the "Game Informer Vault," a collection that the company says includes "more than 14,000 cataloged items spanning generations of video games and gaming culture." The price of the auction on eBay, as […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:ac96b9d7af9f76a4</guid>
+      <pubDate>Wed, 02 Dec 2026 23:27:44 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Jay Peters</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>The iPhone Duo might have more hinge issues</title>
+      <link>https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs</link>
+      <description>Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an "issue" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:d07168c0603a116b</guid>
+      <pubDate>Wed, 02 Dec 2026 23:04:30 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Jay Peters</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>La estrepitosa caída del campeón olímpico Teddy Riner en la carrera por el Elíseo</title>
+      <link>https://www.elmundo.es/internacional/2026/12/03/6b103cc2e85ecee1648b458f.html</link>
+      <description>Sus declaraciones sobre Ucrania y las revelaciones sobre el uso de inteligencia artificial en su campaña lastran las aspiraciones presidenciales del judaco Leer Fuente: El Mundo - Internacional.</description>
+      <guid isPermaLink="false">cron-rss-noticias:04f9168252dcd78d</guid>
+      <pubDate>Wed, 02 Dec 2026 23:01:45 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>Carlos Fresneda</dc:creator>
+      <source url="https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml">El Mundo - Internacional</source>
+      <media:content url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962265360798.jpg" medium="image" />
+      <enclosure url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962265360798.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</title>
+      <link>https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/</link>
+      <description>The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:8085b03f49bf7619</guid>
+      <pubDate>Wed, 02 Dec 2026 22:44:41 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Lucas Ropek</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Google Meet’s new ‘Capturing’ badge shows a call is being recorded</title>
+      <link>https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed</link>
+      <description>Google is adding a big new "Capturing" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:41f742b0c21d3d8c</guid>
+      <pubDate>Wed, 02 Dec 2026 22:02:39 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Jay Peters</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</title>
+      <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
+      <description>The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:7b18e52c957cfc4d</guid>
+      <pubDate>Wed, 02 Dec 2026 21:42:03 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Julie Bort</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Independent testing shows Army detonation didn’t spread lead through Iowa</title>
+      <link>https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/</link>
+      <description>The EPA said all of its data also shows no evidence of lead deposition. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:ebc7e2b588a0f66d</guid>
+      <pubDate>Wed, 02 Dec 2026 21:41:40 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Beth Mole</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Waymo is opening its robotaxi services to teens in 6 more cities</title>
+      <link>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</link>
+      <description>Teens can now hail Waymo robotaxis in eight cities total. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6a11221167602741</guid>
+      <pubDate>Wed, 02 Dec 2026 21:41:32 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Kirsten Korosec</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Europa ha comparado la conducción manual y automática de trenes. Ahora sabemos quién gana en ahorro energético</title>
+      <link>https://www.xataka.com/movilidad/europa-ha-comparado-conduccion-manual-automatica-trenes-ahora-sabemos-quien-gana-ahorro-energetico</link>
+      <description>Dos trenes idénticos pueden recorrer la misma distancia, detenerse en las mismas estaciones y llegar a su destino a la hora prevista sin haber consumido necesariamente la misma cantidad de energía. Entre la salida y la llegada hay una sucesión de decisiones sobre cuándo acelerar, a qué velocidad circular y en qué momento empezar a frenar. Son decisiones que afectan al consumo energético y que abren una vía para mejorar la eficiencia del ferrocarril sin necesidad de sustituir los motores de los trenes que ya tenemos. Europa lleva tiempo explorando las posibilidades que ofrece la automatización… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:b8686b5d494707b2</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:22 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>Javier Marquez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects</title>
+      <link>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</link>
+      <description>Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:71b5d789f0ec1c46</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Sheena Vasani</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>Someone made a website to help you find your Spotify Wrapped Audio Twin</title>
+      <link>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</link>
+      <description>Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:e830700e6ea3532e</guid>
+      <pubDate>Wed, 02 Dec 2026 20:53:33 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Sarah Perez</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Court forces Kalshi to stop offering underage sports gambling in New York</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/</link>
+      <description>NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:85be1ae2e46ecead</guid>
+      <pubDate>Wed, 02 Dec 2026 20:35:19 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <dc:creator>Jon Brodkin</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra</title>
+      <link>https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra</link>
+      <description>Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de los fenómenos meteorológicos y obtener imágenes cada vez más detalladas. Sin embargo, hay una parte de este proceso que suele pasar más desapercibida y de la que depende buena parte de su utilidad: cómo hacemos llegar toda esa información desde el espacio hasta nuestros ordenadores. China acaba de dar un paso importante… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:21698c9a289b8544</guid>
+      <pubDate>Wed, 02 Dec 2026 20:30:21 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Javier Marquez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Flock to lay off 28% of its staff</title>
+      <link>https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/</link>
+      <description>The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:8a45d717332d4894</guid>
+      <pubDate>Wed, 02 Dec 2026 19:39:10 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Lucas Ropek</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Luz Ma, CEO de Chint Energy: "España está en una fase que recuerda a China hace 15 años"</title>
+      <link>https://www.xataka.com/energia/luz-ma-ceo-chint-energy-espana-esta-fase-que-recuerda-a-china-hace-15-anos</link>
+      <description>España tiene uno de los mayores potenciales solares de Europa, pero eso no significa que toda la energía que generamos termine aprovechándose . Y es que parte de la electricidad que se produce debe reducirse o acaba por no integrarse en la red: a mediados de octubre de este año, España había alcanzado los 6 TWh en vertidos eléctricos no remunerados, el equivalente al cálculo de la energía que consumen dos millones de hogares en nuestro país. Por tanto, generar electricidad es solo una parte del desafío. Es una de las cuestiones que plantea Luz Ma, CEO de Chint Energy, la filial española del… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:bd1bd4220fe33504</guid>
+      <pubDate>Wed, 02 Dec 2026 19:32:26 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <category>Asia</category>
+      <dc:creator>Alexandra Ramírez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <description>The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:15fa4a036d89a8ca</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Russell Brandom</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</title>
+      <link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link>
+      <description>Google's voice models are finally getting the Gemini 4 treatment. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:911e73ceb18cdfb3</guid>
+      <pubDate>Wed, 02 Dec 2026 19:21:36 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Ryan Whitwam</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Mastodon redesigns its app, putting custom feeds in the spotlight</title>
+      <link>https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/</link>
+      <description>With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:58cbcc58eb84c210</guid>
+      <pubDate>Wed, 02 Dec 2026 19:10:51 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Sarah Perez</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients</title>
+      <link>https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/</link>
+      <description>An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:bbe3c0eef7285c1b</guid>
+      <pubDate>Wed, 02 Dec 2026 19:08:06 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Zack Whittaker</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <description>Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:7d5b30e03a4b9181</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Emma Roth</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>This big and bold Bose Bluetooth speaker is $120 off right now</title>
+      <link>https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale</link>
+      <description>The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, […] Fuente: The Verge.</description>
+      <guid isPermaLink="false">cron-rss-noticias:9fc54faf1a79809a</guid>
+      <pubDate>Wed, 02 Dec 2026 18:52:33 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Brad Bourque</dc:creator>
+      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
+    </item>
+    <item>
+      <title>Panasonic lanza un microondas sin ventana ni plato giratorio que mide la temperatura en 64 puntos</title>
+      <link>https://www.xataka.com/seleccion/panasonic-lanza-microondas-ventana-plato-giratorio-que-mide-temperatura-64-puntos</link>
+      <description>Los microondas suelen dividirse entre los modelos básicos que calientan a ojo y los hornos compactos o grill o convección que ocupan más espacio y complican la limpieza. Panasonic acaba de presentar el Zensory (NN-SF59SM), un microondas sin grill de gama alta que apuesta por un enfoque diferente: eliminar la ventana frontal y el plato giratorio tradicional a cambio de sensores infrarrojos y un interior plano de 28 litros, con un precio de 349 euros y llegada prevista a España este mes. Un microondas diferente al resto La tecnología de sensores es el eje central del equipo y te evitará tener… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:b43c7df180c74f29</guid>
+      <pubDate>Wed, 02 Dec 2026 18:46:19 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>Fran León</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm</title>
+      <link>https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/</link>
+      <description>Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6ce16f8193311568</guid>
+      <pubDate>Wed, 02 Dec 2026 18:35:45 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Aisha Malik</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Jensen Huang volvió Nvidia de la mano de la Casa Blanca. Su problema es cómo explicar a los políticos su relación con una espía</title>
+      <link>https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato</link>
+      <description>En el discurso de reincorporación a Nvidia, Jensen Huang dijo que aquella era "la reunión de empresa más difícil que he tenido". No sería la última. Durante esta semana, el renovado CEO de Nvidia deberá dar explicaciones ante el Congreso en varias comparecencias tanto a puerta cerrada como públicas antes los congresistas. La primer de ellas, que tuvo lugar a puerta cerrada en el Capitolio, tuvo que responder durante casi doce horas a las preguntas de dos comités de la Cámara de Representantes de EEUU. El director ejecutivo de Nvidia llegaba con un discurso muy medido , pensado para despejar… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6e70d4e3decff611</guid>
+      <pubDate>Wed, 02 Dec 2026 17:32:44 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <dc:creator>Rubén Andrés</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>How new materials can beat copper for internal chip wiring</title>
+      <link>https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/</link>
+      <description>Wiring connections between transistors is a major bottleneck on chip performance. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:55744e7e8a551a12</guid>
+      <pubDate>Wed, 02 Dec 2026 17:05:18 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Jacek Krywko</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <description>"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context." Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:5feaf5abfbb3b925</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>conflictos</category>
+      <category>Global</category>
+      <dc:creator>Russell Brandom</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Vetando al coche chino, Europa nos está condenando a ser más pobres</title>
+      <link>https://www.xataka.com/opinion/vetando-al-coche-chino-europa-nos-esta-condenando-a-ser-pobres</link>
+      <description>A partir del 1 de diciembre China empieza a descontar el número de coches híbridos que puede exportar a Europa. Podrá traer, como máximo 191.780 unidades en 200 días. El cupo lo ha puesto la Comisión Europea. Si 15 países que representen al menos el 65% de la población de la UE no se muestran contrarios antes de julio de 2027, la norma pasará de temporal a definitiva. Europa pone pie en pared. Intentó frenar los eléctricos y dejó abierta (queriendo o no) la puerta a los híbridos enchufables. Tremendo error. Sin los cupos, las previsiones apuntaban a que este año China habría colocado 800.000… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:66622082cf387195</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:28 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <category>Asia</category>
+      <dc:creator>Alberto de la Torre</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Android’s new voice broadcasting feature could make noisy places more accessible</title>
+      <link>https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/</link>
+      <description>Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:4c5e21cf994c3cdf</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:02 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Sarah Perez</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <description>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:0b160bc96d356240</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Asia</category>
+      <dc:creator>Rebecca Bellan</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/</link>
+      <description>State spent years digging through Amazon's trash to prevent pollution. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:2d85cdfc9e77dfef</guid>
+      <pubDate>Wed, 02 Dec 2026 16:32:33 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <dc:creator>Ashley Belanger</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Una dana se prepara para fastidiar el puente de diciembre. Y la pregunta no es si lo hará, sino dónde caerá el agua</title>
+      <link>https://www.xataka.com/ecologia-y-naturaleza/dana-se-prepara-para-fastidiar-puente-diciembre-pregunta-no-hara-sino-donde-caera-agua</link>
+      <description>El 18 de octubre, en Gandía cayeron 487,3 litros por metro cuadrado . A pocos kilómetros, en Pego, fueron 638,5 . Según el balance provisional , la dana Adam dejó cuatro fallecidos, 145 municipios confinados y certificó que la situación en el Mediterráneo había cambiado radicalmente. Lo que pasó en Valencia en 2024 era un caso extremo, sí; pero no un caso aislado. Siete semanas exactas después, el domingo 6 de diciembre, la palabra 'dana' vuelve. La tabla de AEMET para Gandia da para ese día un 90 % de probabilidad de lluvia y la incertidumbre está en cuánto y dónde. La gran pregunta de este… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:e0fe722628f46d4b</guid>
+      <pubDate>Wed, 02 Dec 2026 16:32:21 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Javier Jiménez</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+      <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+      <description>AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:347b6ee87bb3f083</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Aisha Malik</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Cancelar suscripciones, hacer cola para un concierto o dar de baja el coche: el Dot de mi ChatGPT puede con cualquier recado</title>
+      <link>https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt</link>
+      <description>Siempre es un buen momento para probar un agente de IA más . Si mi ordenador no explota antes, y mientras mis tokens aguanten, yo seguiré poniendo a prueba todo lo que va saliendo en cuestión de asistentes avanzados de IA. Y tocaba echarle el guante a Dots, el agente que OpenAI presentó a finales de septiembre. Llevo usándolo casi una semana y he podido enfrentarlo a otros de mis agentes , como Grok Bot y Hermes. Veredicto inicial: Dot es particularmente efectivo . La principal pega para probarlo era que OpenAI solo daba acceso a los Dots desde las cuentas Pro de ChatGPT . El segundo problema… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:89d7eae6ae5b4ab4</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>cultura</category>
+      <category>Global</category>
+      <dc:creator>Iván Linares</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Anthropic no ha conseguido comprar los datos de las biotech. Así que ha escogido otra vía: sentarse a su lado mientras trabajan</title>
+      <link>https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan</link>
+      <description>"Si licenciamos nuestros datos a Anthropic, ¿qué razón tenemos para existir?". La pregunta es de Ron Alfa, CEO de Noetik, una empresa estadounidense de biotecnología e IA, en un reportaje de The Information sobre las biotech que llevan meses dando largas a Anthropic, OpenAI y Google DeepMind. No es el único directivo de su sector que se está haciendo una pregunta muy similar. Relation Therapeutics ha contestado con un "no" a secas, a Kanvas las ofertas le han parecido poca cosa y el fondo DCVC ha recomendando a sus startups no vender. Por qué es importante . La de la biotecnología es, quizás… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:1bb5c92d0a56be6c</guid>
+      <pubDate>Wed, 02 Dec 2026 15:46:23 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Javier Lacort</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Un pequeño mando que convierte tu móvil en (casi) una Game Boy original: es un accesorio perfecto para jugar a videojuegos retro</title>
+      <link>https://www.xataka.com/seleccion/pequeno-mando-que-convierte-tu-movil-casi-game-boy-original-accesorio-perfecto-para-jugar-a-videojuegos-retro</link>
+      <description>Me gusta jugar con el móvil, pero no tanto los controles táctiles. Hay juegos de corte clásico que creo que se disfrutan mejor con un mando más tradicional , uno como este de 8BitDo : tiene un aspecto muy parecido al de una Game Boy original y cuesta 29,99 euros en Amazon (también en PcComponentes ). 8Bitdo FlipPad Mobile Gaming Controller for iPhone and Android, Flip-Style USB-C Gamepad for Vertical Mobile Gaming, G Classic Edition Hoy en Amazon — 29,99 € PcComponentes — 29,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un mando muy compacto compatible con Android e iOS… Fuente: Xataka.</description>
+      <guid isPermaLink="false">cron-rss-noticias:d2c4a1f12d099105</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:25 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Juan Lorente</dc:creator>
+      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
+    </item>
+    <item>
+      <title>Uber rival Bolt to acquire Bird and Spin assets in North American expansion</title>
+      <link>https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/</link>
+      <description>Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:c71a2c9682cabba7</guid>
+      <pubDate>Wed, 02 Dec 2026 14:50:26 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Kirsten Korosec</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <description>OpenAI is also updating ChatGPT mobile app's design with a tab for dots. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:03b8127c95127b4c</guid>
+      <pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Ivan Mehta</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Professor says West Point fired him for challenging climate science censorship</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/</link>
+      <description>His lawsuit claims the academy censored climate science and violated his speech rights. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:fdd6ba3ec3fae8ff</guid>
+      <pubDate>Wed, 02 Dec 2026 14:01:21 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América Latina</category>
+      <dc:creator>Avril Silva, Inside Climate News</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>You can now hail a robotaxi through Uber in Las Vegas</title>
+      <link>https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/</link>
+      <description>The robotaxis join those from Zoox and Waymo on the streets of Sin City. Fuente: Ars Technica.</description>
+      <guid isPermaLink="false">cron-rss-noticias:a94e3bf8377f3340</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:22 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Jonathan M. Gitlin</dc:creator>
+      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg" medium="image" />
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources</title>
       <link>https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources</link>
@@ -628,797 +1416,6 @@
       <category>Asia</category>
       <dc:creator>Rubén Andrés</dc:creator>
       <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
-      <link>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</link>
-      <description>Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:5f571c5bfb52be20</guid>
-      <pubDate>Tue, 01 Dec 2026 17:15:52 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Amanda Silberling</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Meta’s next social app, IRL, is designed to get people offline</title>
-      <link>https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/</link>
-      <description>A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:68457343494e6e9d</guid>
-      <pubDate>Tue, 01 Dec 2026 17:15:28 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Sarah Perez</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</link>
-      <description>Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50717614 Points: 235 # Comments: 70 Fuente: Hacker News - Portada.</description>
-      <guid isPermaLink="false">cron-rss-noticias:733e80f46210b1d8</guid>
-      <pubDate>Tue, 01 Dec 2026 17:06:27 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>salud</category>
-      <category>Global</category>
-      <dc:creator>carlesonielfa</dc:creator>
-      <source url="https://hnrss.org/frontpage">Hacker News - Portada</source>
-    </item>
-    <item>
-      <title>OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple</title>
-      <link>https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple</link>
-      <description>OpenAI presentó el viernes doce contrademandas contra Apple en un juzgado de Estados Unidos . Hay acusaciones de secretos robados y de contratos laborales abusivos, pero yo me quedo con un detalle ínfimo que en realidad cuenta media historia: un proveedor de anodizado pasaba piezas de las dos empresas, Apple y OpenAI, por la misma línea. Según OpenAI, a Apple no le gustaba ver sus encargos "en la misma zona o al mismo tiempo". ¿Y qué ha hecho el proveedor? Mandar lo de OpenAI al turno de noche . Otro fabricante, uno de los importantes, directamente se ha bajado del proyecto "por amenazas de… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:8821e81174021220</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:22 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <dc:creator>Javier Lacort</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios</title>
-      <link>https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios</link>
-      <description>Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo que implica que las conversaciones privadas de más de 21 millones de usuarios forman parte de ese paquete. Una coalición de 42 fiscales generales en Estados Unidos está intentando ponerle freno a esto. Por qué importa. Muchas de esos chats no son charlas casuales, pues según el escrito judicial de la coalición, los datos incluyen conversaciones en las que los usuarios… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:fd6b0da7cb0f3098</guid>
-      <pubDate>Tue, 01 Dec 2026 16:28:16 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <dc:creator>Antonio Vallejo</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Anders Bell, ingeniero de Volvo: “El problema del coche eléctrico no es la autonomía, es la ansiedad del perrito caliente”</title>
-      <link>https://www.xataka.com/movilidad/anders-bell-ingeniero-volvo-problema-coche-electrico-no-autonomia-ansiedad-perrito-caliente</link>
-      <description>¿Cuántos kilómetros son suficientes para que, como conductor, dieras por bueno comprar un coche eléctrico? ¿400? ¿500? ¿700? ¿1.000? ¿Y cuántos haces sin parar en el viaje más largo que haces a lo largo de un año? ¿Cuánto tiempo paras en esas ocasiones? Volvo cree tener la respuesta a todas las preguntas. Y lo define como "la ansiedad del perrito caliente". El perrito caliente . "Hemos encontrado un nuevo fenómeno. Lo llamamos ansiedad por el perrito caliente y está desplazando a la ansiedad por la autonomía". Son las palabras que ha utilizado Anders Bell, director de ingeniería y tecnología… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:d24c486045b3d0be</guid>
-      <pubDate>Tue, 01 Dec 2026 16:19:49 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Alberto de la Torre</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Si siempre has querido un retrete japonés, una empresa alemana tiene este de oferta que incluye boquilla y calefacción en el asiento</title>
-      <link>https://www.xataka.com/seleccion/siempre-has-querido-retrete-japones-empresa-alemana-tiene-este-oferta-que-incluye-boquilla-calefaccion-asiento</link>
-      <description>Siempre he querido un retrete japonés . La mayor parte de conocidos, por no decir todos, me han hablado muy bien de ellos, y siempre me han dado muchísima curiosidad. Afortunadamente desde hace mucho tiempo podemos encontrarlos, adaptados, en España. Los precios varían bastante dependiendo del modelo y de lo completo que sea, pero si buscamos algo que tenga buenas valoraciones, el retrete de la marca Leeventus ahora mismo se encuentra en Amazon con doble descuento que lo deja por 451,55 euros . Para conseguirlo a este precio, podemos aprovechar tanto el descuento directo como el cupón de 70… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:517f9e7bfaaa6752</guid>
-      <pubDate>Tue, 01 Dec 2026 16:16:20 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <category>Asia</category>
-      <dc:creator>Alberto García</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Google fixes Authenticator bug that locked iPhone users out of their accounts</title>
-      <link>https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/</link>
-      <description>The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:6e599fd4e2ed48fa</guid>
-      <pubDate>Tue, 01 Dec 2026 16:15:38 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Sarah Perez</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene</title>
-      <link>https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene</link>
-      <description>Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema, llamado Kyber Galaxy, se ha anunciado este martes en la GTC de Washington D.C. Te contamos todos los detalles. Centros de datos en el espacio . El anuncio es la señal más clara hasta la fecha de que la idea de poner centros de datos de IA en el espacio está pasando del concepto al hardware. También vincula más estrechamente a Nvidia con SpaceX, que planea utilizar la tecnología en una… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:948f87add972161b</guid>
-      <pubDate>Tue, 01 Dec 2026 16:07:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>politica</category>
-      <category>América del Norte</category>
-      <dc:creator>Antonio Vallejo</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Google expands its tools for publishers as search traffic dries up</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <description>Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e38bc36298c82369</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:24 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Sarah Perez</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Pablo Acedo (33 años): "Decidí dejar Sevilla y apostar por la vida en el pueblo. En Vejer he cumplido mi sueño"</title>
-      <link>https://www.xataka.com/magnet/pablo-acedo-33-anos-decidi-dejar-sevilla-apostar-vida-pueblo-vejer-he-cumplido-mi-sueno</link>
-      <description>Pablo Acedo tiene 33 años y nació en La Muela, una pedanía de Vejer de la Frontera. Se crio entre La Muela y Vejer, rodeado de vacas y caballos en el cebadero donde trabajaba su padre. En 2015 se fue a Sevilla a trabajar de camarero. Cuando nació su hijo mayor, buscó algo más estable y acabó en Triana, en la panadería que su cuñado Carlos. Siete años y medio después volvió a Cádiz para montar su obrador en Vejer. ABC da cuenta de su historia , tras pasar por ‘Los repobladores’, en Canal Sur . Improvisando. El relato habitual es “harto de la ciudad, se fue al pueblo”. Aquí eso no encaja. De… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b3040f9684293c0f</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:25 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Isra Fdez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Disney+ and Hulu officially merge into one streaming app</title>
-      <link>https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/</link>
-      <description>In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:d2ed62fbd11d1e7b</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Lauren Forristal</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Fuera manos frías en invierno: así son los calentadores con regulador de temperatura que están de oferta</title>
-      <link>https://www.xataka.com/seleccion/fuera-manos-frias-invierno-asi-calentadores-regulador-temperatura-que-estan-oferta</link>
-      <description>Ahora que ya ha pasado el Black Friday y que nos encontramos ante la recta final del año, viene bien tener a mano algunos dispositivos que nos permitan evitar el frío, sobre todo cuando salimos de casa. Un buen ejemplo lo tenemos en los calentadores de manos como los de la marca Arbibino , que se encuentran en Amazon por un precio de 13,53 euros . Calentador de manos Arbibino Hoy en Amazon — 13,53 € El precio podría variar. Obtenemos comisión por estos enlaces Incluye dos unidades con cuatro niveles de temperatura Este tipo de calentadores de mano son especialmente interesantes si vamos a… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:0dc8d12163b24028</guid>
-      <pubDate>Tue, 01 Dec 2026 15:46:21 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Alberto García</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Canada may take some public services offline following AI-powered hacks on government departments</title>
-      <link>https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/</link>
-      <description>Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e8c9b83855039b4d</guid>
-      <pubDate>Tue, 01 Dec 2026 15:18:24 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <dc:creator>Zack Whittaker</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Huang defends China chip strategy, denies national security violations</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <description>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e9a57c41ce8ea590</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Asia</category>
-      <dc:creator>Rebecca Bellan</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>La presa de La Tajera se construyó en 1991 y ese mismo año ya presentaba grietas: 35 años después toca arreglarla</title>
-      <link>https://www.xataka.com/ingenieria-y-megaconstrucciones/presa-tajera-se-construyo-1991-ese-ano-presentaba-grietas-35-anos-despues-toca-arreglarla</link>
-      <description>El Ministerio para la Transición Ecológica ha sacado a licitación las obras para regularizar las condiciones estructurales de la presa de La Tajera, con un valor estimado de 1.845.885 euros. El anuncio, emitido por la Dirección General del Agua, se publicó en el Boletín Oficial del Estado (BOE) este mismo lunes. La idea con el proyecto es realizar ajustes estructurales y reforzar los sistemas de control y auscultación de la presa. Bajo estas líneas te contamos todos los detalles. Por qué importa. La Tajera es una presa de bóveda sobre el río Tajuña, entre los municipios de Guadalajara de El… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:4c66f39940ce8492</guid>
-      <pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Antonio Vallejo</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Acabaron Black Friday y Cyber Monday, pero no las ofertas: aún puedes aprovechar todos estos chollos en consolas, móviles y más</title>
-      <link>https://www.xataka.com/seleccion/acabaron-black-friday-cyber-monday-no-ofertas-puedes-aprovechar-todos-estos-chollos-consolas-moviles</link>
-      <description>Primero el Black Friday y luego el Cyber Monday, pero ya pasaron. Ya estamos en el mes de diciembre y lo que tenemos a la vuelta de la esquina es la Navidad. Pero, ¿ya se han acabado todos los chollos en tecnología? Para nada, puesto que si nos sigues, ya sabrás que en Xataka Selección os traemos descuentos y ofertas durante todo el año. Y este primer día post-noviembre no iba a ser una excepción. Google Pixel 11 (256 GB) PVP en AliExpress (con cupón) — 592,00 € MediaMarkt — 799,00 € El precio podría variar. Obtenemos comisión por estos enlaces Hemos revisado hoy las principales tiendas de… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:ffb4860b3759a3d5</guid>
-      <pubDate>Tue, 01 Dec 2026 14:46:19 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Juan Lorente</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Multas de hasta 10.000 euros si no devuelve una acera de la calle que convirtió en terraza de su casa en Vigo</title>
-      <link>https://www.xataka.com/magnet/multas-10-000-euros-no-devuelve-acera-calle-que-convirtio-terraza-su-casa-vigo</link>
-      <description>En la calle Xuncal, en el barrio vigués de Navia, la acera termina contra una pared de paneles de aluminio de 1,2 metros. No hay desvíos ni carteles, el peatón que quiera seguir tendrá que tirar por la carretera. Lo que queda dentro de la valla es la terraza de una casa, levantada sobre suelo del Concello. Y ahora el Concello desestima el recurso de la propietaria. Y ha avisado de que, si no devuelve la acera, llegarán multas de hasta 10.000 euros. La estructura metálica no se ha movido ni un centímetro. 2019. Google Street View no miente: en marzo de 2019, acera libre; en noviembre (meses… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b55584eb44280133</guid>
-      <pubDate>Tue, 01 Dec 2026 14:30:22 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Isra Fdez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>El primer lince ibérico asentado en Madrid en años no ha durado ni 18 meses: lo han encontrado ahogado en un campo de golf</title>
-      <link>https://www.xataka.com/magnet/uraclio-era-unico-lince-iberico-asentado-madrid-acaban-encontrarlo-ahogado-balsa-campo-golf</link>
-      <description>Madrid se despide de un vecino único. Literalmente. El Seprona acaba de localizar el cadáver de Uraclio, el único lince ibérico que parecía asentado en la comunidad. El animal, un ejemplar joven, se dejó ver por primera en el verano de 2025 por la Alcarria alcalaína y para sorpresa (y alegría) de los expertos decidió quedarse en tierras madrileñas, más concretamente en el entorno de Santos de la Humosa, Corpa y Anchuelo. En los últimos meses se había lanzado una recogida de firmas en Change para blindar su seguridad, pero ha servido de poco. Según El País , el cadáver ha parecido en la balsa… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:9d2828742a335aaa</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Carlos Prego</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Vodafone se suma a la subida de precios para 2027: prepárate para pagar más a partir de enero</title>
-      <link>https://www.xataka.com/telecomunicaciones/vodafone-se-suma-a-subida-precios-para-2027-preparate-para-pagar-a-partir-enero</link>
-      <description>Movistar abrió ayer la veda , hoy es el turno de Vodafone e imaginamos que Orange no tardará en hacer lo propio. Si eres cliente de Vodafone, es muy probable que a lo largo del día recibas el temido correo electrónico avisándote de la tradicional subida de precios para 2027. Con la llegada del nuevo año, Vodafone España actualizará sus tarifas al alza, lo que supondrá para sus clientes pagar, de media, 1,77 euros al mes más a partir del 1 de enero. Cabe destacar, eso sí, que será una subida inferior a la del año pasado, cuando el incremento medio fue de 2,50 euros al mes . Cumpliendo el plazo… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b486d109c251449c</guid>
-      <pubDate>Tue, 01 Dec 2026 10:41:54 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Laura Sacristán</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, por la cantidad de sal que contienen”</title>
-      <link>https://www.xataka.com/medicina-y-salud/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-cantidad-sal-que-contienen</link>
-      <description>Un desayuno clásico en España está protagonizado sin duda por el jamón. El problema es que este no siempre es bueno, como ha apuntado el nefrólogo Borja Quiroga en La Vanguardia, donde ha apuntado que comerse cada día un bocadillo de jamón serrano o de fuet no es una opción saludable por el alto contenido en sal que tiene. El problema del hábito. Como ocurre con casi todo en medicina, tomar algo de manera puntual no tiene demasiada trascendencia, pero consumirlo a diario ya lo eleva a ser un problema grave, sobre todo cuando hay enfermedades de base como un problema renal o de hipertensión… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:59a4ddffa9a83654</guid>
-      <pubDate>Tue, 01 Dec 2026 10:39:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>José A. Lizana</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Valve cancela el festival de demos de Steam de febrero: la plataforma se ahoga ante el volumen de juegos hechos con IA</title>
-      <link>https://www.xataka.com/videojuegos/valve-cancela-festival-demos-steam-febrero-plataforma-se-ahoga-volumen-juegos-hechos-ia</link>
-      <description>Valve ha cancelado la edición de febrero del Steam Next Fest, su festival de demos en el que muchos estudios independientes aprovechan para ofrecer a los jugadores un pequeño vistazo a sus próximos proyectos. La compañía anunció la decisión este lunes, afirmando que sus sistemas no pueden hacer frente al volumen actual de juegos y demos. Y es que precisamente este volumen de juegos se ha incrementado en gran medida ahora que cada vez son más los que prueban suerte publicando juegos generados casi en su totalidad mediante IA. Por qué importa. Next Fest es una de las principales formas en las… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:1a697c29950e8b49</guid>
-      <pubDate>Tue, 01 Dec 2026 10:31:26 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Antonio Vallejo</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>"Ya no hay rutas que no podamos cubrir": los camiones eléctricos siguen dando pasos adelante para su implantación en Europa</title>
-      <link>https://www.xataka.com/movilidad/no-hay-rutas-que-no-podamos-cubrir-camiones-electricos-siguen-dando-pasos-adelante-para-su-implantacion-europa</link>
-      <description>Más kilómetros, más rutas y menos planificación. Ver un camión eléctrico en las carreteras de Europa es cada vez más habitual. Y es que los nuevos modelos de Scania o Mercedes, entre otros, están consiguiendo que se pase de la excepción a la norma. El último en hablar, el responsable de una empresa de logística sueca quien apuesta claramente por este tipo de transporte. "No hay rutas que no podamos cubrir" . Son las palabras de Rickard Bergqvist, desarrollador de negocios en Jula Logistics . Esta compañía está electrificando su flota de camiones y si bien mantiene los vehículos diésel para… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:fa3a494dd6877031</guid>
-      <pubDate>Tue, 01 Dec 2026 10:10:03 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Alberto de la Torre</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome</title>
-      <link>https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf</link>
-      <description>Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell speaker can look like an inverted question mark or […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:6c722d84ae35ca80</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Andrew Liszewski</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Tiene pantalla IPS y alcanza hasta 200 Hz. Así es el monitor gaming de Samsung que ahora no cuesta ni 100 euros</title>
-      <link>https://www.xataka.com/seleccion/tiene-pantalla-ips-alcanza-200-hz-asi-monitor-gaming-samsung-que-ahora-no-cuesta-100-euros</link>
-      <description>Ahora que han terminado el Black Friday y el Cyber Monday, puede que nos hagamos la pregunta sobre si hay o no buenas ofertas en tecnología. Y... lo cierto es que sí. Las tiendas han comenzado el mes de diciembre con buenos descuentos, como es el caso del Samsung Odyssey G3 , un monitor que ahora mismo se puede comprar en PcComponentes por solo 99 euros . Samsung Odyssey G3 (24 pulgadas) PVP en PcComponentes — 99,00 € El Corte Inglés — 99,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un monitor con hasta 200 Hz y tiempo de respuesta de 1 ms El Samsung Odyssey G3 que… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:6b23975d573fa63e</guid>
-      <pubDate>Tue, 01 Dec 2026 09:46:19 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Alberto García</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>MediaMarkt está liquidando en su outlet este iPhone 17: cuesta casi como el iPhone 17e</title>
-      <link>https://www.xataka.com/seleccion/mediamarkt-esta-liquidando-su-outlet-este-iphone-17-cuesta-casi-como-iphone-17e</link>
-      <description>Ya estamos en diciembre, lo que quiere decir que queda muy poco para que termine 2026. Puede que hayamos pasado ya uno de los mejores momentos del año para renovar dispositivos, pero las ofertas y los chollos no desaparecen por arte de magia en lo que queda del año. De hecho, hemos encontrado un iPhone 17 a muy buen precio en el outlet de MediaMarkt : sale por 899,10 euros . Apple iPhone 17 - 256 GB PVP en MediaMarkt — 999,00 € PcComponentes — 1.029,00 € Fnac — 1.029,00 € Apple — 1.109,00 € El Corte Inglés — 1.109,00 € Reacondicionados Outlet de MediaMarkt (a través de eBay) — 899,10 € El… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e35c72a8c4abced9</guid>
-      <pubDate>Tue, 01 Dec 2026 09:16:21 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Juan Lorente</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Malaysia asks US for list of Nvidia chip importers to enforce export controls</title>
-      <link>https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls</link>
-      <description>Malaysia has asked the United ⁠States for ⁠a list of companies ⁠importing advanced Nvidia chips to help it prevent their transshipment to other countries, the trade minister said on Tuesday. Washington last month imposed export controls on advanced artificial ‌intelligence chips, including those made by Nvidia, restricting shipments to Malaysia and several other countries. The rules came amid an ongoing probe into several entities in Malaysia linked to Singaporean firm Megaspeed and suspected of... Fuente: South China Morning Post.</description>
-      <guid isPermaLink="false">cron-rss-noticias:eb1824c2faa9be16</guid>
-      <pubDate>Tue, 01 Dec 2026 09:13:50 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <category>Asia</category>
-      <dc:creator>Reuters</dc:creator>
-      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
-      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/8ec065c5-4c3b-402c-ac85-a7dcaa8c2407_03a234eb.jpg?itok=IMQrD23g&amp;v=1796116425" medium="image" />
-      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/8ec065c5-4c3b-402c-ac85-a7dcaa8c2407_03a234eb.jpg?itok=IMQrD23g&amp;v=1796116425" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Hong Kong retail sales rise 0.3% in October, extending 18-month growth streak</title>
-      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376423/hong-kong-retail-sales-rise-03-october-extending-18-month-growth-streak</link>
-      <description>Hong Kong’s retail sales extended their growth streak to an 18th month in October, rising 0.3 per cent from a year earlier, amid an early Mid-Autumn Festival and more staggered smartphone launches Retail sales in value totalled HK$35.3 billion (US$4.5 billion) in October, while sales in the first 10 months of the year grew 7.4 per cent from the same period in 2025, according to provisional figures released by the Census and Statistics Department on Tuesday. A government spokesman said the... Fuente: South China Morning Post.</description>
-      <guid isPermaLink="false">cron-rss-noticias:869b714eda5461e7</guid>
-      <pubDate>Tue, 01 Dec 2026 09:03:22 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Asia</category>
-      <dc:creator>Eric Jiang</dc:creator>
-      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
-      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/c75a9678-c967-42e7-942f-348a518ac9f0_214d7635.jpg?itok=IokAhIQB&amp;v=1796115797" medium="image" />
-      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/c75a9678-c967-42e7-942f-348a518ac9f0_214d7635.jpg?itok=IokAhIQB&amp;v=1796115797" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>En España el negocio de los súper se ha vuelto tan jugoso que la alemana Aldi ha hecho algo: un plan millonario para expandirse</title>
-      <link>https://www.xataka.com/magnet/espana-negocio-super-se-ha-vuelto-jugoso-que-alemana-aldi-ha-hecho-algo-plan-millonario-para-expandirse</link>
-      <description>Aunque Mercadona se ha convertido en reina y señora de la distribución alimentaria en España, en el sector hay más cadenas que pugnan por llevarse un trozo del pastel. Y es comprensible. Los supermercados representan un negocio cada vez más jugoso , tanto por el volumen de dinero que mueven como por sus expectativas en una sociedad que los está convirtiendo en el referente absoluto de la alimentación, suplantando incluso a los restaurantes tradicionales. Con ese telón de fondo se entiende mejor que Aldi haya decidido apostar fuerte por su expansión en España. ¿Qué ha pasado? Que el grupo Aldi… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:8e3ab8eda488d1a7</guid>
-      <pubDate>Tue, 01 Dec 2026 09:02:24 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Carlos Prego</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>India, Netherlands upgrade ties; sign 17 MoUs on water, renewable energy, and semiconductors</title>
-      <link>https://www.thehindu.com/news/national/india-netherlands-elevating-ties-to-strategic-partnership-says-pm-modi/article70988590.ece</link>
-      <description>MEA pushes back on Dutch concerns over press freedom and minority rights in India. Agreements signed include a semiconductor fabrication project between TATA Electronics and Dutch company ASML Fuente: The Hindu - International.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e5df1059535327c5</guid>
-      <pubDate>Tue, 01 Dec 2026 08:55:19 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Asia</category>
-      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
-      <media:content url="https://th-i.thgim.com/public/incoming/9h52e4/article70988592.ece/alternates/LANDSCAPE_1200/PTI05_17_2026_000006B.jpg" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/incoming/9h52e4/article70988592.ece/alternates/LANDSCAPE_1200/PTI05_17_2026_000006B.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Pocas veces verás una bombilla inteligente de Philips tan barata: Action la deja a 5,95 euros solo hasta hoy</title>
-      <link>https://www.xataka.com/seleccion/pocas-veces-veras-bombilla-inteligente-philips-barata-action-deja-a-5-95-euros-solo-hoy</link>
-      <description>Empezar a domotizar la iluminación de casa no requiere necesariamente hacer una gran inversión ni instalar puentes de conexión adicionales. Dentro de las ofertas semanales de Action, se ha colado uno de esos básicos de hogar conectado que rara vez bajan de precio cuando hay una marca de referencia detrás. Estamos hablando de la bombilla LED inteligente Philips conectada por WiZ . Dentro de su promoción semanal (que acaba hoy), la cadena de tiendas deja esta bombilla por solo 5,95 euros frente a los 7,95 euros que marca habitualmente, lo que supone un descuento directo del 25%. Competir contra… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:6b7d6ad30a2c08d7</guid>
-      <pubDate>Tue, 01 Dec 2026 08:44:24 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Fran León</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <description>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:4b597fd9b14f6816</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Asia</category>
-      <dc:creator>Jagmeet Singh</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>South Korea exports more than double in November as chip shipments surge 265%</title>
-      <link>https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html</link>
-      <description>South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments. Fuente: CNBC - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b2f1bff306b92c83</guid>
-      <pubDate>Tue, 01 Dec 2026 08:27:32 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>economia</category>
-      <category>Asia</category>
-      <source url="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100727362">CNBC - World</source>
-    </item>
-    <item>
-      <title>Francia ha encontrado la forma de medir la crisis de la vivienda y el fin de la clase media: la ubicación del inodoro en las casas</title>
-      <link>https://www.xataka.com/magnet/francia-ha-encontrado-forma-medir-crisis-vivienda-desaparicion-clase-media-ubicacion-inodoro-casas</link>
-      <description>Durante décadas, la casa unifamiliar con jardín ha sido uno de los grandes símbolos del ascenso social en Francia. Sin embargo, la crisis inmobiliaria está transformando ese ideal hasta extremos insospechados. Tanto es así que los constructores han empezado a identificar la pérdida de poder adquisitivo de los franceses en algunos de los detalles más íntimos de sus viviendas. La desaparición de la casa de clase media. Los últimos datos del Pôle Habitat de la Federación Francesa de la Construcción revelan una transformación del mercado inmobiliario. La superficie mediana de las viviendas… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:bc85059229a0324f</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:25 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Miguel Jorge</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <description>Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:db3d1db5a6b9181e</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Marina Temkin</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Samsung lleva la experiencia de sus móviles plegables a los robots: busca manos capaces de manipular objetos con precisión</title>
-      <link>https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas</link>
-      <description>Samsung es uno de los mayores fabricantes de chips de memoria y smartphones del mundo, pero se estaba quedando atrás en la gran carrera para la próxima década: la de fabricar robots humanoides. Según recogía Reuters , los surcoreanos ya tienen listo el prototipo de su primer robot humanoide. La semana pasada lo enseñó a su junta directiva y, según fuentes del sector , la compañía podría mostrarlo al público en el CES de Las Vegas. Una demostración a puerta cerrada . El primer prototipo de robot humanoide de Samsung se presentó el jueves en el centro de investigación robótica que la compañía… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:00509b7a66e30b9e</guid>
-      <pubDate>Tue, 01 Dec 2026 07:56:52 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Rubén Andrés</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Canadá detecta un ciberataque con IA contra sus sistemas gubernamentales</title>
-      <link>https://www.elmundo.es/internacional/2026/12/01/6b0e72cbfdddff786b8b4580.html</link>
-      <description>El Gobierno canadiense no identificó a los responsables del ataque ni precisó qué departamentos han resultado afectados ni si se ha producido algún robo de datos Leer Fuente: El Mundo - Internacional.</description>
-      <guid isPermaLink="false">cron-rss-noticias:3641391b9cb72544</guid>
-      <pubDate>Tue, 01 Dec 2026 07:10:07 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <category>Europa</category>
-      <dc:creator>Efe</dc:creator>
-      <source url="https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml">El Mundo - Internacional</source>
-      <media:content url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961089655113.jpg" medium="image" />
-      <enclosure url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/01/17961089655113.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa</title>
-      <link>https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa</link>
-      <description>No es que ande cojo precisamente de herramientas generativas. Uso Claude Code , Codex de ChatGPT y hasta me he peleado con Grok para algunas aplicaciones móviles. Lo que sí había dejado de lado era Gemini y, en especial, Antigravity . Lo probé cuando salió y me pareció aceptable, aunque no superior a lo que ya usaba, así que dejé de utilizarlo. Después de los comentarios que llevo leyendo sobre cómo ha mejorado Antigravity con Gemini 4 , me he decidido a volver. Un regreso dulce . Había sacado Antigravity de mi cajón de aplicaciones, así que volví a descargarlo para hacer la prueba. Inicié… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:04e2264fb95eb684</guid>
-      <pubDate>Tue, 01 Dec 2026 07:00:32 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Iván Linares</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Eight Sleep offers free replacements after update disables some of its older devices</title>
-      <link>https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/</link>
-      <description>Multiple Eight Sleep users reported this month that their devices have been bricked. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:0c5f78ecccda077f</guid>
-      <pubDate>Tue, 01 Dec 2026 06:54:40 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Ivan Mehta</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Canadian government detects suspected AI-assisted cyberattack</title>
-      <link>https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack</link>
-      <description>The Canadian government said Monday it had detected unauthorised activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks. Any shutdowns would be precautionary while security patches are installed, it said. Foreign Affairs Minister Anita Anand said Canada’s foreign ministry discovered a breach... Publicado también por: South China Morning Post. Fuente: NPR - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:64af2fb3bb6ddc28</guid>
-      <pubDate>Tue, 01 Dec 2026 06:21:51 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>politica</category>
-      <category>América del Norte</category>
-      <category>Asia</category>
-      <dc:creator>The Associated Press</dc:creator>
-      <source url="https://feeds.npr.org/1004/rss.xml">NPR - World</source>
-      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/a68018f9-bbcb-46ad-a99d-6510dcaf3c3f_ecf615b1.jpg?itok=iXLI7gUR&amp;v=1796097915" medium="image" />
-      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/a68018f9-bbcb-46ad-a99d-6510dcaf3c3f_ecf615b1.jpg?itok=iXLI7gUR&amp;v=1796097915" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers</title>
-      <link>https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html</link>
-      <description>Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies. Fuente: CNBC - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:977d4cd0a3b5a436</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:01 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>economia</category>
-      <category>Global</category>
-      <source url="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100727362">CNBC - World</source>
-    </item>
-    <item>
-      <title>Africa’s Loftyinc Capital closes $60M fund to back early-stage startups</title>
-      <link>https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/</link>
-      <description>Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.” Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:d51c6855a3283176</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>África</category>
-      <dc:creator>Dominic-Madori Davis</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Robots, chips, EVs: China’s Xpeng lays out its AI strategy</title>
-      <link>https://www.cnbc.com/video/2026/12/01/xpeng-president-brian-gu-china-ev-ai-robotaxis.html</link>
-      <description>Xpeng President Brian Gu joins Arjun Kharpal to discuss how Chinese EV makers are expanding beyond cars into AI, robotaxis and humanoid robots. He explains Xpeng’s global ambitions, self-developed AI chips and why driverless taxis could scale commercially within three to five years. Fuente: CNBC - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:d707f6977efa8cdc</guid>
-      <pubDate>Tue, 01 Dec 2026 05:00:01 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>economia</category>
-      <category>Asia</category>
-      <source url="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100727362">CNBC - World</source>
-    </item>
-    <item>
-      <title>Canadian government says it was targeted by 'AI-enabled' cyberattack</title>
-      <link>https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack</link>
-      <description>The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster. Fuente: Euronews.</description>
-      <guid isPermaLink="false">cron-rss-noticias:947d23d33854c2fc</guid>
-      <pubDate>Tue, 01 Dec 2026 04:02:49 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <source url="https://www.euronews.com/rss?level=theme&amp;name=news">Euronews</source>
-    </item>
-    <item>
-      <title>Canada says some websites may go offline after ‘AI-enabled’ cyberattacks</title>
-      <link>https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss</link>
-      <description>Foreign minister says Canada's trade portal was temporarily suspended following a security breach. Fuente: Al Jazeera English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:0a366d87e37ff196</guid>
-      <pubDate>Tue, 01 Dec 2026 04:01:01 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <category>Medio Oriente</category>
-      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
-    </item>
-    <item>
-      <title>Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday</title>
-      <link>https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale</link>
-      <description>Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy), and brown (Amazon, Best […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:dce89d53faefbcbb</guid>
-      <pubDate>Tue, 01 Dec 2026 03:12:56 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Brad Bourque</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Many of our favorite holiday gifts are heavily discounted for Cyber Monday</title>
-      <link>https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026</link>
-      <description>Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the past several years. Our picks […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:f458d55f777bdd58</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Sheena Vasani</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>The SE 3 is the Apple Watch most people should buy on Cyber Monday</title>
-      <link>https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale</link>
-      <description>Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The 44mm variant, meanwhile, is on sale at Amazon and Target starting at around $209 (also […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:129b2f7389024e01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:44:30 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Brad Bourque</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Jensen Huang se enfrenta a su examen más duro: comparece ante un Congreso hostil</title>
-      <link>https://www.abc.es/internacional/previa-paso-huang-congreso-20261201012127-nt.html</link>
-      <description>Jensen Huang fue recibido con júbilo, ovaciones y gritos de «¡Jensen, Jensen!» cuando reapareció la semana pasada en la sede de Nvidia en California, recién readmitido como consejero delegado del gigante de los chips, obra y gracia de Donald Trump . Pero el ejecutivo, celebrado como el arquitecto del 'boom' de la inteligencia artificial, tendrá una bienvenida muy diferente esta semana en el Congreso de EE.UU.: se enfrenta a dos comparecencias volcánicas ante los legisladores, con el clima político en su contra y bajo la sombra de una investigación sobre su romance con una mujer sospechosa de… Fuente: ABC España - Internacional.</description>
-      <guid isPermaLink="false">cron-rss-noticias:cc6d50f499a3e461</guid>
-      <pubDate>Tue, 01 Dec 2026 00:21:28 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América Latina</category>
-      <category>América del Norte</category>
-      <category>Europa</category>
-      <dc:creator>Javier Ansorena</dc:creator>
-      <source url="https://www.abc.es/rss/2.0/internacional/">ABC España - Internacional</source>
-      <media:content url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1520707860-RCeASNN1X9uIHvw5xEuBh2K-1200x840@diario_abc.JPG" medium="image" />
-      <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1520707860-RCeASNN1X9uIHvw5xEuBh2K-1200x840@diario_abc.JPG" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>EU pushes back on proposed US curbs on chip sales to China</title>
-      <link>https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china</link>
-      <description>The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies. Fuente: France 24 - English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:bf6b3bfeb4ed9caf</guid>
-      <pubDate>Tue, 01 Dec 2026 00:18:47 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <category>Europa</category>
-      <category>Asia</category>
-      <dc:creator>FRANCE 24</dc:creator>
-      <source url="https://www.france24.com/en/rss">France 24 - English</source>
-      <media:content url="https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>ONU alerta sobre el uso de IA y redes sociales para captar víctimas de trata de personas</title>
-      <link>https://www.france24.com/es/video/20261201-onu-alerta-sobre-el-uso-de-ia-y-redes-sociales-para-captar-v%C3%ADctimas-de-trata-de-personas</link>
-      <description>Naciones Unidas publicó un informe en el que advirtió sobre el uso de las redes sociales por parte de redes criminales para captar nuevas víctimas de trata de personas. Los delincuentes utilizarían herramientas de inteligencia artificial para procesar grandes volúmenes de datos e identificar a personas vulnerables, con el fin de localizarlas y captarlas para someterlas posteriormente a explotación. La captación ocurriría mediante falsas ofertas de trabajo o el establecimiento de falsos vínculos sentimentales o de amistad. Fuente: France 24 - Español.</description>
-      <guid isPermaLink="false">cron-rss-noticias:5aaef43406d6bb2b</guid>
-      <pubDate>Tue, 01 Dec 2026 00:03:44 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>FRANCE24</dc:creator>
-      <source url="https://www.france24.com/es/rss">France 24 - Español</source>
-      <media:content url="https://s.france24.com/media/display/156195a8-ed10-11f1-91a1-2196f73d5710/w:1024/p:16x9/ES-20261130-140855-141043-CS.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/156195a8-ed10-11f1-91a1-2196f73d5710/w:1024/p:16x9/ES-20261130-140855-141043-CS.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars</title>
-      <link>https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale</link>
-      <description>Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price of $69.99. With TMR joysticks, adjustable trigger pull distances, and customizable back buttons, […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b02913d7047c15aa</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Brad Bourque</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos</title>
-      <link>https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos</link>
-      <description>Internet lleva años preparándose para la llegada de ordenadores cuánticos capaces de comprometer su seguridad . La comunidad científica no ha esperado a que existan esas máquinas para buscar alternativas. En agosto de 2024, el Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST) publicó los tres primeros estándares de criptografía poscuántica . Su seguridad se apoya en problemas matemáticos para los que no se conocen métodos de resolución eficientes, ni siquiera con ordenadores cuánticos. Y es precisamente en el estudio de esos problemas donde la inteligencia artificial está… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:1fd3cb4a56c08f87</guid>
-      <pubDate>Mon, 30 Nov 2026 23:56:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>América del Norte</category>
-      <category>Europa</category>
-      <dc:creator>Javier Marquez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Allstate’s tech outage enters second week as some systems come back online</title>
-      <link>https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/</link>
-      <description>Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:7b47f81ad6a3ecb6</guid>
-      <pubDate>Mon, 30 Nov 2026 23:27:25 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Sarah Perez</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too</title>
-      <link>https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale</link>
-      <description>I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:89afce688edca0b9</guid>
-      <pubDate>Mon, 30 Nov 2026 23:10:39 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Antonio G. Di Benedetto</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</title>
-      <link>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</link>
-      <description>Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 270 # Comments: 132 Fuente: Hacker News - Portada.</description>
-      <guid isPermaLink="false">cron-rss-noticias:5e97c7255d4d327e</guid>
-      <pubDate>Mon, 30 Nov 2026 23:00:42 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Skrillor</dc:creator>
-      <source url="https://hnrss.org/frontpage">Hacker News - Portada</source>
-    </item>
-    <item>
-      <title>Nine European gadgets worth gifting this holiday season</title>
-      <link>https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/</link>
-      <description>While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:5be83305b0e43fda</guid>
-      <pubDate>Mon, 30 Nov 2026 22:40:40 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Anna Heim</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>February's Steam Next Fest is canceled as Valve is swamped by AI slop</title>
-      <link>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</link>
-      <description>Platform review process can't keep up with "the recent substantial increase in games." Fuente: Ars Technica.</description>
-      <guid isPermaLink="false">cron-rss-noticias:dc86181c66bc7eb2</guid>
-      <pubDate>Mon, 30 Nov 2026 22:19:21 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Kyle Orland</dc:creator>
-      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png" medium="image" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>China’s new export rules may block US access to robotics hardware</title>
-      <link>https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</link>
-      <description>US companies like Tesla still depend heavily on China’s robotics supply chain. Fuente: Ars Technica.</description>
-      <guid isPermaLink="false">cron-rss-noticias:c1f0c076475e0872</guid>
-      <pubDate>Mon, 30 Nov 2026 22:07:30 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Asia</category>
-      <dc:creator>Jeremy Hsu</dc:creator>
-      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg" medium="image" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>La china GAC ha presentado una batería capaz de sobrevivir a la explosión de una granada de mano. Hay vídeo</title>
-      <link>https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video</link>
-      <description>Hay pruebas de seguridad de los coches eléctricos que estamos acostumbrados a ver y otras que difícilmente imaginaríamos fuera de un campo de ensayos. Los fabricantes someten sus baterías a golpes, temperaturas extremas y d istintos tipos de daños físicos para comprobar cómo responden cuando algo sale mal. Lo interesante es que, además de cumplir con las exigencias de los reguladores, algunas compañías están desarrollando sistemas de protección que buscan ir mucho más allá de esos requisitos. La última demostración que nos llega desde China es un buen ejemplo de ello. El protagonista de esta… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:50a9d2463f526049</guid>
-      <pubDate>Mon, 30 Nov 2026 22:00:24 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Asia</category>
-      <dc:creator>Javier Marquez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Apple launches its first (RED) products in three years</title>
-      <link>https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/</link>
-      <description>(RED) Apple products return for World AIDS day. Fuente: Ars Technica.</description>
-      <guid isPermaLink="false">cron-rss-noticias:04580ea06e3a66b5</guid>
-      <pubDate>Mon, 30 Nov 2026 21:27:12 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Scharon Harding</dc:creator>
-      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg" medium="image" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
-      <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
-      <description>A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:207e01de72d48f73</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Rebecca Bellan</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA</title>
-      <link>https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia</link>
-      <description>En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto mi curiosidad como mis dudas. Hoy resulta difícil imaginar el panorama de las aplicaciones de productividad sin Google , aunque Microsoft Office sigue conservando un peso enorme. Hemos visto cómo la llegada de la nube cambió nuestra forma de trabajar con documentos y ahora hay otro gigante que quiere aprovechar una nueva transformación… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:f17decbd0c507456</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:25 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Javier Marquez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis</title>
-      <link>https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/</link>
-      <description>The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy. Fuente: TechCrunch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:f5fc60e30ce472cf</guid>
-      <pubDate>Mon, 30 Nov 2026 20:59:55 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Lucas Ropek</dc:creator>
-      <source url="https://techcrunch.com/feed/">TechCrunch</source>
-    </item>
-    <item>
-      <title>The College Board says SAT test taker data was breached with help from AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</link>
-      <description>The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used "sophisticated AI tools" to access systems used to […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:93a1ca06162ff8d3</guid>
-      <pubDate>Mon, 30 Nov 2026 20:32:52 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Emma Roth</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia</title>
-      <link>https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia</link>
-      <description>Si hay una compañía que ha sabido aprovechar el auge de la inteligencia artificial generativa, esa es Nvidia. La firma de Jensen Huang llegó a alcanzar una capitalización bursátil de cinco billones de dólares y ha consolidado su liderazgo en el mercado de los aceleradores que permiten entrenar y ejecutar modelos de IA, respaldada por un ecosistema de software que lleva años construyendo. Pero el escenario en el que se mueve es cada vez más complejo . A las turbulencias en su dirección , las restricciones comerciales y el avance de los fabricantes chinos se suma un desafío especialmente… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:9c57a224e6efd4d7</guid>
-      <pubDate>Mon, 30 Nov 2026 20:30:23 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Javier Marquez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Get into vinyl for less with these Cyber Monday deals</title>
-      <link>https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026</link>
-      <description>Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while conveniently forgetting that almost every record release now and for a few decades includes some level of […] Fuente: The Verge.</description>
-      <guid isPermaLink="false">cron-rss-noticias:8b32938311fe34fc</guid>
-      <pubDate>Mon, 30 Nov 2026 20:30:00 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>John Higgins</dc:creator>
-      <source url="https://www.theverge.com/rss/index.xml">The Verge</source>
-    </item>
-    <item>
-      <title>Amazon takes another shot at productivity software, this time with AI agents</title>
-      <link>https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/</link>
-      <description>AI agents can make edits, leave comments on documents, spreadsheets, presentations. Fuente: Ars Technica.</description>
-      <guid isPermaLink="false">cron-rss-noticias:626a90010ecfced7</guid>
-      <pubDate>Mon, 30 Nov 2026 20:13:36 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Scharon Harding</dc:creator>
-      <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
-      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg" medium="image" />
-      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
