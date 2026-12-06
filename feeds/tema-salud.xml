@@ -7,9 +7,19 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sun, 06 Dec 2026 03:59:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:29:26 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-salud.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Israeli settlers are targeting West Bank workers to cripple civilian life</title>
+      <link>https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss</link>
+      <description>Settler pogroms on utility workers are affecting power and water services in the occupied West Bank. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:76da36b5e589f73c</guid>
+      <pubDate>Sun, 06 Dec 2026 07:14:50 +0000</pubDate>
+      <category>salud</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
     <item>
       <title>Amputation or experimental surgery? A tough decision for this boy's parents</title>
       <link>https://www.abc.net.au/news/health/2026-12-06/sarcoma-cancer-treatment-leg-grow/107442816</link>
@@ -381,46 +391,6 @@
       <category>África</category>
       <category>Europa</category>
       <source url="https://www.euronews.com/rss?level=theme&amp;name=news">Euronews</source>
-    </item>
-    <item>
-      <title>"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia": por qué aumentan las nuevas infecciones del virus en América Latina</title>
-      <link>https://www.bbc.com/mundo/articles/ck987ley4vd0o</link>
-      <description>Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%. Fuente: BBC News Mundo.</description>
-      <guid isPermaLink="false">cron-rss-noticias:db5ce6aacde24fb8</guid>
-      <pubDate>Tue, 01 Dec 2026 11:27:14 +0000</pubDate>
-      <category>salud</category>
-      <category>América Latina</category>
-      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee74/live/dc668d00-ed9e-11f1-b42b-bf3e2a1d8570.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee74/live/dc668d00-ed9e-11f1-b42b-bf3e2a1d8570.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Commercial tenant Liable for Rent Without Taking Possession</title>
-      <link>https://timesofindia.indiatimes.com/world/us/a-new-york-commercial-tenant-never-took-possession-of-its-leased-premises-but-faced-a-587238-judgment-an-appeals-court-has-upheld-the-landlords-right-to-rent-but-overturned-126186-in-prejudgment-interest/articleshow/136291032.cms</link>
-      <description>A New York appeals court has ruled that Arepas NYC Corp. must continue paying rent, even if they lack keys to their location. The court's decision stemmed from a lease disagreement involving construction delays and insurance matters during the pandemic. It reinforced the landlord's entitlement to rent based on the lease terms and sent the interest computation back to the trial court for reexamination. Fuente: The Times of India - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:edcf0ef2c3ce4b24</guid>
-      <pubDate>Tue, 01 Dec 2026 09:35:00 +0000</pubDate>
-      <category>salud</category>
-      <category>América del Norte</category>
-      <category>Asia</category>
-      <dc:creator>TOI World Desk</dc:creator>
-      <source url="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms">The Times of India - World</source>
-      <media:content url="https://static.toiimg.com/photo/msid-136291100,imgsize-98238.cms" medium="image" />
-      <enclosure url="https://static.toiimg.com/photo/msid-136291100,imgsize-98238.cms" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola</title>
-      <link>http://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/</link>
-      <description>Volunteers in DR Congo's Ituri province lined up on Monday to receive a trial vaccine that health authorities hope will be a breakthrough in the country's spiralling Ebola epidemic. Fuente: Africanews.</description>
-      <guid isPermaLink="false">cron-rss-noticias:57569243b181bcf8</guid>
-      <pubDate>Tue, 01 Dec 2026 09:28:46 +0000</pubDate>
-      <category>salud</category>
-      <category>cultura</category>
-      <category>África</category>
-      <dc:creator>editorial@africanews.com (Rédaction Africanews)</dc:creator>
-      <source url="https://www.africanews.com/feed/rss">Africanews</source>
-      <media:content url="http://images.euronews.com/articles/stories/09/96/94/15/640x360_cmsv2_d6a2b830-70cb-5a8d-952d-473e2eace1bd-9969415.jpg?1796107665" medium="image" />
-      <enclosure url="http://images.euronews.com/articles/stories/09/96/94/15/640x360_cmsv2_d6a2b830-70cb-5a8d-952d-473e2eace1bd-9969415.jpg?1796107665" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
