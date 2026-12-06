@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 05 Dec 2026 23:16:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:59:35 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/destacadas.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -96,6 +96,20 @@
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood</title>
+      <link>https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece</link>
+      <description>Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack on soldiers preparing for deployment. His execution – the first conducted by the military since 1961 and the only one by a firing squad since 1945 – was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack. The commandant of the United States Disciplinary... Publicado también por: South China Morning Post, ABC News Australia, Al Jazeera English, CNBC - World. Fuente: The Hindu - International.</description>
+      <guid isPermaLink="false">cron-rss-noticias:ed3a769a38b3bdb5</guid>
+      <pubDate>Sat, 05 Dec 2026 20:11:23 +0000</pubDate>
+      <category>conflictos</category>
+      <category>América del Norte</category>
+      <category>África</category>
+      <category>Asia</category>
+      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
+      <media:content url="https://th-i.thgim.com/public/incoming/2l3be5/article71782011.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_2186_.jpg" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/2l3be5/article71782011.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_2186_.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>UN says it believes Israel may have committed crimes against humanity in Lebanon</title>
       <link>https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece</link>
       <description>The U.N. human rights office says it has turned up "reasonable grounds to believe" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. Publicado también por: NPR - World, Euronews, Al Jazeera English. Fuente: The Hindu - International.</description>
@@ -109,20 +123,6 @@
       <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
       <media:content url="https://th-i.thgim.com/public/news/national/u3u1kd/article71764860.ece/alternates/LANDSCAPE_1200/iStock-2186954083%207.jpg" medium="image" />
       <enclosure url="https://th-i.thgim.com/public/news/national/u3u1kd/article71764860.ece/alternates/LANDSCAPE_1200/iStock-2186954083%207.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood</title>
-      <link>https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece</link>
-      <description>Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack on soldiers preparing for deployment. His execution – the first conducted by the military since 1961 and the only one by a firing squad since 1945 – was witnessed by around 55 people including relatives of the victims and some of the 30 or so people wounded in the attack. The commandant of the United States Disciplinary... Publicado también por: South China Morning Post, ABC News Australia, Al Jazeera English, CNBC - World. Fuente: The Hindu - International.</description>
-      <guid isPermaLink="false">cron-rss-noticias:ed3a769a38b3bdb5</guid>
-      <pubDate>Sat, 05 Dec 2026 20:11:23 +0000</pubDate>
-      <category>conflictos</category>
-      <category>América del Norte</category>
-      <category>África</category>
-      <category>Asia</category>
-      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
-      <media:content url="https://th-i.thgim.com/public/incoming/2l3be5/article71782011.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_2186_.jpg" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/incoming/2l3be5/article71782011.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_2186_.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Five killed in explosion at Russian nuclear centre, officials say</title>
@@ -342,6 +342,18 @@
       <source url="https://www.africanews.com/feed/rss">Africanews</source>
       <media:content url="http://images.euronews.com/articles/stories/10/01/58/45/640x360_cmsv2_fb3a6777-b70b-575c-8503-2486c1d95894-10015845.jpg?1796131678" medium="image" />
       <enclosure url="http://images.euronews.com/articles/stories/10/01/58/45/640x360_cmsv2_fb3a6777-b70b-575c-8503-2486c1d95894-10015845.jpg?1796131678" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO</title>
+      <link>https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece</link>
+      <description>Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered spinal injury patient to killer of UnitedHealthcare CEO Brian Thompson. Ahead of his federal sentencing later this month, Mangione apologised to Thompson’s family and his own in a letter to the judge who will decide his punishment. And Mangione, whom some people have lionised as a standard-bearer for frustrations with the US healthcare system,... Publicado también por: The Times of India - World, South China Morning Post. Fuente: The Hindu - International.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3708271c78672775</guid>
+      <pubDate>Sun, 06 Dec 2026 03:01:05 +0000</pubDate>
+      <category>mundo</category>
+      <category>Asia</category>
+      <source url="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu - International</source>
+      <media:content url="https://th-i.thgim.com/public/incoming/byqipn/article71782974.ece/alternates/LANDSCAPE_1200/UnitedHealthcare_CEO_Killed_77858.jpg" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/byqipn/article71782974.ece/alternates/LANDSCAPE_1200/UnitedHealthcare_CEO_Killed_77858.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Number of billionaires reaches record high, report says</title>
@@ -581,20 +593,6 @@
       <enclosure url="https://i.guim.co.uk/img/media/a5bfa206190fd60915d1264fe88fd91047c29d7c/204_0_2054_1643/master/2054.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5240fe1a3848e44e6fb610e2deebb494" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>US military says six killed in strike on alleged drug boat in Caribbean Sea</title>
-      <link>https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss</link>
-      <description>The latest attack brings the number of people who have been killed in such boat strikes to at least 246 since the Trump administration began targeting those it calls ‘narcoterrorists’ in September 2025 Publicado también por: The Hindu - International. Fuente: Al Jazeera English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:64c051a8edd9621d</guid>
-      <pubDate>Tue, 01 Dec 2026 06:29:40 +0000</pubDate>
-      <category>conflictos</category>
-      <category>América del Norte</category>
-      <category>Medio Oriente</category>
-      <category>Asia</category>
-      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
-      <media:content url="https://th-i.thgim.com/public/incoming/4uqxz0/article71764090.ece/alternates/LANDSCAPE_1200/2026-12-01T020435Z_2067228139_RC2QYOADG232_RTRMADP_3_USA-TRUMP-STRIKE-CARIBBEAN.JPG" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/incoming/4uqxz0/article71764090.ece/alternates/LANDSCAPE_1200/2026-12-01T020435Z_2067228139_RC2QYOADG232_RTRMADP_3_USA-TRUMP-STRIKE-CARIBBEAN.JPG" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>US Supreme Court approves firing squad execution of Fort Hood shooter Nidal Hasan</title>
       <link>https://www.jpost.com/international/article-917148</link>
       <description>The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is scheduled to carry out its first execution since 1961 on Saturday at Fort Hood after a last-minute court fight. The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents. Hasan’s lawyers said he would be the first person... Publicado también por: The Hindu - International, South China Morning Post. Fuente: The Jerusalem Post - International.</description>
@@ -648,6 +646,34 @@
       <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>US F-16 downed by friendly fire? Military probes crash near Strait of Hormuz</title>
+      <link>https://timesofindia.indiatimes.com/world/us/us-f-16-downed-by-friendly-fire-military-probes-crash-near-strait-of-hormuz/articleshow/136492155.cms</link>
+      <description>An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed this account and officials say an investigation into the causes of the crash is underway. Details and analysis by FRANCE 24 international affairs editor Kethevane Gorjestani. Publicado también por: France 24 - English. Fuente: The Times of India - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:856e223682c145e7</guid>
+      <pubDate>Sun, 06 Dec 2026 03:01:07 +0000</pubDate>
+      <category>conflictos</category>
+      <category>Europa</category>
+      <category>Medio Oriente</category>
+      <category>Asia</category>
+      <dc:creator>Kanchan Yadav</dc:creator>
+      <source url="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms">The Times of India - World</source>
+      <media:content url="https://static.toiimg.com/photo/msid-136492355,imgsize-31106.cms" medium="image" />
+      <enclosure url="https://static.toiimg.com/photo/msid-136492355,imgsize-31106.cms" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human remains found in search for missing surfer after suspected shark attack on NSW south coast</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast</link>
+      <description>Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast Police say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a shark at a beach near Narooma on the New South Wales south coast Authorities have called off efforts to locate the surfer – aged in his 20s – after a wide-scale search and rescue operation involving a rescue helicopter, inflatable rescue boats and jetskis. Continue… Publicado también por: ABC News Australia. Fuente: The Guardian - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:f7c6f8f99f5b310f</guid>
+      <pubDate>Sun, 06 Dec 2026 02:05:51 +0000</pubDate>
+      <category>mundo</category>
+      <category>Oceanía</category>
+      <dc:creator>Ben Smee</dc:creator>
+      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
+      <media:content url="https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=466bb3f1efbcad9de63ebb40a6363380" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=466bb3f1efbcad9de63ebb40a6363380" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says</title>
@@ -880,19 +906,6 @@
       <source url="https://www.france24.com/en/rss">France 24 - English</source>
       <media:content url="https://s.france24.com/media/display/e5e38836-ed69-11f1-b48b-f9cf020caef6/w:1024/p:16x9/2026-12-01T090015Z-706167454-RC2LXOAFHLUM-RTRMADP-3-UN-RIGHTS-LEBANON.jpg" medium="image" />
       <enclosure url="https://s.france24.com/media/display/e5e38836-ed69-11f1-b48b-f9cf020caef6/w:1024/p:16x9/2026-12-01T090015Z-706167454-RC2LXOAFHLUM-RTRMADP-3-UN-RIGHTS-LEBANON.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Nvidia's Jensen Huang faces US Congress for questioning over spy scandal</title>
-      <link>https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal</link>
-      <description>Nvidia's recently reinstated CEO Jensen Huang will face a grilling by US lawmakers at Capitol Hill on Tuesday after revelations of his multiple romantic affairs, including with an alleged Chinese spy, shook markets and raised questions over US national security in recent weeks. Publicado también por: The Hindu - International, France 24 - English. Fuente: Euronews.</description>
-      <guid isPermaLink="false">cron-rss-noticias:52263f0333c5d565</guid>
-      <pubDate>Tue, 01 Dec 2026 04:44:09 +0000</pubDate>
-      <category>mundo</category>
-      <category>Europa</category>
-      <category>Asia</category>
-      <source url="https://www.euronews.com/rss?level=theme&amp;name=news">Euronews</source>
-      <media:content url="https://th-i.thgim.com/public/incoming/gv916b/article71763578.ece/alternates/LANDSCAPE_1200/2026-11-30T171435Z_761078338_RC2FYOALW7ML_RTRMADP_3_NVIDIA-CEO-CONGRESS-HUANG.JPG" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/incoming/gv916b/article71763578.ece/alternates/LANDSCAPE_1200/2026-11-30T171435Z_761078338_RC2FYOALW7ML_RTRMADP_3_NVIDIA-CEO-CONGRESS-HUANG.JPG" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Trump says pilot rescued after US F-16 crashes in Strait of Hormuz</title>
@@ -1156,6 +1169,20 @@
       <enclosure url="http://images.euronews.com/articles/stories/10/01/81/94/640x360_cmsv2_b239e01c-2da5-5608-adae-4d9bc94d98e0-10018194.jpg?1796280401" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador</title>
+      <link>https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador</link>
+      <description>Al menos dos personas murieron el sábado 5 de diciembre a causa de las inundaciones en la provincia de Manabí, informaron las autoridades ecuatorianas. Con estas nuevas víctimas, asciende a 38 el número de víctimas por las fuertes lluvias provocadas por el fenómeno El Niño desde finales de agosto en el país andino. Las provincias de Esmeraldas y Santa Elena también han sido particularmente afectadas. Fuente: France 24 - Español.</description>
+      <guid isPermaLink="false">cron-rss-noticias:866bfac903663fcd</guid>
+      <pubDate>Sun, 06 Dec 2026 02:22:54 +0000</pubDate>
+      <category>ambiente</category>
+      <category>América Latina</category>
+      <category>Europa</category>
+      <dc:creator>William Gazeau</dc:creator>
+      <source url="https://www.france24.com/es/rss">France 24 - Español</source>
+      <media:content url="https://s.france24.com/media/display/6e0d3a9c-f119-11f1-bdfc-7347ce762d59/w:1024/p:16x9/4be95d0487be02b7cfc56ba8199f9e5efae9b5a1w.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/6e0d3a9c-f119-11f1-bdfc-7347ce762d59/w:1024/p:16x9/4be95d0487be02b7cfc56ba8199f9e5efae9b5a1w.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Chelsea impress in victory over 10-man Liverpool</title>
       <link>https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo</link>
       <description>Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge. Fuente: BBC Sport.</description>
@@ -1170,7 +1197,7 @@
     <item>
       <title>One Australian hostage killed by militants in Pakistan mine attack</title>
       <link>https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack</link>
-      <description>Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading... Fuente: The Guardian - World.</description>
+      <description>Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-goldmine project in Pakistan, the country’s foreign ministry has confirmed. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. The identity of the Australian who was killed has not… Fuente: The Guardian - World.</description>
       <guid isPermaLink="false">cron-rss-noticias:d23d3080d27df065</guid>
       <pubDate>Sat, 05 Dec 2026 21:27:32 +0000</pubDate>
       <category>mundo</category>
@@ -1514,6 +1541,19 @@
       <enclosure url="https://imagenes.elpais.com/resizer/v2/YCPGIJWT2NFAJBSMEF2V4OBHAQ.JPG?auth=c1222504e43f4e0e27e8115860c501743ba5340984d916be26aafc863e65b5d0" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Gaia unveils two-billion-star map of our galaxy and beyond</title>
+      <link>https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</link>
+      <description>The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of "dormant" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings. Publicado también por: Phys.org. Fuente: Hacker News - Portada.</description>
+      <guid isPermaLink="false">cron-rss-noticias:5c60a80c501ef53e</guid>
+      <pubDate>Sun, 06 Dec 2026 02:14:12 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <dc:creator>rexbee</dc:creator>
+      <source url="https://hnrss.org/frontpage">Hacker News - Portada</source>
+      <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg" medium="image" />
+      <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Trump elige a su nuevo portavoz: Mike Waltz, el embajador de EE.UU. ante la ONU</title>
       <link>https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html</link>
       <description>Uno de los puestos con más protagonismo en la Casa Blanca ya tiene nuevo ocupante: Donald Trump anunció este viernes la elección de Mike Waltz , hasta ahora embajador de EE.UU. ante la ONU, como su próximo secretario de Prensa, el principal portavoz del presidente de EE.UU.«Mike ha sido sobresaliente en todos los niveles, y no tengo duda de que será un gran secretario de Prensa, siguiendo los pasos de Karoline Leavitt y otros, que han hecho un trabajo maravilloso», dijo sobre quien fue su portavoz hasta el pasado agosto y que dejó el cargo para dedicarse a su familia.Trump anunció su elección… Publicado también por: El Mundo - Internacional. Fuente: ABC España - Internacional.</description>
@@ -1581,45 +1621,6 @@
       <source url="https://www.africanews.com/feed/rss">Africanews</source>
       <media:content url="http://images.euronews.com/articles/stories/10/02/13/24/640x360_cmsv2_b90bfd2c-fa8a-501a-8c71-c61b438e1e65-10021324.jpg?1796398560" medium="image" />
       <enclosure url="http://images.euronews.com/articles/stories/10/02/13/24/640x360_cmsv2_b90bfd2c-fa8a-501a-8c71-c61b438e1e65-10021324.jpg?1796398560" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>What we know about deadly accident at Russian nuclear centre</title>
-      <link>https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo</link>
-      <description>Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said. Fuente: BBC News - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:7eb8eb1b7d135683</guid>
-      <pubDate>Fri, 04 Dec 2026 14:19:25 +0000</pubDate>
-      <category>mundo</category>
-      <category>Europa</category>
-      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global</title>
-      <link>https://www.bbc.com/mundo/articles/c862pr1y5143o</link>
-      <description>Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de "pobreza multidimensional" alcanza ahora los 1.200 millones de personas. Fuente: BBC News Mundo.</description>
-      <guid isPermaLink="false">cron-rss-noticias:a97b168d3024d1d2</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:22 +0000</pubDate>
-      <category>mundo</category>
-      <category>Global</category>
-      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9f6/live/90415e80-f002-11f1-8e99-17a57ee02872.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9f6/live/90415e80-f002-11f1-8e99-17a57ee02872.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Edmundo González, Venezuela's election winner, returns from exile in Spain</title>
-      <link>https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return</link>
-      <description>González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest. Publicado también por: The Hindu - International. Fuente: NPR - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:cd4ba6b4d2665ffc</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:22 +0000</pubDate>
-      <category>politica</category>
-      <category>América Latina</category>
-      <category>Europa</category>
-      <category>América del Norte</category>
-      <dc:creator>The Associated Press</dc:creator>
-      <source url="https://feeds.npr.org/1004/rss.xml">NPR - World</source>
-      <media:content url="https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

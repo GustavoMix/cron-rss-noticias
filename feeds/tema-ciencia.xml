@@ -7,9 +7,21 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 05 Dec 2026 23:16:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:59:35 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ciencia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Simulations reveal what governs particle motion as a liquid approaches the glass transition</title>
+      <link>https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html</link>
+      <description>Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their "cage" of neighbors changes as a model supercooled liquid is tuned by density from "strong" to "fragile" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther into the surrounding structure. For the smaller particles at the lowest temperature studied, they also… Fuente: Phys.org.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6ba80174974c9d15</guid>
+      <pubDate>Sun, 06 Dec 2026 01:30:01 +0000</pubDate>
+      <category>ciencia</category>
+      <category>Global</category>
+      <source url="https://phys.org/rss-feed/">Phys.org</source>
+      <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/glass-former.jpg" medium="image" />
+      <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/glass-former.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Ancient brain region reveals an evolutionary home for diverse neural stem cells</title>
       <link>https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html</link>
@@ -1443,18 +1455,6 @@
       <source url="https://phys.org/rss-feed/">Phys.org</source>
       <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-reveal-ori.jpg" medium="image" />
       <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-reveal-ori.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Free tool uses clues from evolution to check AI predictions of protein shapes</title>
-      <link>https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html</link>
-      <description>Proteins are the tiny machines that do most of the work in living cells, and their shape determines what they do. AI systems such as AlphaFold can now predict those shapes from a protein's sequence, a breakthrough that has transformed biology. But the models don't show their work, which makes it hard for researchers to judge how far to trust a prediction. The new toolkit, called CoEVFold, helps fill that gap. Fuente: Phys.org.</description>
-      <guid isPermaLink="false">cron-rss-noticias:23dba9fc408bb274</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:06 +0000</pubDate>
-      <category>ciencia</category>
-      <category>Global</category>
-      <source url="https://phys.org/rss-feed/">Phys.org</source>
-      <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-free-tool-opens-th.jpg" medium="image" />
-      <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-free-tool-opens-th.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
