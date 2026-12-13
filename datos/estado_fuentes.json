@@ -1,19 +1,19 @@
 {
-  "generado_en": "2026-12-13T00:07:40+00:00",
+  "generado_en": "2026-12-13T13:27:15+00:00",
   "resumen": {
     "fuentes": 141,
     "por_estado": {
       "no_ejecutada": 80,
-      "ok": 41,
-      "error": 16,
+      "ok": 42,
+      "error": 15,
       "sin_novedades": 4
     },
     "bloqueadas": 0,
-    "con_error": 16,
+    "con_error": 15,
     "descartes_en_proceso": {
-      "sin_titulo_o_url": 5,
-      "muy_vieja": 50,
-      "agrupadas_como_duplicado": 37
+      "sin_titulo_o_url": 6,
+      "muy_vieja": 90,
+      "agrupadas_como_duplicado": 35
     }
   },
   "fuentes": [
@@ -192,22 +192,6 @@
       "items": 0,
       "duracion_ms": 0,
       "error": "HTTP 404"
-    },
-    {
-      "id": "rss_nasa",
-      "nombre": "NASA",
-      "tipo": "rss",
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "archivo": "temas.yaml",
-      "categoria": "ciencia",
-      "region": "Global",
-      "idioma": "en",
-      "peso": 4,
-      "activa": true,
-      "estado": "error",
-      "items": 0,
-      "duracion_ms": 0,
-      "error": "HTTP 429"
     },
     {
       "id": "rss_pagina12_mundo",
@@ -1566,7 +1550,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 167,
+      "duracion_ms": 170,
       "error": null
     },
     {
@@ -1582,7 +1566,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 66,
+      "duracion_ms": 106,
       "error": null
     },
     {
@@ -1598,7 +1582,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 109,
+      "duracion_ms": 119,
       "error": null
     },
     {
@@ -1614,7 +1598,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 185,
+      "duracion_ms": 199,
       "error": null
     },
     {
@@ -1630,7 +1614,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 164,
+      "duracion_ms": 134,
       "error": null
     },
     {
@@ -1646,7 +1630,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 43,
+      "duracion_ms": 51,
       "error": null
     },
     {
@@ -1662,7 +1646,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 198,
+      "duracion_ms": 109,
       "error": null
     },
     {
@@ -1678,7 +1662,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 360,
+      "duracion_ms": 165,
       "error": null
     },
     {
@@ -1693,8 +1677,8 @@
       "peso": 5,
       "activa": true,
       "estado": "ok",
-      "items": 31,
-      "duracion_ms": 203,
+      "items": 29,
+      "duracion_ms": 259,
       "error": null
     },
     {
@@ -1710,7 +1694,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 99,
+      "duracion_ms": 95,
       "error": null
     },
     {
@@ -1726,7 +1710,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 263,
+      "duracion_ms": 79,
       "error": null
     },
     {
@@ -1742,7 +1726,7 @@
       "activa": true,
       "estado": "ok",
       "items": 13,
-      "duracion_ms": 572,
+      "duracion_ms": 688,
       "error": null
     },
     {
@@ -1758,7 +1742,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 308,
+      "duracion_ms": 136,
       "error": null
     },
     {
@@ -1773,8 +1757,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 23,
-      "duracion_ms": 117,
+      "items": 24,
+      "duracion_ms": 342,
       "error": null
     },
     {
@@ -1790,7 +1774,7 @@
       "activa": true,
       "estado": "ok",
       "items": 4,
-      "duracion_ms": 2877,
+      "duracion_ms": 426,
       "error": null
     },
     {
@@ -1806,7 +1790,7 @@
       "activa": true,
       "estado": "sin_novedades",
       "items": 0,
-      "duracion_ms": 107,
+      "duracion_ms": 90,
       "error": null
     },
     {
@@ -1822,7 +1806,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 141,
+      "duracion_ms": 22,
       "error": null
     },
     {
@@ -1838,7 +1822,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 41,
+      "duracion_ms": 177,
       "error": null
     },
     {
@@ -1854,7 +1838,7 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 199,
+      "duracion_ms": 55,
       "error": null
     },
     {
@@ -1870,7 +1854,7 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 288,
+      "duracion_ms": 149,
       "error": null
     },
     {
@@ -1886,7 +1870,7 @@
       "activa": true,
       "estado": "ok",
       "items": 26,
-      "duracion_ms": 187,
+      "duracion_ms": 98,
       "error": null
     },
     {
@@ -1902,7 +1886,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 39,
+      "duracion_ms": 231,
       "error": null
     },
     {
@@ -1918,7 +1902,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 73,
+      "duracion_ms": 21,
       "error": null
     },
     {
@@ -1934,7 +1918,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 2482,
+      "duracion_ms": 23425,
       "error": null
     },
     {
@@ -1950,7 +1934,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 142,
+      "duracion_ms": 143,
       "error": null
     },
     {
@@ -1965,8 +1949,8 @@
       "peso": 3,
       "activa": true,
       "estado": "ok",
-      "items": 37,
-      "duracion_ms": 524,
+      "items": 35,
+      "duracion_ms": 706,
       "error": null
     },
     {
@@ -1982,7 +1966,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 95,
+      "duracion_ms": 243,
       "error": null
     },
     {
@@ -1998,7 +1982,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 88,
+      "duracion_ms": 96,
       "error": null
     },
     {
@@ -2014,7 +1998,23 @@
       "activa": true,
       "estado": "sin_novedades",
       "items": 0,
-      "duracion_ms": 258,
+      "duracion_ms": 150,
+      "error": null
+    },
+    {
+      "id": "rss_nasa",
+      "nombre": "NASA",
+      "tipo": "rss",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "archivo": "temas.yaml",
+      "categoria": "ciencia",
+      "region": "Global",
+      "idioma": "en",
+      "peso": 4,
+      "activa": true,
+      "estado": "ok",
+      "items": 10,
+      "duracion_ms": 197,
       "error": null
     },
     {
@@ -2030,7 +2030,7 @@
       "activa": true,
       "estado": "sin_novedades",
       "items": 0,
-      "duracion_ms": 173,
+      "duracion_ms": 110,
       "error": null
     },
     {
@@ -2046,7 +2046,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 321,
+      "duracion_ms": 112,
       "error": null
     },
     {
@@ -2062,7 +2062,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 31,
+      "duracion_ms": 66,
       "error": null
     },
     {
@@ -2078,7 +2078,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 283,
+      "duracion_ms": 335,
       "error": null
     },
     {
@@ -2094,7 +2094,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 705,
+      "duracion_ms": 1345,
       "error": null
     },
     {
@@ -2110,7 +2110,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 116,
+      "duracion_ms": 356,
       "error": null
     },
     {
@@ -2126,7 +2126,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 660,
+      "duracion_ms": 591,
       "error": null
     },
     {
@@ -2142,7 +2142,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 109,
+      "duracion_ms": 69,
       "error": null
     },
     {
@@ -2156,9 +2156,9 @@
       "idioma": "en",
       "peso": 3,
       "activa": true,
-      "estado": "ok",
-      "items": 20,
-      "duracion_ms": 82,
+      "estado": "sin_novedades",
+      "items": 0,
+      "duracion_ms": 92,
       "error": null
     },
     {
@@ -2174,7 +2174,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 53,
+      "duracion_ms": 76,
       "error": null
     },
     {
@@ -2190,7 +2190,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 60,
+      "duracion_ms": 222,
       "error": null
     },
     {
@@ -2206,7 +2206,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 210,
+      "duracion_ms": 92,
       "error": null
     },
     {
@@ -2222,7 +2222,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 173,
+      "duracion_ms": 199,
       "error": null
     },
     {
@@ -2237,8 +2237,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 17,
-      "duracion_ms": 9132,
+      "items": 16,
+      "duracion_ms": 9210,
       "error": null
     },
     {
@@ -2252,9 +2252,9 @@
       "idioma": "en",
       "peso": 5,
       "activa": true,
-      "estado": "sin_novedades",
-      "items": 0,
-      "duracion_ms": 549,
+      "estado": "ok",
+      "items": 40,
+      "duracion_ms": 522,
       "error": null
     },
     {
@@ -2270,7 +2270,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 252,
+      "duracion_ms": 195,
       "error": null
     }
   ]
