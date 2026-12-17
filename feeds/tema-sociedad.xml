@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Thu, 17 Dec 2026 19:46:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:39:49 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-sociedad.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -530,34 +530,6 @@
       <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
       <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/10/Hero_MG-10-Dec-2026.jpg?itok=gqU22fzf" medium="image" />
       <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/10/Hero_MG-10-Dec-2026.jpg?itok=gqU22fzf" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Netanyahu alienta nuevas protestas contra Eisenkot y advierte que “esto es solo el comienzo”</title>
-      <link>https://www.lanacion.com.ar/el-mundo/netanyahu-alienta-nuevas-protestas-contra-eisenkot-y-advierte-que-esto-es-solo-el-comienzo-nid13122026/</link>
-      <description>Miles de manifestantes de derecha rechazaron en Tel Aviv al nuevo gobierno y su dependencia parlamentaria de los partidos árabes; hay 32 detenidos; los organizadores anunciaron más movilizaciones para los próximos días Fuente: La Nación - El Mundo.</description>
-      <guid isPermaLink="false">cron-rss-noticias:1ad8e10c5d57d973</guid>
-      <pubDate>Sun, 13 Dec 2026 23:23:17 +0000</pubDate>
-      <category>sociedad</category>
-      <category>Medio Oriente</category>
-      <category>América Latina</category>
-      <source url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/">La Nación - El Mundo</source>
-      <media:content url="https://resizer.glanacion.com/resizer/v2/Z4SMII4VPNBNPMKTKMNHLTLFGU.jpg?auth=1889cf7974f447a3335691b5d814a5cebcdf0323dbb1a45ba714fb6de313ec13&amp;smart=true&amp;width=2000&amp;height=1385" medium="image" />
-      <enclosure url="https://resizer.glanacion.com/resizer/v2/Z4SMII4VPNBNPMKTKMNHLTLFGU.jpg?auth=1889cf7974f447a3335691b5d814a5cebcdf0323dbb1a45ba714fb6de313ec13&amp;smart=true&amp;width=2000&amp;height=1385" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Perú: mineros protestan contra el fin del plan de mineria informal</title>
-      <link>https://www.france24.com/es/video/20261213-per%C3%BA-mineros-protestan-contra-el-fin-del-programa-de-regularizaci%C3%B3n</link>
-      <description>La decisión del Senado peruano de poner fin al programa de regularización minera desató protestas entre trabajadores del sector informal, que reclaman su continuidad. El mecanismo, creado en 2016, permitió regularizar a más de 30.000 mineros, pero ha sido cuestionado por presuntamente encubrir actividades ilegales. Fuente: France 24 - Español.</description>
-      <guid isPermaLink="false">cron-rss-noticias:f58edb2b9f9618f5</guid>
-      <pubDate>Sun, 13 Dec 2026 18:57:31 +0000</pubDate>
-      <category>sociedad</category>
-      <category>politica</category>
-      <category>América Latina</category>
-      <category>Europa</category>
-      <dc:creator>FRANCE24</dc:creator>
-      <source url="https://www.france24.com/es/rss">France 24 - Español</source>
-      <media:content url="https://s.france24.com/media/display/1cacca00-f722-11f1-9c2c-79671445f994/w:1024/p:16x9/ES-20261213-091301-091446-CS.jpg" medium="image" />
-      <enclosure url="https://s.france24.com/media/display/1cacca00-f722-11f1-9c2c-79671445f994/w:1024/p:16x9/ES-20261213-091301-091446-CS.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
