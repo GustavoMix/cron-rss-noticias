@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Thu, 17 Dec 2026 23:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:20:00 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-deportes.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -57,6 +57,20 @@
       <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>De James Bond a los Juegos Olímpicos: la historia de Beretta, el fabricante de armas más antiguo del mundo que cumple 500 años</title>
+      <link>https://www.clarin.com/mundo/james-bond-juegos-olimpicos-historia-beretta-fabricante-armas-antiguo-mundo-cumple-500-anos_0_LU2OeST8iU.html</link>
+      <description>Fundada en 1526 tras una venta de cañones a la República de Venecia, la compañía familiar conmemoró medio milenio de actividad ininterrumpida en el norte de Italia. Actualmente, el grupo reúne a más de 50 empresas en 24 países y produjo 290.000 armas de fuego durante el último año. Fuente: Clarín - Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:364ff549468986c3</guid>
+      <pubDate>Thu, 17 Dec 2026 22:11:31 +0000</pubDate>
+      <category>deportes</category>
+      <category>Europa</category>
+      <category>América Latina</category>
+      <dc:creator>Clarin.com - Home</dc:creator>
+      <source url="https://www.clarin.com/rss/mundo/">Clarín - Mundo</source>
+      <media:content url="https://www.clarin.com/img/2026/12/17/2VKA9NPlt_1200x630__1.jpg" medium="image" />
+      <enclosure url="https://www.clarin.com/img/2026/12/17/2VKA9NPlt_1200x630__1.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Hollywood Hills Estate Sale: Dobrik buys Campbell home for $9.8 million; nearly seven acres</title>
@@ -1425,18 +1439,6 @@
       <source url="https://variety.com/feed/">Variety</source>
       <media:content url="https://variety.com/wp-content/uploads/2026/12/Rich-Torrisi-Jeff-Zalaznick-and-Mario-Carbone.jpg" medium="image" />
       <enclosure url="https://variety.com/wp-content/uploads/2026/12/Rich-Torrisi-Jeff-Zalaznick-and-Mario-Carbone.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Is Man City appeal the beginning of the end or just the end of the beginning?</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo</link>
-      <description>It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City? Fuente: BBC Sport.</description>
-      <guid isPermaLink="false">cron-rss-noticias:2a2d7dcc8b1efcac</guid>
-      <pubDate>Tue, 15 Dec 2026 14:48:37 +0000</pubDate>
-      <category>deportes</category>
-      <category>Global</category>
-      <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
