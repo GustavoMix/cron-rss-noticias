@@ -1,19 +1,19 @@
 {
-  "generado_en": "2026-12-18T18:07:52+00:00",
+  "generado_en": "2026-12-18T21:58:56+00:00",
   "resumen": {
     "fuentes": 141,
     "por_estado": {
       "no_ejecutada": 80,
-      "ok": 44,
-      "error": 16,
-      "sin_novedades": 1
+      "ok": 42,
+      "error": 15,
+      "sin_novedades": 4
     },
     "bloqueadas": 0,
-    "con_error": 16,
+    "con_error": 15,
     "descartes_en_proceso": {
-      "sin_titulo_o_url": 7,
-      "muy_vieja": 92,
-      "agrupadas_como_duplicado": 30
+      "sin_titulo_o_url": 6,
+      "muy_vieja": 90,
+      "agrupadas_como_duplicado": 33
     }
   },
   "fuentes": [
@@ -144,22 +144,6 @@
       "items": 0,
       "duracion_ms": 0,
       "error": "HTTP 404"
-    },
-    {
-      "id": "rss_france24_es",
-      "nombre": "France 24 - Español",
-      "tipo": "rss",
-      "url": "https://www.france24.com/es/rss",
-      "archivo": "mundo_es.yaml",
-      "categoria": "mundo",
-      "region": "Europa",
-      "idioma": "es",
-      "peso": 4,
-      "activa": true,
-      "estado": "error",
-      "items": 0,
-      "duracion_ms": 0,
-      "error": "HTTP 403"
     },
     {
       "id": "rss_independent_world",
@@ -1566,7 +1550,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 201,
+      "duracion_ms": 298,
       "error": null
     },
     {
@@ -1582,7 +1566,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 126,
+      "duracion_ms": 111,
       "error": null
     },
     {
@@ -1598,7 +1582,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 134,
+      "duracion_ms": 111,
       "error": null
     },
     {
@@ -1614,7 +1598,7 @@
       "activa": true,
       "estado": "ok",
       "items": 25,
-      "duracion_ms": 166,
+      "duracion_ms": 123,
       "error": null
     },
     {
@@ -1630,7 +1614,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 149,
+      "duracion_ms": 47,
       "error": null
     },
     {
@@ -1646,7 +1630,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 62,
+      "duracion_ms": 37,
       "error": null
     },
     {
@@ -1662,7 +1646,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 215,
+      "duracion_ms": 245,
       "error": null
     },
     {
@@ -1678,7 +1662,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 379,
+      "duracion_ms": 131,
       "error": null
     },
     {
@@ -1694,7 +1678,7 @@
       "activa": true,
       "estado": "ok",
       "items": 21,
-      "duracion_ms": 220,
+      "duracion_ms": 160,
       "error": null
     },
     {
@@ -1710,7 +1694,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 126,
+      "duracion_ms": 96,
       "error": null
     },
     {
@@ -1726,7 +1710,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 326,
+      "duracion_ms": 489,
       "error": null
     },
     {
@@ -1742,7 +1726,7 @@
       "activa": true,
       "estado": "ok",
       "items": 13,
-      "duracion_ms": 263,
+      "duracion_ms": 63,
       "error": null
     },
     {
@@ -1758,7 +1742,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 458,
+      "duracion_ms": 209,
       "error": null
     },
     {
@@ -1774,7 +1758,7 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 108,
+      "duracion_ms": 156,
       "error": null
     },
     {
@@ -1790,7 +1774,7 @@
       "activa": true,
       "estado": "ok",
       "items": 4,
-      "duracion_ms": 8666,
+      "duracion_ms": 482,
       "error": null
     },
     {
@@ -1806,7 +1790,7 @@
       "activa": true,
       "estado": "sin_novedades",
       "items": 0,
-      "duracion_ms": 74,
+      "duracion_ms": 75,
       "error": null
     },
     {
@@ -1820,9 +1804,9 @@
       "idioma": "en",
       "peso": 3,
       "activa": true,
-      "estado": "ok",
-      "items": 40,
-      "duracion_ms": 124,
+      "estado": "sin_novedades",
+      "items": 0,
+      "duracion_ms": 112,
       "error": null
     },
     {
@@ -1838,7 +1822,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 86,
+      "duracion_ms": 166,
       "error": null
     },
     {
@@ -1854,7 +1838,23 @@
       "activa": true,
       "estado": "ok",
       "items": 24,
-      "duracion_ms": 23206,
+      "duracion_ms": 139,
+      "error": null
+    },
+    {
+      "id": "rss_france24_es",
+      "nombre": "France 24 - Español",
+      "tipo": "rss",
+      "url": "https://www.france24.com/es/rss",
+      "archivo": "mundo_es.yaml",
+      "categoria": "mundo",
+      "region": "Europa",
+      "idioma": "es",
+      "peso": 4,
+      "activa": true,
+      "estado": "ok",
+      "items": 24,
+      "duracion_ms": 337,
       "error": null
     },
     {
@@ -1870,7 +1870,7 @@
       "activa": true,
       "estado": "ok",
       "items": 26,
-      "duracion_ms": 75,
+      "duracion_ms": 106,
       "error": null
     },
     {
@@ -1886,7 +1886,7 @@
       "activa": true,
       "estado": "ok",
       "items": 34,
-      "duracion_ms": 171,
+      "duracion_ms": 464,
       "error": null
     },
     {
@@ -1902,7 +1902,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 45,
+      "duracion_ms": 210,
       "error": null
     },
     {
@@ -1918,7 +1918,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 208,
+      "duracion_ms": 126,
       "error": null
     },
     {
@@ -1934,7 +1934,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 122,
+      "duracion_ms": 71,
       "error": null
     },
     {
@@ -1949,8 +1949,8 @@
       "peso": 3,
       "activa": true,
       "estado": "ok",
-      "items": 33,
-      "duracion_ms": 2059,
+      "items": 40,
+      "duracion_ms": 890,
       "error": null
     },
     {
@@ -1966,7 +1966,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 258,
+      "duracion_ms": 180,
       "error": null
     },
     {
@@ -1982,7 +1982,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 109,
+      "duracion_ms": 58,
       "error": null
     },
     {
@@ -1998,7 +1998,7 @@
       "activa": true,
       "estado": "ok",
       "items": 32,
-      "duracion_ms": 136,
+      "duracion_ms": 144,
       "error": null
     },
     {
@@ -2030,7 +2030,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 118,
+      "duracion_ms": 100,
       "error": null
     },
     {
@@ -2046,7 +2046,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 138,
+      "duracion_ms": 183,
       "error": null
     },
     {
@@ -2062,7 +2062,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 67,
+      "duracion_ms": 49,
       "error": null
     },
     {
@@ -2078,7 +2078,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 220,
+      "duracion_ms": 166,
       "error": null
     },
     {
@@ -2094,7 +2094,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 341,
+      "duracion_ms": 225,
       "error": null
     },
     {
@@ -2108,9 +2108,9 @@
       "idioma": "en",
       "peso": 3,
       "activa": true,
-      "estado": "ok",
-      "items": 40,
-      "duracion_ms": 126,
+      "estado": "sin_novedades",
+      "items": 0,
+      "duracion_ms": 138,
       "error": null
     },
     {
@@ -2126,7 +2126,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 722,
+      "duracion_ms": 751,
       "error": null
     },
     {
@@ -2140,9 +2140,9 @@
       "idioma": "en",
       "peso": 3,
       "activa": true,
-      "estado": "ok",
-      "items": 10,
-      "duracion_ms": 179,
+      "estado": "sin_novedades",
+      "items": 0,
+      "duracion_ms": 91,
       "error": null
     },
     {
@@ -2158,7 +2158,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 41,
+      "duracion_ms": 88,
       "error": null
     },
     {
@@ -2174,7 +2174,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 98,
+      "duracion_ms": 93,
       "error": null
     },
     {
@@ -2190,7 +2190,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 95,
+      "duracion_ms": 87,
       "error": null
     },
     {
@@ -2206,7 +2206,7 @@
       "activa": true,
       "estado": "ok",
       "items": 20,
-      "duracion_ms": 267,
+      "duracion_ms": 99,
       "error": null
     },
     {
@@ -2222,7 +2222,7 @@
       "activa": true,
       "estado": "ok",
       "items": 10,
-      "duracion_ms": 177,
+      "duracion_ms": 210,
       "error": null
     },
     {
@@ -2237,8 +2237,8 @@
       "peso": 4,
       "activa": true,
       "estado": "ok",
-      "items": 16,
-      "duracion_ms": 10194,
+      "items": 15,
+      "duracion_ms": 10224,
       "error": null
     },
     {
@@ -2254,7 +2254,7 @@
       "activa": true,
       "estado": "ok",
       "items": 40,
-      "duracion_ms": 355,
+      "duracion_ms": 458,
       "error": null
     },
     {
@@ -2270,7 +2270,7 @@
       "activa": true,
       "estado": "ok",
       "items": 30,
-      "duracion_ms": 210,
+      "duracion_ms": 229,
       "error": null
     }
   ]
