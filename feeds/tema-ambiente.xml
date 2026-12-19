@@ -7,9 +7,24 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 19 Dec 2026 21:17:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:55:22 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ambiente.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nigeria faces widespread electricity outage</title>
+      <link>https://www.france24.com/en/nigeria-faces-widespread-electricity-outage</link>
+      <description>In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria. Fuente: France 24 - English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:75ddb023d2cdabf9</guid>
+      <pubDate>Sat, 19 Dec 2026 21:17:44 +0000</pubDate>
+      <category>ambiente</category>
+      <category>conflictos</category>
+      <category>África</category>
+      <category>Europa</category>
+      <dc:creator>Clarisse FORTUNÉ</dc:creator>
+      <source url="https://www.france24.com/en/rss">France 24 - English</source>
+      <media:content url="https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>El Niño golpea a América del Sur con lluvias e inundaciones que dejan decenas de muertos y miles de evacuados</title>
       <link>https://www.lanacion.com.ar/el-mundo/el-nino-golpea-a-america-del-sur-con-lluvias-e-inundaciones-que-dejan-decenas-de-muertos-y-miles-de-nid19122026/</link>
@@ -1583,19 +1598,6 @@
       <category>Asia</category>
       <dc:creator>International Water Management Institute</dc:creator>
       <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Emergencias</source>
-    </item>
-    <item>
-      <title>In logged forests, leaving nature alone may be better for the birds, Borneo study shows</title>
-      <link>https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/</link>
-      <description>There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research from Malaysian Borneo suggests these contrasting approaches […] Fuente: Mongabay.</description>
-      <guid isPermaLink="false">cron-rss-noticias:ff53a66271db74c8</guid>
-      <pubDate>Thu, 17 Dec 2026 03:30:52 +0000</pubDate>
-      <category>ambiente</category>
-      <category>Global</category>
-      <dc:creator>Isabel Esterman</dc:creator>
-      <source url="https://news.mongabay.com/feed/">Mongabay</source>
-      <media:content url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg" medium="image" />
-      <enclosure url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
