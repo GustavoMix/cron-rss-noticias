@@ -7,9 +7,34 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 19 Dec 2026 01:18:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:20:58 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-deportes.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs</title>
+      <link>https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248</link>
+      <description>Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs. Fuente: ABC News Australia.</description>
+      <guid isPermaLink="false">cron-rss-noticias:1fe40d14d4d046aa</guid>
+      <pubDate>Sat, 19 Dec 2026 05:36:23 +0000</pubDate>
+      <category>deportes</category>
+      <category>Oceanía</category>
+      <source url="https://www.abc.net.au/news/feed/51120/rss.xml">ABC News Australia</source>
+      <media:content url="https://live-production.wcms.abc-cdn.net.au/d5b03f8a600239823fdc5694efddd02b?impolicy=wcms_crop_resize&amp;cropH=2053&amp;cropW=3650&amp;xPos=0&amp;yPos=53&amp;width=862&amp;height=485" medium="image" />
+      <enclosure url="https://live-production.wcms.abc-cdn.net.au/d5b03f8a600239823fdc5694efddd02b?impolicy=wcms_crop_resize&amp;cropH=2053&amp;cropW=3650&amp;xPos=0&amp;yPos=53&amp;width=862&amp;height=485" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>29-year-old Indian-origin chef documents 1,000 Tamil recipes before opening Brooklyn restaurant</title>
+      <link>https://timesofindia.indiatimes.com/world/us/an-indian-origin-chef-travelled-through-25-towns-in-tamil-nadu-to-document-over-1000-recipes-and-cooking-techniques-at-29-rasika-venkatesa-runs-a-brooklyn-restaurant-named-after-her-grandmother/articleshow/136827384.cms</link>
+      <description>Rasika Venkatesa spent 2024 traveling through 25 Tamil Nadu towns, documenting more than 1,000 recipes. In 2026, after 30 pop-ups, she opened Mythily in Brooklyn, naming it for her grandmother. Its menu features recipes and techniques shared by cooks, farmers and fishermen across Tamil Nadu. With experience at Mourad and The French Laundry and a Top Chef season 21 appearance, Venkatesa champions South Indian food and immigrant stories. Fuente: The Times of India - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:a132aa7d8ea07641</guid>
+      <pubDate>Sat, 19 Dec 2026 02:31:00 +0000</pubDate>
+      <category>deportes</category>
+      <category>Asia</category>
+      <dc:creator>TOI World Desk</dc:creator>
+      <source url="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms">The Times of India - World</source>
+      <media:content url="https://static.toiimg.com/photo/msid-136827594,imgsize-76855.cms" medium="image" />
+      <enclosure url="https://static.toiimg.com/photo/msid-136827594,imgsize-76855.cms" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>14-year-old Indian-origin tennis player Isha Manchala makes history with Wimbledon title and Florida double sweep</title>
       <link>https://timesofindia.indiatimes.com/world/us/meet-isha-manchala-the-14-year-old-indian-origin-tennis-player-from-south-carolina-who-became-the-first-american-to-win-wimbledons-under-14-singles-title-and-has-now-swept-two-under-16-titles-in-florida/articleshow/136827619.cms</link>
@@ -1172,6 +1197,19 @@
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>La llegada del Tenerife para medirse al Andorra</title>
+      <link>https://www.marca.com/futbol/copa-rey/2026/12/17/llegada-tenerife-medirse-andorra-video.html</link>
+      <description>La llegada del Tenerife al estadio del Andorra Fuente: Marca.</description>
+      <guid isPermaLink="false">cron-rss-noticias:bdc43889e5f0af27</guid>
+      <pubDate>Thu, 17 Dec 2026 19:17:41 +0000</pubDate>
+      <category>deportes</category>
+      <category>Global</category>
+      <dc:creator>Cristina Navarro</dc:creator>
+      <source url="https://e00-marca.uecdn.es/rss/portada.xml">Marca</source>
+      <media:content url="https://s1.dmcdn.net/v/htiKY1h93F5LuwoyB/x1080" medium="image" />
+      <enclosure url="https://s1.dmcdn.net/v/htiKY1h93F5LuwoyB/x1080" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>ECB announces new framework to protect county game</title>
       <link>https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o</link>
       <description>The ECB introduces a new financial framework designed to protect the long-term health of county cricket. Fuente: BBC Sport.</description>
@@ -1472,43 +1510,6 @@
       <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93d1/live/8e662650-f9fc-11f1-8fa1-a54610e984de.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93d1/live/8e662650-f9fc-11f1-8fa1-a54610e984de.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Big-money signings are sustainable, says CEO - what's going on at PSL?</title>
-      <link>https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo</link>
-      <description>The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world. Fuente: BBC Sport.</description>
-      <guid isPermaLink="false">cron-rss-noticias:a2452c5df7e7ffb8</guid>
-      <pubDate>Thu, 17 Dec 2026 08:47:00 +0000</pubDate>
-      <category>deportes</category>
-      <category>Asia</category>
-      <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/cdd77200-f973-11f1-b462-6bbda1ac84cb.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/cdd77200-f973-11f1-b462-6bbda1ac84cb.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>The evolution of Arsenal - what is the next step for Arteta?</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no</link>
-      <description>Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution? Fuente: BBC Sport.</description>
-      <guid isPermaLink="false">cron-rss-noticias:0c1f92642fe8ad07</guid>
-      <pubDate>Thu, 17 Dec 2026 08:43:19 +0000</pubDate>
-      <category>deportes</category>
-      <category>Global</category>
-      <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>China’s carmakers are fuelling global race for the next auto champions</title>
-      <link>https://www.scmp.com/opinion/china-opinion/article/3378214/chinas-carmakers-are-fuelling-global-race-next-auto-champions</link>
-      <description>A decade ago, Chinese carmakers were largely focused on their home market. Since then, they have ramped up exports, becoming one of the most significant forces in the global automotive industry. In the UK alone, they have accounted for nearly a fifth of new vehicle registrations so far this year, illustrating the scale of the shift under way across the sector. Their success has been built on quality products, competitive pricing, faster development and an early bet on electric vehicles (EVs)... Fuente: South China Morning Post.</description>
-      <guid isPermaLink="false">cron-rss-noticias:010359b45af1ad0c</guid>
-      <pubDate>Thu, 17 Dec 2026 08:30:09 +0000</pubDate>
-      <category>deportes</category>
-      <category>Asia</category>
-      <dc:creator>Duncan Tait</dc:creator>
-      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
-      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/5d1816dd-3d29-4e0b-a815-7a9d49811989_f219dc53.jpg?itok=HX2gr3zo&amp;v=1797342885" medium="image" />
-      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/5d1816dd-3d29-4e0b-a815-7a9d49811989_f219dc53.jpg?itok=HX2gr3zo&amp;v=1797342885" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

@@ -7,9 +7,30 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 19 Dec 2026 01:18:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:20:58 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-sociedad.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rubio clears way to deport Somali refugees without permanent residence</title>
+      <link>https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss</link>
+      <description>US State Department deems Somali refugees who lack green cards a potential threat to national security. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:f1865969de27aca4</guid>
+      <pubDate>Sat, 19 Dec 2026 04:57:37 +0000</pubDate>
+      <category>sociedad</category>
+      <category>África</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
+    <item>
+      <title>US judge bars use of Guantanamo to hold immigrants awaiting deportation</title>
+      <link>https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss</link>
+      <description>Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:baa81543d1f12eb9</guid>
+      <pubDate>Sat, 19 Dec 2026 04:54:24 +0000</pubDate>
+      <category>sociedad</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
     <item>
       <title>“Somos humanos, no somos animales”: las voces de los migrantes arrestados y deportados por Trump</title>
       <link>https://www.france24.com/es/am%C3%A9rica-latina/20261218-somos-humanos-no-somos-animales-las-voces-de-los-migrantes-arrestados-y-deportados-por-trump</link>
@@ -756,18 +777,6 @@
       <source url="https://www.clarin.com/rss/mundo/">Clarín - Mundo</source>
       <media:content url="https://www.clarin.com/img/2026/12/15/Z4arzjrXh_1200x630__1.jpg" medium="image" />
       <enclosure url="https://www.clarin.com/img/2026/12/15/Z4arzjrXh_1200x630__1.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ofensiva contra las pandillas en Haití: la ONU registró casi 300 muertos en nueve días y cuestionó el operativo de Bukele</title>
-      <link>https://www.lanacion.com.ar/el-mundo/ofensiva-contra-las-pandillas-en-haiti-la-onu-registro-casi-300-muertos-en-nueve-dias-y-cuestiono-el-nid15122026/</link>
-      <description>Las operaciones dejaron además 150 heridos y más de 16.000 desplazados; el organismo pidió investigar posibles violaciones de los derechos humanos Fuente: La Nación - El Mundo.</description>
-      <guid isPermaLink="false">cron-rss-noticias:013f9dd7201b10b9</guid>
-      <pubDate>Tue, 15 Dec 2026 15:45:00 +0000</pubDate>
-      <category>sociedad</category>
-      <category>América Latina</category>
-      <source url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/">La Nación - El Mundo</source>
-      <media:content url="https://resizer.glanacion.com/resizer/v2/TAPTLOMOJBDMBMPBCEVAJ6WBS4.JPG?auth=cd95c77d53ba40db0da55a66179ce94f6998310c2b5da8de24e214f4b2797a1d&amp;smart=true&amp;width=5204&amp;height=3469" medium="image" />
-      <enclosure url="https://resizer.glanacion.com/resizer/v2/TAPTLOMOJBDMBMPBCEVAJ6WBS4.JPG?auth=cd95c77d53ba40db0da55a66179ce94f6998310c2b5da8de24e214f4b2797a1d&amp;smart=true&amp;width=5204&amp;height=3469" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
