@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sun, 20 Dec 2026 10:50:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:10:00 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/destacadas.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -94,6 +94,19 @@
       <source url="https://www.france24.com/en/rss">France 24 - English</source>
       <media:content url="https://s.france24.com/media/display/d1179a2c-fbb1-11f1-8545-216aed18483f/w:1024/p:16x9/EN-20261219-141103-141228-CS.jpg" medium="image" />
       <enclosure url="https://s.france24.com/media/display/d1179a2c-fbb1-11f1-8545-216aed18483f/w:1024/p:16x9/EN-20261219-141103-141228-CS.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Ucrania volvió a atacar el puente de Crimea con más de 200 drones y misiles</title>
+      <link>https://www.lanacion.com.ar/el-mundo/ucrania-volvio-a-atacar-el-puente-de-crimea-con-mas-de-200-drones-y-misiles-nid20122026/</link>
+      <description>Ucrania atacó nuevamente con drones y misiles el puente que conecta Rusia con la península anexada de Crimea , lo que provocó la suspensión del tránsito ferroviario , informó este domingo una autoridad rusa.«El enemigo ha atacado de nuevo el puente de Crimea. En total, el enemigo lanzó más de 200 drones y misiles», declaró en la plataforma rusa de mensajería Max Serguéi Aksionov, nombrado por Rusia como jefe de la península, ocupada por Moscú en 2014.«El tráfico está actualmente suspendido» , agregó sin precisar los eventuales daños. Por este puente inaugurado en 2018 solo circulan trenes… Publicado también por: El País - Internacional, ABC España - Internacional, El Mundo - Internacional. Fuente: La Nación - El Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:824e8c350dc772ae</guid>
+      <pubDate>Sun, 20 Dec 2026 15:50:02 +0000</pubDate>
+      <category>conflictos</category>
+      <category>Europa</category>
+      <category>América Latina</category>
+      <source url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/">La Nación - El Mundo</source>
+      <media:content url="https://resizer.glanacion.com/resizer/v2/DJEPH3JVHFEP5FLM7JOLH3NIJU.jpg?auth=ff93d9c81274da2cb084eaf7c9fb3840e14817e516fc4e6baab581d9828725e6&amp;smart=true&amp;width=3765&amp;height=2512" medium="image" />
+      <enclosure url="https://resizer.glanacion.com/resizer/v2/DJEPH3JVHFEP5FLM7JOLH3NIJU.jpg?auth=ff93d9c81274da2cb084eaf7c9fb3840e14817e516fc4e6baab581d9828725e6&amp;smart=true&amp;width=3765&amp;height=2512" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Romanian president blames Russia for drone attacks on 3 ships in Black Sea</title>
@@ -207,21 +220,6 @@
       <source url="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100727362">CNBC - World</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html</link>
-      <description>Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war. Publicado también por: BBC News - World, The Hindu - International. Fuente: The New York Times - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:c72c16233841d4e4</guid>
-      <pubDate>Wed, 16 Dec 2026 15:38:52 +0000</pubDate>
-      <category>conflictos</category>
-      <category>América del Norte</category>
-      <category>Europa</category>
-      <category>Asia</category>
-      <dc:creator>Anton Troianovski</dc:creator>
-      <source url="https://rss.nytimes.com/services/xml/rss/nyt/World.xml">The New York Times - World</source>
-      <media:content url="https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg" medium="image" />
-      <enclosure url="https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers</title>
@@ -557,6 +555,19 @@
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Vance calls out hecklers as he's booed at conservative conference</title>
+      <link>https://www.bbc.co.uk/news/articles/c933g3k08dd7o</link>
+      <description>The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025. Publicado también por: Al Jazeera English. Fuente: BBC News - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:864aec5f11b0a266</guid>
+      <pubDate>Sun, 20 Dec 2026 04:15:07 +0000</pubDate>
+      <category>mundo</category>
+      <category>Global</category>
+      <category>Medio Oriente</category>
+      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Police officers injured as Israel anti-government protests turn violent</title>
       <link>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o</link>
       <description>Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire ‌on the road, injuring 29 police officers. Video footage showed protesters lighting a fire on Tel Aviv’s main highway, and police using water cannons to attempt to disperse the crowd. Speaking via video to the crowd, Netanyahu urged his... Publicado también por: South China Morning Post. Fuente: BBC News - World.</description>
@@ -839,18 +850,19 @@
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'</title>
-      <link>https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628</link>
-      <description>People briefed ‌on ⁠his classified testimony to the House Intelligence Committee did not offer a ⁠time frame for when those affairs occurred but said Mr. Huang left the impression that they were not ​long-term, the report said, ‌adding that he offered few details Publicado también por: The Hindu - International, The Jerusalem Post - International. Fuente: ABC News Australia.</description>
-      <guid isPermaLink="false">cron-rss-noticias:2664d82a580b282b</guid>
-      <pubDate>Wed, 16 Dec 2026 16:08:26 +0000</pubDate>
-      <category>mundo</category>
-      <category>Oceanía</category>
+      <title>Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise</title>
+      <link>https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions</link>
+      <description>Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue… Publicado también por: The Hindu - International. Fuente: The Guardian - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:e8295b620995be62</guid>
+      <pubDate>Sun, 20 Dec 2026 15:28:15 +0000</pubDate>
+      <category>conflictos</category>
+      <category>ciencia</category>
+      <category>Europa</category>
       <category>Asia</category>
-      <category>Medio Oriente</category>
-      <source url="https://www.abc.net.au/news/feed/51120/rss.xml">ABC News Australia</source>
-      <media:content url="https://live-production.wcms.abc-cdn.net.au/42e3d81706f1fac67957eb133f30c234?impolicy=wcms_crop_resize&amp;cropH=2025&amp;cropW=3600&amp;xPos=0&amp;yPos=188&amp;width=862&amp;height=485" medium="image" />
-      <enclosure url="https://live-production.wcms.abc-cdn.net.au/42e3d81706f1fac67957eb133f30c234?impolicy=wcms_crop_resize&amp;cropH=2025&amp;cropW=3600&amp;xPos=0&amp;yPos=188&amp;width=862&amp;height=485" type="image/jpeg" length="0" />
+      <dc:creator>Kate Connolly in Berlin and agencies</dc:creator>
+      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
+      <media:content url="https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b75846d9becd9ffa8e04b41a3a57f517" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b75846d9becd9ffa8e04b41a3a57f517" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>US believes Russia was behind Serbia explosives factory blast (NYT)</title>
@@ -1143,6 +1155,20 @@
       <enclosure url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
+      <description>Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets. Publicado también por: BBC News - World. Fuente: The New York Times - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:530e895e57bf6207</guid>
+      <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
+      <category>mundo</category>
+      <category>Medio Oriente</category>
+      <category>América del Norte</category>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <source url="https://rss.nytimes.com/services/xml/rss/nyt/World.xml">The New York Times - World</source>
+      <media:content url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg" medium="image" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de la mayor aseguradora de salud de EE.UU.</title>
       <link>https://www.bbc.com/mundo/articles/cwyvdv4m885po</link>
       <description>Luigi Mangione fue sentenciado el viernes 18 de diciembre a más de 35 años de prisión por acosar y disparar mortalmente contra el director ejecutivo de UnitedHealthcare, Brian Thompson, en Nueva York. Antes de que se dictara la sentencia, Mangione pidió perdón a la familia de Thompson y a la suya propia. Publicado también por: France 24 - Español. Fuente: BBC News Mundo.</description>
@@ -1263,19 +1289,6 @@
       <enclosure url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>Israel PM condemns 'racist' attacks on Arabs at anti-government protest</title>
-      <link>https://www.bbc.co.uk/news/articles/ckj05l606jggo</link>
-      <description>Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties. Publicado también por: The New York Times - World. Fuente: BBC News - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:067afc0b71a3b1e4</guid>
-      <pubDate>Wed, 16 Dec 2026 16:02:12 +0000</pubDate>
-      <category>politica</category>
-      <category>Medio Oriente</category>
-      <category>América del Norte</category>
-      <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>Outrage after Israeli strike on UN facility in Syria kills four</title>
       <link>https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss</link>
       <description>The Syrian Foreign Ministry condemned the incident and called for the withdrawal of Israeli forces from Syrian territory. Publicado también por: The Washington Post - World. Fuente: Al Jazeera English.</description>
@@ -1354,6 +1367,20 @@
       <enclosure url="http://images.euronews.com/articles/stories/10/03/80/96/640x360_cmsv2_50f8c046-971c-575a-88c9-fc841cf3689e-10038096.jpg?1797443791" type="image/jpeg" length="0" />
     </item>
     <item>
+      <title>Shots fired at Hezbollah supporters in Beirut, at least 1 killed</title>
+      <link>https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</link>
+      <description>Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday. Fuente: France 24 - English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:5b513913c56e855d</guid>
+      <pubDate>Sun, 20 Dec 2026 15:37:00 +0000</pubDate>
+      <category>mundo</category>
+      <category>Medio Oriente</category>
+      <category>Europa</category>
+      <dc:creator>FRANCE24</dc:creator>
+      <source url="https://www.france24.com/en/rss">France 24 - English</source>
+      <media:content url="https://s.france24.com/media/display/51a806c0-fc8b-11f1-ac4f-dda51d11c6f2/w:1024/p:16x9/2026-12-20T131023Z-344827785-RC2OBPA57GU2-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/51a806c0-fc8b-11f1-ac4f-dda51d11c6f2/w:1024/p:16x9/2026-12-20T131023Z-344827785-RC2OBPA57GU2-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Cody Gakpo hits brace as Liverpool return to winning ways against Spurs</title>
       <link>https://www.france24.com/en/tv-shows/sports/20261220-cody-gakpo-hits-brace-as-liverpool-return-to-winning-ways-against-spurs</link>
       <description>Andoni Iraola's side moved back up to third place in the Premier League with a 2-1 win, with the Dutch international scoring his first league goals since the opening day of the campaign. Fuente: France 24 - English.</description>
@@ -1365,6 +1392,20 @@
       <source url="https://www.france24.com/en/rss">France 24 - English</source>
       <media:content url="https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg" medium="image" />
       <enclosure url="https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</title>
+      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
+      <description>More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions. Fuente: The New York Times - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:12e7aa8a2aa7d9db</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:07 +0000</pubDate>
+      <category>conflictos</category>
+      <category>América del Norte</category>
+      <category>Asia</category>
+      <dc:creator>Suhasini Raj and Pranav Baskar</dc:creator>
+      <source url="https://rss.nytimes.com/services/xml/rss/nyt/World.xml">The New York Times - World</source>
+      <media:content url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg" medium="image" />
+      <enclosure url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto</title>
@@ -1587,43 +1628,6 @@
       <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
       <media:content url="https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e671fe114779126af0c530a3a6c5879e" medium="image" />
       <enclosure url="https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e671fe114779126af0c530a3a6c5879e" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Dujardin claims record-breaking seventh dressage title</title>
-      <link>https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o</link>
-      <description>Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse title. Fuente: BBC Sport.</description>
-      <guid isPermaLink="false">cron-rss-noticias:0574b0aae8fe0f94</guid>
-      <pubDate>Fri, 18 Dec 2026 17:55:02 +0000</pubDate>
-      <category>deportes</category>
-      <category>Europa</category>
-      <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a17/live/ce9920f0-fb0b-11f1-857b-116d6e26972c.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a17/live/ce9920f0-fb0b-11f1-857b-116d6e26972c.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Quince muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa</title>
-      <link>https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html</link>
-      <description>Las ONG denuncian que en 2026 han fallecido 1.180 personas en el Mediterráneo, la tasa más alta de los últimos cinco años, en medio de una política de acoso del Gobierno italiano a las naves de rescate Fuente: El País - Internacional.</description>
-      <guid isPermaLink="false">cron-rss-noticias:e1ef4ffeb29540d0</guid>
-      <pubDate>Fri, 18 Dec 2026 17:47:32 +0000</pubDate>
-      <category>sociedad</category>
-      <category>Europa</category>
-      <dc:creator>Íñigo Domínguez</dc:creator>
-      <source url="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada">El País - Internacional</source>
-      <media:content url="https://imagenes.elpais.com/resizer/v2/PM5L2BNVCFOD5NS3XPYQSOKGEY.jpg?auth=b1d7b11e4a07f9a5d5838a3fefa387186e54ca70eab1b27c1572c46824a908c6" medium="image" />
-      <enclosure url="https://imagenes.elpais.com/resizer/v2/PM5L2BNVCFOD5NS3XPYQSOKGEY.jpg?auth=b1d7b11e4a07f9a5d5838a3fefa387186e54ca70eab1b27c1572c46824a908c6" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Nyoni - the teenage midfielder who saved Liverpool a fortune</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo</link>
-      <description>Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola. Fuente: BBC Sport.</description>
-      <guid isPermaLink="false">cron-rss-noticias:cd065475d8167c30</guid>
-      <pubDate>Fri, 18 Dec 2026 17:19:03 +0000</pubDate>
-      <category>deportes</category>
-      <category>Global</category>
-      <source url="https://feeds.bbci.co.uk/sport/rss.xml">BBC Sport</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
