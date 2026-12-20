@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 19 Dec 2026 23:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:58:17 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-economia.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -19,6 +19,20 @@
       <category>economia</category>
       <category>Europa</category>
       <source url="https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&amp;id=100727362">CNBC - World</source>
+    </item>
+    <item>
+      <title>¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos</title>
+      <link>https://www.clarin.com/mundo/importa-nvidia-gigante-ia-wall-street-economia-estados-unidos_0_QtAgE7w4Y2.html</link>
+      <description>La tecnológica estadounidense, ahora envuelta en un escándalo por supuesto espionaje, es una de las principales empresas que cotizan en la Bolsa de Nueva York. Algunas claves de su crecimiento y su rol crucial como motor económico. Fuente: Clarín - Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:35599ce31ad43b4a</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:15 +0000</pubDate>
+      <category>economia</category>
+      <category>América del Norte</category>
+      <category>América Latina</category>
+      <dc:creator>Clarin.com - Home</dc:creator>
+      <source url="https://www.clarin.com/rss/mundo/">Clarín - Mundo</source>
+      <media:content url="https://www.clarin.com/img/2026/12/19/G1atmRSV8_1200x630__1.jpg" medium="image" />
+      <enclosure url="https://www.clarin.com/img/2026/12/19/G1atmRSV8_1200x630__1.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.</title>
@@ -1426,19 +1440,6 @@
       <source url="https://feeds.bbci.co.uk/news/business/rss.xml">BBC News - Business</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</title>
-      <link>https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories</link>
-      <description>Major food brands are packing healthier ingredients into their soups as they try to turn the category into an all-weather option for protein-hungry consumers. Fuente: MarketWatch.</description>
-      <guid isPermaLink="false">cron-rss-noticias:1e2992fe2de71ecf</guid>
-      <pubDate>Thu, 17 Dec 2026 13:43:00 +0000</pubDate>
-      <category>economia</category>
-      <category>Global</category>
-      <dc:creator>Emily Bary</dc:creator>
-      <source url="https://feeds.content.dowjones.io/public/rss/mw_topstories">MarketWatch</source>
-      <media:content url="https://images.mktw.net/im-78757163" medium="image" />
-      <enclosure url="https://images.mktw.net/im-78757163" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
