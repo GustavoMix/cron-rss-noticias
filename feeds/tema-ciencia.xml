@@ -7,9 +7,21 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Thu, 24 Dec 2026 22:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:35:01 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ciencia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La NASA comparte una exclusiva imagen del cúmulo estelar "Árbol de Navidad" en vísperas de las fiestas</title>
+      <link>https://www.bbc.com/mundo/articles/cm9337e67dy1o</link>
+      <description>El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo. Fuente: BBC News Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:190f01731171fc80</guid>
+      <pubDate>Thu, 24 Dec 2026 21:30:13 +0000</pubDate>
+      <category>ciencia</category>
+      <category>Global</category>
+      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core</title>
       <link>https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html</link>
@@ -1445,18 +1457,6 @@
       <source url="https://phys.org/rss-feed/">Phys.org</source>
       <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg" medium="image" />
       <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia</title>
-      <link>https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html</link>
-      <description>Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liability into a useful resource. Achieving this transformation efficiently with electricity remains a major challenge. Fuente: Phys.org.</description>
-      <guid isPermaLink="false">cron-rss-noticias:3f56625f09764dc8</guid>
-      <pubDate>Wed, 23 Dec 2026 03:00:01 +0000</pubDate>
-      <category>ciencia</category>
-      <category>Global</category>
-      <source url="https://phys.org/rss-feed/">Phys.org</source>
-      <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg" medium="image" />
-      <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

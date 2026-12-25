@@ -7,9 +7,43 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Thu, 24 Dec 2026 22:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:35:01 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-tecnologia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque</title>
+      <link>https://www.bbc.com/mundo/articles/cmkggd4x4n57o</link>
+      <description>Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea Fuente: BBC News Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:5562efcf51ddf1a8</guid>
+      <pubDate>Thu, 24 Dec 2026 23:59:07 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>América del Norte</category>
+      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>In call with Macron, Iranian president rejects cyberattack accusations</title>
+      <link>https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss</link>
+      <description>French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:6d49cf8a64e93dae</guid>
+      <pubDate>Thu, 24 Dec 2026 23:37:00 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Europa</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
+    <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. Fuente: TechCrunch.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3e926c1898c9a444</guid>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+      <category>tecnologia</category>
+      <category>Global</category>
+      <dc:creator>Amanda Silberling</dc:creator>
+      <source url="https://techcrunch.com/feed/">TechCrunch</source>
+    </item>
     <item>
       <title>Tell HN: Merry Christmas</title>
       <link>https://news.ycombinator.com/item?id=51042923</link>
@@ -1415,39 +1449,6 @@
       <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
       <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/9d6101fa-f72b-49c9-bb5b-811a86e15235_5f244399.jpg?itok=oSywVSXg&amp;v=1798017116" medium="image" />
       <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/9d6101fa-f72b-49c9-bb5b-811a86e15235_5f244399.jpg?itok=oSywVSXg&amp;v=1798017116" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
-      <link>https://news.ycombinator.com/item?id=51020354</link>
-      <description>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through… Fuente: Hacker News - Portada.</description>
-      <guid isPermaLink="false">cron-rss-noticias:7d1088e2d031f36b</guid>
-      <pubDate>Wed, 23 Dec 2026 08:57:45 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>fouc</dc:creator>
-      <source url="https://hnrss.org/frontpage">Hacker News - Portada</source>
-    </item>
-    <item>
-      <title>Dos valencianos han creado un sistema giratorio que usa la fuerza del agua para intentar evitar que los puentes se taponen en las riadas</title>
-      <link>https://www.xataka.com/ecologia-y-naturaleza/dos-valencianos-han-creado-sistema-giratorio-que-usa-fuerza-agua-para-intentar-evitar-que-puentes-se-taponen-riadas</link>
-      <description>Tras la DANA de octubre de 2024 en Valencia, la imagen de puentes colapsados y cauces convertidos en presas improvisadas por culpa del barro, los coches o la vegetación dejó una pregunta muy clara como es ¿se puede evitar que los pilares atrapen todo lo que arrastra el cauce? Y de esa inquietud nació Flow Roll , un invento valenciano que ha tenido un importante calado en las redes sociales. Lo que plantean. El proyecto surgió a raíz del voluntariado en Paiporta, que fue muy perspicaz a la hora de observar el efecto del agua sobre los puentes. Y es que al comparar dos estructuras sobre el río… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:dce0823a83dce0c9</guid>
-      <pubDate>Wed, 23 Dec 2026 08:55:06 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>José A. Lizana</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
-    </item>
-    <item>
-      <title>Qué supone para los clientes de Digi que haya vendido parte de su red de fibra a Onivia</title>
-      <link>https://www.xataka.com/telecomunicaciones/que-supone-para-clientes-digi-que-haya-vendido-parte-su-red-fibra-a-onivia</link>
-      <description>Este mes, y antes del plazo previsto, Digi ha completado la entrega de los 6 millones de accesos de red de fibra óptica que vendió a Onivia en 2024. Eso ha despertado algunas dudas en los clientes del operador rumano: ¿a qué lugares afecta? ¿Qué cambia a partir de ahora para los usuarios finales? ¿Qué beneficio saca Onivia de todo esto? Una operación de 750 millones de euros. En abril de 2024, Digi alcanzó un acuerdo para transferir 6 millones de accesos FTTH (fibra óptica hasta el hogar) al operador mayorista neutro Onivia por un importe total de 750 millones de euros. Esos 6 millones de… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:3b286122d0129e04</guid>
-      <pubDate>Wed, 23 Dec 2026 08:39:33 +0000</pubDate>
-      <category>tecnologia</category>
-      <category>Global</category>
-      <dc:creator>Laura Sacristán</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
     </item>
   </channel>
 </rss>
