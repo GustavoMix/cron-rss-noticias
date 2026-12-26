@@ -7,9 +7,48 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 26 Dec 2026 16:23:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:53:38 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ambiente.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Paraguay announces evacuation of town before anticipated El Nino flooding</title>
+      <link>https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss</link>
+      <description>Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America. Fuente: Al Jazeera English.</description>
+      <guid isPermaLink="false">cron-rss-noticias:02fbb366e9151f8e</guid>
+      <pubDate>Sat, 26 Dec 2026 19:31:34 +0000</pubDate>
+      <category>ambiente</category>
+      <category>América Latina</category>
+      <category>Medio Oriente</category>
+      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
+    </item>
+    <item>
+      <title>Emergencia en Paraguay: miles de afectados en Asunción por la crecida histórica del río Paraguay</title>
+      <link>https://www.france24.com/es/video/20261226-emergencia-en-paraguay-miles-de-afectados-en-asunci%C3%B3n-por-la-crecida-hist%C3%B3rica-del-r%C3%ADo-paraguay</link>
+      <description>Las lluvias por El Niño han sido mortales en Paraguay y han afectado a miles de personas. El pasado 25 de diciembre las autoridades registraron una crecida histórica del río Paraguay, que pasa por el puerto de Asunción, al alcanzar los 9,03 metros, superando la marca de 9,01 de 1983. Al menos 41.000 personas han sido damnificadas por los deslizamientos, desbordamientos de corrientes de agua e inundaciones. Fuente: France 24 - Español.</description>
+      <guid isPermaLink="false">cron-rss-noticias:8564c6dc17d1084d</guid>
+      <pubDate>Sat, 26 Dec 2026 19:01:28 +0000</pubDate>
+      <category>ambiente</category>
+      <category>América Latina</category>
+      <category>Europa</category>
+      <dc:creator>FRANCE24</dc:creator>
+      <source url="https://www.france24.com/es/rss">France 24 - Español</source>
+      <media:content url="https://s.france24.com/media/display/2d610d92-0150-11f2-8f23-dda51d11c6f2/w:1024/p:16x9/ES-20261226-083948-084147-CS.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/2d610d92-0150-11f2-8f23-dda51d11c6f2/w:1024/p:16x9/ES-20261226-083948-084147-CS.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Flood warnings announced after one of UK’s warmest Christmas Days on record</title>
+      <link>https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record</link>
+      <description>Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington and South Hayling and South Eastoke seafront in Hampshire, according to the Environment Agency. Continue reading... Fuente: The Guardian - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:d88953ffb0448f10</guid>
+      <pubDate>Sat, 26 Dec 2026 16:50:08 +0000</pubDate>
+      <category>ambiente</category>
+      <category>conflictos</category>
+      <category>Global</category>
+      <dc:creator>Priya Bharadia and Nadeem Badshah</dc:creator>
+      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
+      <media:content url="https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=01d3ea1eae47df0f8621c3788569bbef" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=01d3ea1eae47df0f8621c3788569bbef" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Deslizamientos de tierra, inundaciones y ríos desbordados dejan 17 muertos en Navidad en Ecuador</title>
       <link>https://www.abc.es/internacional/deslizamientos-tierra-inundaciones-rios-desbordados-dejan-muertos-20261226153559-nt.html</link>
@@ -1520,47 +1559,6 @@
       <source url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/">La Nación - El Mundo</source>
       <media:content url="https://resizer.glanacion.com/resizer/v2/GXZJBKBTIJEE3CLRBT3ZEQUF6M.png?auth=aafca8f1727c89cb533304889ebff73c7e03ae398907787608c3cb107a8c53df&amp;smart=true&amp;width=3000&amp;height=1688" medium="image" />
       <enclosure url="https://resizer.glanacion.com/resizer/v2/GXZJBKBTIJEE3CLRBT3ZEQUF6M.png?auth=aafca8f1727c89cb533304889ebff73c7e03ae398907787608c3cb107a8c53df&amp;smart=true&amp;width=3000&amp;height=1688" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes</title>
-      <link>https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/</link>
-      <description>About 247 sea turtles have washed up dead in central Philippines since Nov. 27, 2026, marking the largest recorded mass turtle mortality event in national history, local media reports. The dead sea turtles have washed ashore across towns in 10 municipalities in the archipelagic Romblon province, located close to the center of the country. First […] Fuente: Mongabay.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b6be5e423663e307</guid>
-      <pubDate>Wed, 23 Dec 2026 15:34:56 +0000</pubDate>
-      <category>ambiente</category>
-      <category>Asia</category>
-      <dc:creator>Shreya Dasgupta</dc:creator>
-      <source url="https://news.mongabay.com/feed/">Mongabay</source>
-      <media:content url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg" medium="image" />
-      <enclosure url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals</link>
-      <description>That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand Right, we need to talk about your mum’s festive vol-au-vent because they’ve been sullied. These puffed-pastry pockets of deceit have been a staple of Christmas buffets for decades, not least because they make us feel “posh”. But most of us aren’t aware that the filling of choice depends on pigments to turn it pink, tonnes of antibiotics , and enough formaldehyde to qualify as a Damien Hirst exhibit. I’m talking about smoked salmon – the UK’s top food export last… Fuente: The Guardian - Environment.</description>
-      <guid isPermaLink="false">cron-rss-noticias:356f6b0decd7efcd</guid>
-      <pubDate>Wed, 23 Dec 2026 15:31:30 +0000</pubDate>
-      <category>ambiente</category>
-      <category>conflictos</category>
-      <category>Global</category>
-      <dc:creator>Cody Dahler</dc:creator>
-      <source url="https://www.theguardian.com/environment/rss">The Guardian - Environment</source>
-      <media:content url="https://i.guim.co.uk/img/media/c28388300bd0107afd7d4be230d6a8c398e40056/428_0_5984_4786/master/5984.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43eb3d9ed73c10ca58e3648918260e4c" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/c28388300bd0107afd7d4be230d6a8c398e40056/428_0_5984_4786/master/5984.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43eb3d9ed73c10ca58e3648918260e4c" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>First ‘state of the Arctic’ report published without NOAA support paints grim picture</title>
-      <link>https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/</link>
-      <description>For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contributes to sea level rise […] Fuente: Mongabay.</description>
-      <guid isPermaLink="false">cron-rss-noticias:b04faad04d8f3a00</guid>
-      <pubDate>Wed, 23 Dec 2026 15:14:20 +0000</pubDate>
-      <category>ambiente</category>
-      <category>conflictos</category>
-      <category>América Latina</category>
-      <dc:creator>Shreya Dasgupta</dc:creator>
-      <source url="https://news.mongabay.com/feed/">Mongabay</source>
-      <media:content url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/03/05193930/39575950054_e1c10872ac_k-768x512.jpg" medium="image" />
-      <enclosure url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/03/05193930/39575950054_e1c10872ac_k-768x512.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
