@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Fri, 25 Dec 2026 22:53:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:00:04 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-salud.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -36,6 +36,20 @@
       <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
       <media:content url="https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=71a8e4a614c150a230d8ef13974658b4" medium="image" />
       <enclosure url="https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=71a8e4a614c150a230d8ef13974658b4" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>‘Not dead yet,’ quips Republican with terminal cancer who Trump stuck in his ‘graveyard’ post</title>
+      <link>https://www.independent.co.uk/news/world/americas/us-politics/republican-ben-sasse-trump-gop-graveyard-b3108449.html</link>
+      <description>‘Politics ain’t life and death,’ former Nebraska Sen. Ben Sasse retorted to President Donald Trump after his controversial Truth Social post putting the former lawmaker in the so-called ‘Trump Graveyard’ Fuente: The Independent - World.</description>
+      <guid isPermaLink="false">cron-rss-noticias:3f92f1b406bc7b82</guid>
+      <pubDate>Fri, 25 Dec 2026 16:56:27 +0000</pubDate>
+      <category>salud</category>
+      <category>América del Norte</category>
+      <category>Europa</category>
+      <dc:creator>Isabel Keane</dc:creator>
+      <source url="https://www.independent.co.uk/news/world/rss">The Independent - World</source>
+      <media:content url="https://static.independent.co.uk/2026/12/21/9/05/Trump-Graveyard.png?width=1200&amp;auto=webp&amp;trim=0%2C34%2C0%2C33" medium="image" />
+      <enclosure url="https://static.independent.co.uk/2026/12/21/9/05/Trump-Graveyard.png?width=1200&amp;auto=webp&amp;trim=0%2C34%2C0%2C33" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>Suspected AI hack compromises data of 860,000 travellers to South Korea</title>
@@ -760,18 +774,6 @@
       <source url="https://feeds.arstechnica.com/arstechnica/index">Ars Technica</source>
       <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg" medium="image" />
       <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Suecia fuma tan poco que ha desplomado sus casos de cáncer de pulmón al mínimo. La clave es tramposa: el snus</title>
-      <link>https://www.xataka.com/medicina-y-salud/suecia-fuma-poco-que-ha-desplomado-sus-casos-cancer-pulmon-al-minimo-clave-tramposa-snus</link>
-      <description>" Grattis Sverige " ("Enhorabuena, Suecia"). Con esas palabras, Swedish Match, filial de Philip Morris, felicitó al país entero el 16 de diciembre. No es para menos: la proporción de fumadores diarios acababa de bajar del 5 %. No por nada, Suecia es el país de la Unión Europea donde menos mata el cáncer de pulmón: 31,5 muertes por cada 100.000 habitantes en 2023 , frente a las 44,4 de España y las 46,7 de la media europea. Por eso mucha gente se ha lanzado a hablar de 'modelo sueco' y a pensar cómo podemos trasladarlo al resto de la UE. Pero ¿qué hace una empresa con más de dos siglos en el… Fuente: Xataka.</description>
-      <guid isPermaLink="false">cron-rss-noticias:52e9d40423d2fbb6</guid>
-      <pubDate>Mon, 21 Dec 2026 14:57:10 +0000</pubDate>
-      <category>salud</category>
-      <category>tecnologia</category>
-      <category>Europa</category>
-      <dc:creator>Javier Jiménez</dc:creator>
-      <source url="https://www.xataka.com/feedburner.xml">Xataka</source>
     </item>
   </channel>
 </rss>
