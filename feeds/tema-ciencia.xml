@@ -7,9 +7,19 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sun, 27 Dec 2026 00:46:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:12:58 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ciencia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/</link>
+      <description>APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […] Fuente: NASA.</description>
+      <guid isPermaLink="false">cron-rss-noticias:9a5fb07e8586dcb4</guid>
+      <pubDate>Sun, 27 Dec 2026 05:05:00 +0000</pubDate>
+      <category>ciencia</category>
+      <category>Global</category>
+      <source url="https://www.nasa.gov/news-release/feed/">NASA</source>
+    </item>
     <item>
       <title>“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astronauta de Artemis II, sobre su viaje alrededor de la Luna</title>
       <link>https://www.lanacion.com.ar/el-mundo/veiamos-destellos-azules-cuando-cerrabamos-los-ojos-el-recuerdo-de-christina-koch-astronauta-de-nid26122026/</link>
@@ -1447,18 +1457,6 @@
       <source url="https://phys.org/rss-feed/">Phys.org</source>
       <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2026/predictable-schedules.jpg" medium="image" />
       <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2026/predictable-schedules.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>AI sometimes gives credit where it's not due in research citations</title>
-      <link>https://phys.org/news/2026-12-ai-credit-due-citations.html</link>
-      <description>Cornell University scientists found hundreds of thousands of "hallucinated" citations in published scholarly research. Fuente: Phys.org.</description>
-      <guid isPermaLink="false">cron-rss-noticias:57bf7a3c4fee8cef</guid>
-      <pubDate>Wed, 23 Dec 2026 16:00:08 +0000</pubDate>
-      <category>ciencia</category>
-      <category>Global</category>
-      <source url="https://phys.org/rss-feed/">Phys.org</source>
-      <media:content url="https://scx1.b-cdn.net/csz/news/tmb/2020/research.jpg" medium="image" />
-      <enclosure url="https://scx1.b-cdn.net/csz/news/tmb/2020/research.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
