@@ -7,9 +7,51 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 26 Dec 2026 20:53:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:46:14 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-sociedad.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut</title>
+      <link>https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut</link>
+      <description>Simpatizantes del grupo chií libanés Hezbolá retomaron este sábado 26 de diciembre las movilizaciones y cortaron la carretera que conduce al aeropuerto internacional de Beirut con escombros y neumáticos en llamas, informó la Agencia Nacional de Noticias libanesa (ANN). Fuente: France 24 - Español.</description>
+      <guid isPermaLink="false">cron-rss-noticias:90a3755195d05c22</guid>
+      <pubDate>Sat, 26 Dec 2026 23:05:19 +0000</pubDate>
+      <category>sociedad</category>
+      <category>Medio Oriente</category>
+      <category>Europa</category>
+      <dc:creator>France 24</dc:creator>
+      <source url="https://www.france24.com/es/rss">France 24 - Español</source>
+      <media:content url="https://s.france24.com/media/display/acf8da3e-017e-11f2-842e-216aed18483f/w:1024/p:16x9/2026-12-26T125709Z-2089642726-RC2NFPADXDL3-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg" medium="image" />
+      <enclosure url="https://s.france24.com/media/display/acf8da3e-017e-11f2-842e-216aed18483f/w:1024/p:16x9/2026-12-26T125709Z-2089642726-RC2NFPADXDL3-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv</title>
+      <link>https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html</link>
+      <description>El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo” Fuente: El País - Internacional.</description>
+      <guid isPermaLink="false">cron-rss-noticias:e7bb0f207ad5fae4</guid>
+      <pubDate>Sat, 26 Dec 2026 20:44:31 +0000</pubDate>
+      <category>sociedad</category>
+      <category>Medio Oriente</category>
+      <category>Europa</category>
+      <dc:creator>EL PAÍS ,Agencias .</dc:creator>
+      <source url="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada">El País - Internacional</source>
+      <media:content url="https://imagenes.elpais.com/resizer/v2/75VEK7EOABNRLE2MKLJFT4WTNA.jpg?auth=cde2f1aaf6617ab263bf1a731dfbfe7b41fab9c3919951ea4e08ec09198b657c" medium="image" />
+      <enclosure url="https://imagenes.elpais.com/resizer/v2/75VEK7EOABNRLE2MKLJFT4WTNA.jpg?auth=cde2f1aaf6617ab263bf1a731dfbfe7b41fab9c3919951ea4e08ec09198b657c" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Miles de israelíes se manifiestan contra el Gobierno mientras se dispara la tensión interna</title>
+      <link>https://www.elmundo.es/internacional/2026/12/26/6b30259621efa0e93c8b4589.html</link>
+      <description>Por tercer sábado consecutivo, la protesta convocada por Netanyahu y grupos de la derecha acusa a Gadi Eisenkot de depender de los partidos árabes "partidarios del terrorismo" Leer Fuente: El Mundo - Internacional.</description>
+      <guid isPermaLink="false">cron-rss-noticias:73482b84c563a85f</guid>
+      <pubDate>Sat, 26 Dec 2026 20:42:38 +0000</pubDate>
+      <category>sociedad</category>
+      <category>Medio Oriente</category>
+      <category>Europa</category>
+      <dc:creator>Sal Emergui</dc:creator>
+      <source url="https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml">El Mundo - Internacional</source>
+      <media:content url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983176664391.jpg" medium="image" />
+      <enclosure url="https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17983176664391.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Tensión en Bangladesh por el posible regreso de Sheikh Hasina</title>
       <link>https://www.france24.com/es/video/20261226-tensi%C3%B3n-en-bangladesh-por-el-posible-regreso-de-sheikh-hasina</link>
@@ -597,33 +639,6 @@
       <source url="https://feeds.bbci.co.uk/news/world/rss.xml">BBC News - World</source>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg" medium="image" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Human rights experts urge Oman to call off deportation of Guantánamo Yemenis</title>
-      <link>https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis</link>
-      <description>UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11 Yemeni men have been living in Oman for two years after they were transferred there from the Guantánamo Bay prison camp by the US in the last days of the Biden administration in January 2025. Continue reading... Fuente: The Guardian - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:fa0548d0766814e3</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:55 +0000</pubDate>
-      <category>sociedad</category>
-      <category>América del Norte</category>
-      <category>Medio Oriente</category>
-      <dc:creator>Julian Borger Senior international correspondent</dc:creator>
-      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
-      <media:content url="https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d148440a09bbfd165f42077f844b8e6c" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d148440a09bbfd165f42077f844b8e6c" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ethiopian refugees fleeing fighting told to leave school shelters in Kenya</title>
-      <link>https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting</link>
-      <description>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners… Fuente: The Guardian - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:c9e3bac0e2a01249</guid>
-      <pubDate>Tue, 22 Dec 2026 05:00:56 +0000</pubDate>
-      <category>sociedad</category>
-      <category>África</category>
-      <dc:creator>Jacob Walter in Moyale and Carlos Mureithi in Nairobi</dc:creator>
-      <source url="https://www.theguardian.com/world/rss">The Guardian - World</source>
-      <media:content url="https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bc4dd3d96fedc8048dd5687c8a52c4f" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bc4dd3d96fedc8048dd5687c8a52c4f" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
