@@ -7,7 +7,7 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Tue, 29 Dec 2026 18:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:36:27 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-ambiente.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -33,6 +33,7 @@
       <category>conflictos</category>
       <category>politica</category>
       <category>América Latina</category>
+      <category>Global</category>
       <dc:creator>Alexandre de Santi</dc:creator>
       <source url="https://news.mongabay.com/feed/">Mongabay</source>
       <media:content url="https://imgs.mongabay.com/wp-content/uploads/sites/20/2023/01/06140129/lula-inauguration-768x512.jpg" medium="image" />
@@ -102,6 +103,19 @@
       <source url="https://www.theguardian.com/environment/rss">The Guardian - Environment</source>
       <media:content url="https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=009de0eb58085d0844ee02512d68674c" medium="image" />
       <enclosure url="https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=009de0eb58085d0844ee02512d68674c" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Brush fire on Hawaii’s Big Island threatens homes and forces evacuations</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation</link>
+      <description>Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences A fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders. The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig… Fuente: The Guardian - Environment.</description>
+      <guid isPermaLink="false">cron-rss-noticias:b1661a0d647e922c</guid>
+      <pubDate>Tue, 29 Dec 2026 15:40:13 +0000</pubDate>
+      <category>ambiente</category>
+      <category>Global</category>
+      <dc:creator>Associated Press</dc:creator>
+      <source url="https://www.theguardian.com/environment/rss">The Guardian - Environment</source>
+      <media:content url="https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9edeb6c035db1695d029d411ebdfbc9b" medium="image" />
+      <enclosure url="https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9edeb6c035db1695d029d411ebdfbc9b" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>España está cruzando la Antártida con un vehículo impulsado por cometas gigantes que no necesita quemar ni una gota de combustible</title>
@@ -1564,21 +1578,6 @@
       <source url="https://www.africanews.com/feed/rss">Africanews</source>
       <media:content url="http://images.euronews.com/articles/stories/10/04/82/47/640x360_cmsv2_b1f1102b-8b64-558b-9124-c9770b031e2c-10048247.jpg?1798195318" medium="image" />
       <enclosure url="http://images.euronews.com/articles/stories/10/04/82/47/640x360_cmsv2_b1f1102b-8b64-558b-9124-c9770b031e2c-10048247.jpg?1798195318" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Floating drones use UV light to clear US lakes of dangerous algae</title>
-      <link>https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones</link>
-      <description>Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic life and present a significant danger to people and pets. Continue reading... Fuente: The Guardian - Environment.</description>
-      <guid isPermaLink="false">cron-rss-noticias:6dfee33e5acae124</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:53 +0000</pubDate>
-      <category>ambiente</category>
-      <category>ciencia</category>
-      <category>salud</category>
-      <category>América Latina</category>
-      <dc:creator>Stephen Starr in Hilliard, Ohio</dc:creator>
-      <source url="https://www.theguardian.com/environment/rss">The Guardian - Environment</source>
-      <media:content url="https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6e2b370b25bdb4ce967cecd43aba3c5b" medium="image" />
-      <enclosure url="https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6e2b370b25bdb4ce967cecd43aba3c5b" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
