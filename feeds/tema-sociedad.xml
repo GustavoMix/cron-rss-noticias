@@ -7,9 +7,22 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Fri, 01 Jan 2027 16:45:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:45:38 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-sociedad.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos</title>
+      <link>https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html</link>
+      <description>La ONG Sea-Watch critica la decisión de Italia de enviar a los supervivientes a un puerto situado a más de 1.100 kilómetros del lugar del rescate Fuente: El País - Internacional.</description>
+      <guid isPermaLink="false">cron-rss-noticias:d401ff07f74e95c2</guid>
+      <pubDate>Fri, 01 Jan 2027 19:46:17 +0000</pubDate>
+      <category>sociedad</category>
+      <category>Europa</category>
+      <dc:creator>Lorena Pacho</dc:creator>
+      <source url="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada">El País - Internacional</source>
+      <media:content url="https://imagenes.elpais.com/resizer/v2/QQUTXHFKXFHDXAFA5TG457FECU.jpeg?auth=4a5bfa1552a153e420848920b6c43f1b7d00e561eae3ba0bc373a585760bc78e" medium="image" />
+      <enclosure url="https://imagenes.elpais.com/resizer/v2/QQUTXHFKXFHDXAFA5TG457FECU.jpeg?auth=4a5bfa1552a153e420848920b6c43f1b7d00e561eae3ba0bc373a585760bc78e" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu</title>
       <link>http://www.africanews.com/2027/01/01/aid-agencies-in-burundi-struggle-to-provide-for-new-wave-of-refugees-from-south-kivu/</link>
@@ -653,18 +666,6 @@
       <category>Asia</category>
       <dc:creator>Mixed Migration Centre</dc:creator>
       <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Emergencias</source>
-    </item>
-    <item>
-      <title>"Quieren traumatizar a una generación": los iraníes denuncian la escalada de torturas y ejecuciones</title>
-      <link>https://www.bbc.com/mundo/articles/c6vggd2gydndo</link>
-      <description>Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero. Fuente: BBC News Mundo.</description>
-      <guid isPermaLink="false">cron-rss-noticias:127b9f39b946137d</guid>
-      <pubDate>Mon, 28 Dec 2026 04:56:02 +0000</pubDate>
-      <category>sociedad</category>
-      <category>Medio Oriente</category>
-      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
-      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg" medium="image" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
