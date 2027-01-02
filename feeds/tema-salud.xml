@@ -7,9 +7,34 @@
     <language>es</language>
     <generator>cron-rss-noticias</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
-    <lastBuildDate>Sat, 02 Jan 2027 03:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:29:45 +0000</lastBuildDate>
     <ttl>30</ttl>
     <atom:link href="https://raw.githubusercontent.com/GustavoMix/cron-rss-noticias/claude/cron-rss-news-feed-hwyv4o/feeds/tema-salud.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eje intestino-cerebro: cómo lo que comemos influye en nuestro humor según la ciencia</title>
+      <link>https://www.bbc.com/mundo/articles/c6n0059kyknwo</link>
+      <description>Investigaciones recientes han revelado que lo que ingerimos puede ayudar a nuestra salud mental. Fuente: BBC News Mundo.</description>
+      <guid isPermaLink="false">cron-rss-noticias:23cc70832382cae6</guid>
+      <pubDate>Sat, 02 Jan 2027 10:23:47 +0000</pubDate>
+      <category>salud</category>
+      <category>Global</category>
+      <source url="https://feeds.bbci.co.uk/mundo/rss.xml">BBC News Mundo</source>
+      <media:content url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Hong Kong catering sector makes HK$400 million on New Year’s Eve, up 15% year on year</title>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380107/hong-kong-catering-sector-makes-hk400-million-new-years-eve-15-year-year</link>
+      <description>Hong Kong’s catering sector took in an estimated HK$400 million (US$51 million) on New Year’s Eve, up about 15 per cent year on year and nearing pre-pandemic levels, with the industry expecting a similar increase over the coming Chinese New Year. Immigration Department figures showed Hong Kong recorded 501,687 visitor arrivals over New Year’s Eve and New Year’s Day, up 11 per cent from 451,906 over the same period a year earlier. Hotel and tourism industry representatives also expressed optimism... Fuente: South China Morning Post.</description>
+      <guid isPermaLink="false">cron-rss-noticias:d791df3e176d9ac9</guid>
+      <pubDate>Sat, 02 Jan 2027 04:39:00 +0000</pubDate>
+      <category>salud</category>
+      <category>Asia</category>
+      <dc:creator>Wynna Wong</dc:creator>
+      <source url="https://www.scmp.com/rss/91/feed">South China Morning Post</source>
+      <media:content url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/7ab7d731-ec28-4600-9b1b-e31600bf57c7_a6f39988.jpg?itok=Z3gC01Zc&amp;v=1798864735" medium="image" />
+      <enclosure url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/7ab7d731-ec28-4600-9b1b-e31600bf57c7_a6f39988.jpg?itok=Z3gC01Zc&amp;v=1798864735" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Mental health presentations hit record highs, but complex needs unmet</title>
       <link>https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846</link>
@@ -433,27 +458,6 @@
       <source url="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms">The Times of India - World</source>
       <media:content url="https://static.toiimg.com/photo/msid-137121227,imgsize-81188.cms" medium="image" />
       <enclosure url="https://static.toiimg.com/photo/msid-137121227,imgsize-81188.cms" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Jerusalem Daily: political divisions spill into Israeli classrooms</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss</link>
-      <description>A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel. Fuente: Al Jazeera English.</description>
-      <guid isPermaLink="false">cron-rss-noticias:74875c7eaa260232</guid>
-      <pubDate>Mon, 28 Dec 2026 14:55:28 +0000</pubDate>
-      <category>salud</category>
-      <category>Medio Oriente</category>
-      <source url="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera English</source>
-    </item>
-    <item>
-      <title>Can Africa build its own humanoid robots?</title>
-      <link>https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-world-4025-rdf</link>
-      <description>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own? Fuente: Deutsche Welle - World.</description>
-      <guid isPermaLink="false">cron-rss-noticias:cece812f63279708</guid>
-      <pubDate>Mon, 28 Dec 2026 14:09:00 +0000</pubDate>
-      <category>salud</category>
-      <category>África</category>
-      <category>Europa</category>
-      <source url="https://rss.dw.com/rdf/rss-en-world">Deutsche Welle - World</source>
     </item>
   </channel>
 </rss>
